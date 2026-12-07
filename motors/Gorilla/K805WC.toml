@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002b5"
+simfile_id = "5f4294d20002e900000006c8"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "K805"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "54/1750"
+propellant = "White Cloud"
+listed_impulse = 1765.0
+listed_average_thrust = 805.65
+listed_burn_time = 2.19
+updated_on = "2019-04-17"

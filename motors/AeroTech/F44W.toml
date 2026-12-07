@@ -1,0 +1,78 @@
+id = "tc:5f4294d200023100000003ff"
+simfile_id = "5f4294d20002e900000007ef"
+manufacturer_name = "AeroTech"
+common_name = "F44"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 41.5
+listed_average_thrust = 44.0
+listed_burn_time = 1.0
+updated_on = "2022-07-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_6088ad20-c924-f209-14b4-12546ccccc08?variant=42142340743382"
+price_usd = 43.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_db2a587b-e6c9-0d42-e6dd-af147938dd8f?variant=42142336581846"
+price_usd = 43.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-economax-f44-white-lightning-24-mm-single-use-2-pack?variant=50855167492393"
+price_usd = 29.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-economax-f44-white-lightning-24-mm-single-use-2-pack?variant=50855167525161"
+price_usd = 29.24
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-f44-white-lightning-24mm-single-use-model-rocket-motor-2-pack?variant=49177034424618"
+price_usd = 43.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-f44-white-lightning-24mm-single-use-model-rocket-motor-2-pack?variant=51459009970474"
+price_usd = 43.99
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f44-4w?variant=607680659463"
+price_usd = 43.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f44-8w?variant=607681085447"
+price_usd = 43.99
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

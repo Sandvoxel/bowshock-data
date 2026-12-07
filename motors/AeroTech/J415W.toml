@@ -1,0 +1,35 @@
+id = "tc:5f4294d2000231000000011a"
+simfile_id = "5f4294d20002e90000000055"
+manufacturer_name = "AeroTech"
+common_name = "J415"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/1280"
+propellant = "White Lightning"
+listed_impulse = 1231.7
+listed_average_thrust = 415.0
+listed_burn_time = 2.88
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_d1ccdef3-1061-7d94-362f-4500e0d25eb2?variant=42142314627286"
+price_usd = 152.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j415w-14a-white-lightning?variant=50855078068521"
+price_usd = 129.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j415w?variant=607508234247"
+price_usd = 152.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

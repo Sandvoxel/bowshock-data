@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001d9"
+simfile_id = "5f4294d20002e90000000293"
+manufacturer_name = "Animal Motor Works"
+common_name = "L1400"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "AMW 75-6000"
+propellant = "Skidmark"
+listed_impulse = 4744.25
+listed_average_thrust = 1390.87
+listed_burn_time = 3.41
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000eb"
+simfile_id = "5f4294d20002e9000000050a"
+manufacturer_name = "R.A.T.T. Works"
+common_name = "J160"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "h 490 cc"
+propellant = ""
+listed_impulse = 667.7
+listed_average_thrust = 160.0
+listed_burn_time = 5.1
+updated_on = "2019-04-17"

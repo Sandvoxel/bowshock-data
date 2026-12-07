@@ -1,0 +1,14 @@
+id = "tc:5f76951c9503a10004898852"
+simfile_id = "5f7695519503a10004898854"
+manufacturer_name = "Raketenmodellbau Klima"
+common_name = "A6"
+motor_type = "SU"
+cert_org = "Uncertified"
+availability = "regular"
+data_source = "mfr"
+case_info = ""
+propellant = "composite"
+listed_impulse = 2.5
+listed_average_thrust = 6.0
+listed_burn_time = 0.6
+updated_on = "2020-10-17"

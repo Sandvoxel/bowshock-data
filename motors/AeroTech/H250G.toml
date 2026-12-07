@@ -1,0 +1,42 @@
+id = "tc:5f4294d200023100000001e3"
+simfile_id = "5f4294d20002e900000002a2"
+manufacturer_name = "AeroTech"
+common_name = "H250"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-29/240"
+propellant = "Mojave Green"
+listed_impulse = 231.0
+listed_average_thrust = 250.0
+listed_burn_time = 0.9
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_bf610b44-12b8-8643-7398-f146a428a70f?variant=42142321869014"
+price_usd = 47.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h250g-14a-mojave-green?variant=50855045857577"
+price_usd = 39.89
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-240-h250g-14a-mojave-green-model-rocket-motor-reload-kit-requires-fsd?variant=49177041404202"
+price_usd = 47.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/h250g?variant=607477366791"
+price_usd = 47.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

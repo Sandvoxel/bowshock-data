@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000023"
+simfile_id = "5f4294d20002e9000000027d"
+manufacturer_name = "AeroTech"
+common_name = "D21"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Blue Thunder"
+listed_impulse = 19.59
+listed_average_thrust = 20.84
+listed_burn_time = 0.94
+updated_on = "2019-04-17"

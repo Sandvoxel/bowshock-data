@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001de"
+simfile_id = "5f4294d20002e90000000411"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "K1750"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "AMW 54-2550"
+propellant = "Redline"
+listed_impulse = 2423.0
+listed_average_thrust = 1751.0
+listed_burn_time = 1.38
+updated_on = "2019-04-17"

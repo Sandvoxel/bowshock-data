@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000137"
+simfile_id = "5f4294d20002e9000000012e"
+manufacturer_name = "Loki Research"
+common_name = "K350"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "54/2800"
+propellant = "Loki White"
+listed_impulse = 2527.0
+listed_average_thrust = 350.0
+listed_burn_time = 6.36
+updated_on = "2020-09-03"

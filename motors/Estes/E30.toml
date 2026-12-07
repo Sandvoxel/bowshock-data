@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003e4"
+simfile_id = "5f4294d20002e900000007af"
+manufacturer_name = "Estes Industries"
+common_name = "E30"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 33.56
+listed_average_thrust = 32.95
+listed_burn_time = 1.02
+updated_on = "2020-12-02"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-pro-series-ii-e30-4t-rocket-motor-discontinued?variant=47850926932266"
+price_usd = 20.0
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

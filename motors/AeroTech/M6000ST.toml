@@ -1,0 +1,28 @@
+id = "tc:5f4294d2000231000000044d"
+simfile_id = "5f4294d20002e90000000869"
+manufacturer_name = "AeroTech"
+common_name = "M6000"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/10240"
+propellant = "Super Thunder"
+listed_impulse = 8247.1
+listed_average_thrust = 5958.9
+listed_burn_time = 1.38
+updated_on = "2022-05-11"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4897584d-57f2-f177-6024-093ddc32ce0c?variant=42142309712086"
+price_usd = 1005.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/m6000st?variant=607705071623"
+price_usd = 1005.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

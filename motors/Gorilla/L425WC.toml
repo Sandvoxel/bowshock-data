@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000306"
+simfile_id = "5f4294d20002e900000006cd"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "L425"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "75/3500"
+propellant = "White Cloud"
+listed_impulse = 3372.0
+listed_average_thrust = 424.0
+listed_burn_time = 7.95
+updated_on = "2019-04-17"

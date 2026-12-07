@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003ee"
+simfile_id = "5f4294d20002e900000007c0"
+manufacturer_name = "Cesaroni Technology"
+common_name = "O3400"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro98-6GXL"
+propellant = "Imax"
+listed_impulse = 21062.2
+listed_average_thrust = 3416.7
+listed_burn_time = 6.16
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-6gxl-i?variant=607659098119"
+price_usd = 2396.41
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

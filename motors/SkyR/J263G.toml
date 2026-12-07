@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000220"
+simfile_id = "5f4294d20002e9000000043e"
+manufacturer_name = "Sky Ripper Systems"
+common_name = "J263"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "54/550"
+propellant = "ABS/G, 830cc nitrous"
+listed_impulse = 1248.0
+listed_average_thrust = 323.0
+listed_burn_time = 3.5
+updated_on = "2019-04-17"

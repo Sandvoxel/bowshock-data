@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000009a"
+simfile_id = "5f4294d20002e900000002f3"
+manufacturer_name = "Cesaroni Technology"
+common_name = "H565"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro38-3G"
+delay_adjustable = true
+propellant = "Vmax"
+listed_impulse = 319.8
+listed_average_thrust = 565.0
+listed_burn_time = 0.5660177
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/320h565-14a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

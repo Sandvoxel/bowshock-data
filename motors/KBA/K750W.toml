@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001dd"
+simfile_id = "5f4294d20002e90000000412"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "K750"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "AMW 54-2550"
+propellant = "White Lightning"
+listed_impulse = 2468.0
+listed_average_thrust = 752.0
+listed_burn_time = 3.29
+updated_on = "2019-04-17"

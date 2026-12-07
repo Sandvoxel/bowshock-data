@@ -1,0 +1,35 @@
+id = "tc:5f4294d2000231000000011c"
+simfile_id = "5f4294d20002e90000000057"
+manufacturer_name = "AeroTech"
+common_name = "J420"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-38/720"
+propellant = "Redline"
+listed_impulse = 658.0
+listed_average_thrust = 420.0
+listed_burn_time = 1.5666667
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4faef875-f86b-8bf1-620f-a4d022b8da3f?variant=42142317543638"
+price_usd = 107.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j420r-14a-redline?variant=50855066829097"
+price_usd = 107.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j420r?variant=607503122439"
+price_usd = 107.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

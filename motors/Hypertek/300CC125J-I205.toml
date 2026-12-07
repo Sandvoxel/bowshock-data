@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000b6"
+simfile_id = "5f4294d20002e900000004ee"
+manufacturer_name = "Hypertek"
+common_name = "I205"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 469.0
+listed_average_thrust = 205.0
+listed_burn_time = 2.2878048
+updated_on = "2019-04-17"

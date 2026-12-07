@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002e2"
+simfile_id = "5f4294d20002e90000000698"
+manufacturer_name = "Animal Motor Works"
+common_name = "M1630"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "ABC 75-7600"
+propellant = "Tamed Tiger"
+listed_impulse = 8212.1
+listed_average_thrust = 1633.2
+listed_burn_time = 5.03
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000002c"
+simfile_id = "5f4294d20002e9000000044e"
+manufacturer_name = "AeroTech"
+common_name = "E12"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-R/C-24/20-40"
+propellant = "Blackjack"
+listed_impulse = 34.22
+listed_average_thrust = 11.22
+listed_burn_time = 3.05
+updated_on = "2019-04-17"

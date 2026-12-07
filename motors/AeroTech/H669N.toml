@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000009b"
+simfile_id = "5f4294d20002e9000000026a"
+manufacturer_name = "AeroTech"
+common_name = "H669"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-38/240"
+propellant = "Warp 9"
+listed_impulse = 221.0
+listed_average_thrust = 651.4
+listed_burn_time = 0.339
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h669n-p-warp-9?variant=50855052017961"
+price_usd = 46.54
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

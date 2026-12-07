@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001d0"
+simfile_id = "5f4294d20002e90000000275"
+manufacturer_name = "AeroTech"
+common_name = "G71"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "RMS-29/40-120"
+propellant = "Redline"
+listed_impulse = 107.0
+listed_average_thrust = 71.0
+listed_burn_time = 1.51
+updated_on = "2022-07-20"

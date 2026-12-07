@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002f5"
+simfile_id = "5f4294d20002e900000006f1"
+manufacturer_name = "Cesaroni Technology"
+common_name = "I224"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro29-6GXL"
+delay_adjustable = true
+propellant = "Classic"
+listed_impulse = 381.5
+listed_average_thrust = 223.8
+listed_burn_time = 1.7
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr29-6xl-c?variant=607610372103"
+price_usd = 69.39
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000f4"
+simfile_id = "5f4294d20002e900000004dd"
+manufacturer_name = "Ellis Mountain"
+common_name = "J228"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "SU 38x562"
+propellant = ""
+listed_impulse = 1115.3
+listed_average_thrust = 228.0
+listed_burn_time = 5.0
+updated_on = "2019-04-17"

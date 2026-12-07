@@ -1,0 +1,15 @@
+id = "tc:5f4294d20002310000000237"
+simfile_id = "5f4294d20002e90000000524"
+manufacturer_name = "Cesaroni Technology"
+common_name = "K590"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro54-6G"
+delay_adjustable = true
+propellant = "Classic/Dual Thrust"
+listed_impulse = 2397.6
+listed_average_thrust = 590.5
+listed_burn_time = 4.059
+updated_on = "2019-04-17"

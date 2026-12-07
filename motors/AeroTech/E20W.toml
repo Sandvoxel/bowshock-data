@@ -1,0 +1,62 @@
+id = "tc:5f4294d2000231000000030e"
+simfile_id = "5f4294d20002e9000000076d"
+manufacturer_name = "AeroTech"
+common_name = "E20"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 35.0
+listed_average_thrust = 21.8
+listed_burn_time = 1.6
+updated_on = "2022-07-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_67ab1ad6-2de3-ac36-f2a7-b5ae4cbf08e6?variant=42142340776150"
+price_usd = 38.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_6f227ac1-a56f-ef81-8397-6d0ad418b7be?variant=42142340808918"
+price_usd = 38.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-e20-white-lightning-24-mm-single-use-2-pack?variant=50855168508201"
+price_usd = 38.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-e20-white-lightning-24-mm-single-use-2-pack?variant=50855168540969"
+price_usd = 38.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-e20-white-lightning-24mm-single-use-model-rocket-motor-2-pack?variant=49177034359082"
+price_usd = 38.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-e20-white-lightning-24mm-single-use-model-rocket-motor-2-pack?variant=50788021371178"
+price_usd = 38.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

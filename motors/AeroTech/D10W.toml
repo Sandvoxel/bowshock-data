@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002e3"
+simfile_id = "5f4294d20002e9000000067b"
+manufacturer_name = "AeroTech"
+common_name = "D10"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 18.75
+listed_average_thrust = 13.39
+listed_burn_time = 1.4
+updated_on = "2022-07-20"

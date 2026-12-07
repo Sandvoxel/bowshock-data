@@ -1,0 +1,42 @@
+id = "tc:5f4294d2000231000000003b"
+simfile_id = "5f4294d20002e90000000452"
+manufacturer_name = "AeroTech"
+common_name = "F22"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-29/40-120"
+propellant = "Blackjack"
+listed_impulse = 65.0
+listed_average_thrust = 19.64
+listed_burn_time = 3.31
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_3b9b0b1e-10a7-5992-86c4-c86c67780c2d?variant=42142325866710"
+price_usd = 25.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_b3edb817-b2c0-a3c6-8575-8d8eb5427353?variant=42142325899478"
+price_usd = 25.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f22-7j-rms-29-40-120?variant=50855173456169"
+price_usd = 17.24
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f22-7j-rms-29-40-120?variant=50855173488937"
+price_usd = 17.24
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

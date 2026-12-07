@@ -1,0 +1,30 @@
+id = "tc:5f4294d200023100000001f9"
+simfile_id = "5f4294d20002e9000000044d"
+manufacturer_name = "AeroTech"
+common_name = "E11"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-24/40"
+propellant = "Blackjack"
+listed_impulse = 32.74
+listed_average_thrust = 11.57
+listed_burn_time = 2.83
+updated_on = "2022-07-20"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-e11-black-jack-rms-24-40-3-pack?variant=50855201997097"
+price_usd = 28.49
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-e11j-black-jack-model-rocket-motor-reload-kit-3-pack?variant=49546790633770"
+price_usd = 37.99
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

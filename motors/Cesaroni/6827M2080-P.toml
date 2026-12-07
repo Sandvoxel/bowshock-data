@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003ac"
+simfile_id = "5f4294d20002e90000000742"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M2080"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-6GXL"
+propellant = "Skidmark"
+listed_impulse = 6827.3
+listed_average_thrust = 2081.5
+listed_burn_time = 3.28
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-6gxl-sk?variant=607630393351"
+price_usd = 658.63
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000019b"
+simfile_id = "5f4294d20002e9000000050c"
+manufacturer_name = "R.A.T.T. Works"
+common_name = "M900"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "h 3716 cc (M700)"
+propellant = ""
+listed_impulse = 6463.49
+listed_average_thrust = 900.0
+listed_burn_time = 12.3
+updated_on = "2019-04-17"

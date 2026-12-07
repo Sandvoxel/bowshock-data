@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000171"
+simfile_id = "5f4294d20002e900000000bf"
+manufacturer_name = "Hypertek"
+common_name = "L535"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 2994.3
+listed_average_thrust = 535.0
+listed_burn_time = 5.5968223
+updated_on = "2019-04-17"

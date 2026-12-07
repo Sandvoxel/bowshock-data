@@ -1,0 +1,22 @@
+id = "tc:5f4294d20002310000000312"
+simfile_id = "5f4294d20002e900000006f2"
+manufacturer_name = "Cesaroni Technology"
+common_name = "I120"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-1G"
+delay_adjustable = true
+propellant = "Imax"
+listed_impulse = 501.8
+listed_average_thrust = 122.2
+listed_burn_time = 4.12
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-1g-i?variant=607636029447"
+price_usd = 95.24
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

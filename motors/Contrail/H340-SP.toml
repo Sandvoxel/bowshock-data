@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000098"
+simfile_id = "5f4294d20002e900000004a4"
+manufacturer_name = "Contrail Rockets"
+common_name = "H340"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 304.5
+listed_average_thrust = 321.0
+listed_burn_time = 0.95
+updated_on = "2019-04-17"

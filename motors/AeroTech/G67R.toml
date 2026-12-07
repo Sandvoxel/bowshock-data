@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000061"
+simfile_id = "5f4294d20002e90000000122"
+manufacturer_name = "AeroTech"
+common_name = "G67"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-38/120"
+propellant = "Redline"
+listed_impulse = 110.0
+listed_average_thrust = 67.0
+listed_burn_time = 1.641791
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_17083965-dbb8-439f-2987-75253560c158?variant=42142320197846"
+price_usd = 39.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g67r-14a-redline?variant=50855047758121"
+price_usd = 39.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g67r?variant=607595036679"
+price_usd = 39.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

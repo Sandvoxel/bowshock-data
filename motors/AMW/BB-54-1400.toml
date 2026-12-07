@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000159"
+simfile_id = "5f4294d20002e9000000047d"
+manufacturer_name = "Animal Motor Works"
+common_name = "K700"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 54-1400"
+propellant = "Blue Baboon"
+listed_impulse = 1650.0
+listed_average_thrust = 700.0
+listed_burn_time = 2.3
+updated_on = "2019-04-17"

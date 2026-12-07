@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000044"
+simfile_id = "5f4294d20002e90000000263"
+manufacturer_name = "Roadrunner Rocketry"
+common_name = "F35"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "SU 29x112"
+propellant = "Roadrunner propellant"
+listed_impulse = 78.0
+listed_average_thrust = 35.0
+listed_burn_time = 2.3
+updated_on = "2019-04-17"

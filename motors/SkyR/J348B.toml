@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000021f"
+simfile_id = "5f4294d20002e9000000043f"
+manufacturer_name = "Sky Ripper Systems"
+common_name = "J348"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "54/550"
+propellant = "ABS/B, 550cc nitrous"
+listed_impulse = 716.0
+listed_average_thrust = 324.0
+listed_burn_time = 2.2
+updated_on = "2019-04-17"

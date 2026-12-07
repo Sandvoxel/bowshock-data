@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000434"
+simfile_id = "5f4294d20002e90000000824"
+manufacturer_name = "Loki Research"
+common_name = "K527"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "54/2000"
+propellant = "Loki Red"
+listed_impulse = 1983.0
+listed_average_thrust = 526.0
+listed_burn_time = 3.9
+updated_on = "2019-04-17"

@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000009c"
+simfile_id = "5f4294d20002e9000000026b"
+manufacturer_name = "AeroTech"
+common_name = "H999"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-38/360"
+propellant = "Warp 9"
+listed_impulse = 319.9
+listed_average_thrust = 999.0
+listed_burn_time = 0.32022023
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h999n-p-warp-9?variant=50855056474409"
+price_usd = 61.74
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

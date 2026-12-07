@@ -1,0 +1,38 @@
+id = "tc:5f4294d2000231000000003c"
+simfile_id = "5f4294d20002e90000000453"
+manufacturer_name = "AeroTech"
+common_name = "F23"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = "Black Max"
+listed_impulse = 52.85
+listed_average_thrust = 23.81
+listed_burn_time = 2.22
+updated_on = "2023-11-08"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_38727e3b-71bc-62fb-3fd3-a9f319f219c7?variant=42142336418006"
+price_usd = 43.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f23-fast-jack-econojet-29-mm-single-use-2-pack?variant=50855180140841"
+price_usd = 35.19
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f23-fast-jack-econojet-29-mm-single-use-2-pack?variant=50855180173609"
+price_usd = 35.19
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

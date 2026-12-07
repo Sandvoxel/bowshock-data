@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000001"
+simfile_id = "5f4294d20002e90000000821"
+manufacturer_name = "Quest Aerospace"
+common_name = "1/8A0.3"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 0.218
+listed_average_thrust = 0.284
+listed_burn_time = 0.772
+updated_on = "2019-04-17"

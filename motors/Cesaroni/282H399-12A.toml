@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002c5"
+simfile_id = "5f4294d20002e9000000064d"
+manufacturer_name = "Cesaroni Technology"
+common_name = "H399"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro29-6G"
+delay_adjustable = true
+propellant = "White Thunder"
+listed_impulse = 282.2
+listed_average_thrust = 399.3
+listed_burn_time = 0.71
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr29-6g-wt?variant=607608340487"
+price_usd = 63.95
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

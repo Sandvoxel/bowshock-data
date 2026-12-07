@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000003fe"
+simfile_id = "5f4294d20002e900000007ed"
+manufacturer_name = "AeroTech"
+common_name = "N2220"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/15360"
+propellant = "Dark Matter"
+listed_impulse = 10657.0
+listed_average_thrust = 2199.0
+listed_burn_time = 5.4
+updated_on = "2019-04-17"

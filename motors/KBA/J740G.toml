@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000243"
+simfile_id = "5f4294d20002e9000000054c"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "J740"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 38-640"
+propellant = "Mojave Green"
+listed_impulse = 682.0
+listed_average_thrust = 815.0
+listed_burn_time = 0.9
+updated_on = "2019-04-17"

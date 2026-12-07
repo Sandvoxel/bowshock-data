@@ -1,0 +1,15 @@
+id = "tc:5f4294d20002310000000391"
+simfile_id = "5f4294d20002e9000000072f"
+manufacturer_name = "Cesaroni Technology"
+common_name = "G107"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro24-6G"
+delay_adjustable = true
+propellant = "White Thunder"
+listed_impulse = 139.1
+listed_average_thrust = 106.9
+listed_burn_time = 1.3
+updated_on = "2019-04-17"

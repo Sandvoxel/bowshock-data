@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002cd"
+simfile_id = "5f4294d20002e90000000652"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L640"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-6GXL"
+propellant = "Classic/Dual Thrust"
+listed_impulse = 2772.2
+listed_average_thrust = 638.4
+listed_burn_time = 4.28
+updated_on = "2019-04-17"

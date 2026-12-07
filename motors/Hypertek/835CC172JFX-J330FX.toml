@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000010a"
+simfile_id = "5f4294d20002e900000000df"
+manufacturer_name = "Hypertek"
+common_name = "J330"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 1051.1
+listed_average_thrust = 330.0
+listed_burn_time = 3.19
+updated_on = "2024-02-15"

@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000000df"
+simfile_id = "5f4294d20002e90000000061"
+manufacturer_name = "AeroTech"
+common_name = "J90"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/852"
+propellant = "White Lightning"
+listed_impulse = 707.0
+listed_average_thrust = 90.0
+listed_burn_time = 6.85
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_8391f186-1089-1656-ef21-2e63b5eb7402?variant=42142315020502"
+price_usd = 123.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j90w-14a-white-lightning?variant=50855073120553"
+price_usd = 104.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j90w?variant=607505776647"
+price_usd = 123.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

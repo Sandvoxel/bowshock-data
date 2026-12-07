@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000428"
+simfile_id = "5f4294d20002e9000000085a"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "M745"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "75/6000"
+propellant = "White Cloud"
+listed_impulse = 5367.96
+listed_average_thrust = 745.0
+listed_burn_time = 7.75
+updated_on = "2019-04-17"

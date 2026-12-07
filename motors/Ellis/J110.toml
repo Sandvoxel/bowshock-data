@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000e0"
+simfile_id = "5f4294d20002e900000004db"
+manufacturer_name = "Ellis Mountain"
+common_name = "J110"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "SU 54x276"
+propellant = ""
+listed_impulse = 751.2
+listed_average_thrust = 110.0
+listed_burn_time = 6.8
+updated_on = "2019-04-17"

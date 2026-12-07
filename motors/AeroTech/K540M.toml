@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000389"
+simfile_id = "5f4294d20002e9000000071b"
+manufacturer_name = "AeroTech"
+common_name = "K540"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-54/1706"
+propellant = "Metalstorm"
+listed_impulse = 1596.33
+listed_average_thrust = 557.4
+listed_burn_time = 2.85
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_74848d06-30e2-4d31-49a9-83ee1e94582c?variant=42142314397910"
+price_usd = 188.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k540m-14a-metalstorm-sparky?variant=50855080067369"
+price_usd = 159.59
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k540m?variant=607626067975"
+price_usd = 188.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

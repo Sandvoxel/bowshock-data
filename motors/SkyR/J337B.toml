@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000221"
+simfile_id = "5f4294d20002e9000000043d"
+manufacturer_name = "Sky Ripper Systems"
+common_name = "J337"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "54/830"
+propellant = "ABS/B, 830cc nitrous"
+listed_impulse = 1073.0
+listed_average_thrust = 347.0
+listed_burn_time = 3.0
+updated_on = "2019-04-17"

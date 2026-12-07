@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000003a"
+simfile_id = "5f4294d20002e9000000011d"
+manufacturer_name = "AeroTech"
+common_name = "F21"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "SU 24x95"
+propellant = "White Lightning"
+listed_impulse = 55.0
+listed_average_thrust = 21.0
+listed_burn_time = 2.5
+updated_on = "2021-06-13"

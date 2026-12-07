@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000452"
+simfile_id = "5f4294d20002e9000000086e"
+manufacturer_name = "AeroTech"
+common_name = "K990"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/2800"
+propellant = "Dark Matter"
+listed_impulse = 1867.0
+listed_average_thrust = 931.0
+listed_burn_time = 2.04
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_8d52cb4c-9d3d-8d2b-1a2b-733633eaa4ba?variant=42142313873622"
+price_usd = 287.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k990dm-14a-metalstorm-dark-matter?variant=50855249281321"
+price_usd = 244.14
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k990dm?variant=607704973319"
+price_usd = 287.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

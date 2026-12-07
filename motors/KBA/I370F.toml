@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000d6"
+simfile_id = "5f4294d20002e900000004fe"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "I370"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 38-640"
+propellant = ""
+listed_impulse = 634.3
+listed_average_thrust = 370.0
+listed_burn_time = 1.7
+updated_on = "2019-04-17"

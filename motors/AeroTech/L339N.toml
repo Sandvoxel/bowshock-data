@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000024d"
+simfile_id = "5f4294d20002e90000000793"
+manufacturer_name = "AeroTech"
+common_name = "L339"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-98/2560"
+propellant = "Warp 9"
+listed_impulse = 3042.9
+listed_average_thrust = 316.5
+listed_burn_time = 8.82
+updated_on = "2019-04-17"

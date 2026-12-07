@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000a9"
+simfile_id = "5f4294d20002e900000004ec"
+manufacturer_name = "Hypertek"
+common_name = "I136"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 507.0
+listed_average_thrust = 136.0
+listed_burn_time = 3.7279413
+updated_on = "2019-04-17"

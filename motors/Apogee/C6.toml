@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000018"
+simfile_id = "5f4294d20002e90000000491"
+manufacturer_name = "Apogee Components"
+common_name = "C6"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 9.98
+listed_average_thrust = 7.56
+listed_burn_time = 1.32
+updated_on = "2019-04-17"

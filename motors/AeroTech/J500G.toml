@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000001e5"
+simfile_id = "5f4294d20002e9000000029e"
+manufacturer_name = "AeroTech"
+common_name = "J500"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-38/720"
+propellant = "Mojave Green"
+listed_impulse = 723.0
+listed_average_thrust = 500.0
+listed_burn_time = 1.4
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_28e072e1-e5a5-97d3-f2eb-64d41a36c1e4?variant=42142317510870"
+price_usd = 107.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j500g-14a-mojave-green?variant=50855067320617"
+price_usd = 91.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j500g?variant=607503417351"
+price_usd = 107.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

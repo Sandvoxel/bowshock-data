@@ -1,0 +1,140 @@
+id = "tc:5f4294d2000231000000004b"
+simfile_id = "5f4294d20002e9000000045c"
+manufacturer_name = "AeroTech"
+common_name = "F52"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-29/40-120"
+propellant = "Blue Thunder"
+listed_impulse = 72.95
+listed_average_thrust = 51.37
+listed_burn_time = 1.42
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_340929fa-dfce-e77a-62d4-54e3faf158ba?variant=42142325702870"
+price_usd = 25.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_5f3c1dec-2baf-133d-0466-2d3a3c0b7998?variant=42142325604566"
+price_usd = 25.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_7a611801-ae04-c2f5-40e3-dfbd90aaa20c?variant=42142330716374"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_85136e9f-a89f-f595-76cf-9146994fb771?variant=42142330683606"
+price_usd = 43.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_f5da1f55-0034-c13d-9f5a-3ef5f1d395f1?variant=42142330749142"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_fa4c4dc9-47f3-9681-f129-ee5ea766a825?variant=42142325670102"
+price_usd = 25.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f52-blue-thunder-rms-29-40-120?variant=50855177486633"
+price_usd = 17.24
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f52-blue-thunder-rms-29-40-120?variant=50855177519401"
+price_usd = 17.24
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f52-blue-thunder-rms-29-40-120?variant=50855177552169"
+price_usd = 17.24
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/enerjet-by-aerotech-f52-classic-29-mm-single-use-2-pack?variant=50855284474153"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/enerjet-by-aerotech-f52-classic-29-mm-single-use-2-pack?variant=50855284506921"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/enerjet-by-aerotech-f52-classic-29-mm-single-use-2-pack?variant=50855284539689"
+price_usd = 49.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f52-11t?variant=607556993031"
+price_usd = 25.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f52-5c-enerjet-2-pack?variant=40411025408167"
+price_usd = 49.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f52-5t?variant=607556272135"
+price_usd = 25.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f52-8c-enerjet-2-pk?variant=40411041759399"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f52-8t?variant=607556665351"
+price_usd = 25.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

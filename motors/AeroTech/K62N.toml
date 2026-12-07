@@ -1,0 +1,14 @@
+id = "tc:63bb643e1d26f30004b4b077"
+simfile_id = "63bd1c3e292aef00048b8be1"
+manufacturer_name = "AeroTech"
+common_name = "K62"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Warp 9"
+listed_impulse = 1438.5
+listed_average_thrust = 62.54
+listed_burn_time = 23.1
+updated_on = "2023-01-09"

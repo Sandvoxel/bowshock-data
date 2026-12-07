@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000025a"
+simfile_id = "5f4294d20002e9000000056a"
+manufacturer_name = "Cesaroni Technology"
+common_name = "G185"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro38-1G"
+delay_adjustable = true
+propellant = "Vmax"
+listed_impulse = 128.0
+listed_average_thrust = 183.3
+listed_burn_time = 0.69
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/128g185-12a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

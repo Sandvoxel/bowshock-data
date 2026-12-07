@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000042d"
+simfile_id = "5f4294d20002e9000000085c"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "N1720"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "98/17500"
+propellant = "White Cloud"
+listed_impulse = 14236.77
+listed_average_thrust = 1720.0
+listed_burn_time = 8.3
+updated_on = "2019-04-17"

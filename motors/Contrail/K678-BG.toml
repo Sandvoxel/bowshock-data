@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000155"
+simfile_id = "5f4294d20002e900000004c6"
+manufacturer_name = "Contrail Rockets"
+common_name = "K678"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 1847.0
+listed_average_thrust = 661.0
+listed_burn_time = 2.8
+updated_on = "2019-04-17"

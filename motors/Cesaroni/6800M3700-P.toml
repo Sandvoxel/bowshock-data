@@ -1,0 +1,21 @@
+id = "tc:5f4294d20002310000000373"
+simfile_id = "5f4294d20002e900000006ec"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M3700"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-6G"
+propellant = "White Thunder"
+listed_impulse = 6800.0
+listed_average_thrust = 3710.0
+listed_burn_time = 1.83
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-6g-wt?variant=607626297351"
+price_usd = 715.78
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

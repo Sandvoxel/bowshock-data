@@ -1,0 +1,101 @@
+id = "tc:629ee7b1e0d0450004036826"
+simfile_id = "62a020cfe0d0450004037025"
+manufacturer_name = "Quest Aerospace"
+common_name = "E35"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 39.38
+listed_average_thrust = 33.81
+listed_burn_time = 1.08
+updated_on = "2022-06-07"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/quest-q-jet™-e35-11w-white-lightning-complete-2-motor-launch-pack-q6154?variant=43818819616982"
+price_usd = 27.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/quest-q-jet™-e35-5w-white-lightning-complete-2-motor-launch-pack-q6150?variant=43818802544854"
+price_usd = 27.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/quest-q-jet™-e35-8w-white-lightning-complete-2-motor-launch-pack-q6152?variant=43818818961622"
+price_usd = 27.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-q-jet-e35-white-lightning-complete-2-motor-launch-pack?variant=50855326187817"
+price_usd = 18.74
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-q-jet-e35-white-lightning-complete-2-motor-launch-pack?variant=50855326220585"
+price_usd = 18.74
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-q-jet-e35-white-lightning-complete-2-motor-launch-pack?variant=50855326253353"
+price_usd = 18.74
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-e35w?variant=47813906956586"
+price_usd = 27.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-e35w?variant=47813906989354"
+price_usd = 27.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-e35w?variant=47813907022122"
+price_usd = 27.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e35-11w-q-jet?variant=45043356172538"
+price_usd = 27.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e35-5w-q-jet?variant=45043333103866"
+price_usd = 27.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e35-8w-q-jet?variant=45043335102714"
+price_usd = 27.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

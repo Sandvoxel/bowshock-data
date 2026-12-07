@@ -1,0 +1,42 @@
+id = "tc:5f4294d2000231000000006d"
+simfile_id = "5f4294d20002e9000000011f"
+manufacturer_name = "AeroTech"
+common_name = "G104"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-29/100"
+propellant = "Blue Thunder"
+listed_impulse = 81.5
+listed_average_thrust = 104.0
+listed_burn_time = 1.0
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_b9af2c40-b982-7ea8-af21-fe3819d1d455?variant=42142322327766"
+price_usd = 31.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g104t-14a-blue-thunder-rms-29-100?variant=50855197770025"
+price_usd = 31.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-100-g104t-14a-blue-thunder-model-rocket-motor-reload-kit?variant=49177039536426"
+price_usd = 31.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g104t?variant=607603818503"
+price_usd = 31.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

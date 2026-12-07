@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000437"
+simfile_id = "5f4294d20002e90000000827"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "L1112"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "75/3500"
+propellant = "Blue Typhoon"
+listed_impulse = 3709.0
+listed_average_thrust = 1127.0
+listed_burn_time = 3.29
+updated_on = "2019-04-17"

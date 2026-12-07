@@ -1,0 +1,22 @@
+id = "tc:5f4294d20002310000000115"
+simfile_id = "5f4294d20002e90000000146"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J380"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro54-3G"
+delay_adjustable = true
+propellant = "Smoky Sam"
+listed_impulse = 1043.0
+listed_average_thrust = 382.0
+listed_burn_time = 2.73
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-3g-ss?variant=607488835591"
+price_usd = 159.2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000e2"
+simfile_id = "5f4294d20002e900000000cf"
+manufacturer_name = "Hypertek"
+common_name = "J120"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 757.5
+listed_average_thrust = 120.0
+listed_burn_time = 6.3125
+updated_on = "2019-04-17"

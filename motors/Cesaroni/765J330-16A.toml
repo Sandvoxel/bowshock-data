@@ -1,0 +1,28 @@
+id = "tc:5f4294d20002310000000108"
+simfile_id = "5f4294d20002e90000000138"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J330"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro38-6G"
+delay_adjustable = true
+propellant = "Classic"
+listed_impulse = 765.0
+listed_average_thrust = 325.29
+listed_burn_time = 2.26
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/765j330-16a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-6g-c?variant=607484936199"
+price_usd = 110.21
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

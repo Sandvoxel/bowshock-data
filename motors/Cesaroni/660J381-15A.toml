@@ -1,0 +1,28 @@
+id = "tc:5f4294d20002310000000287"
+simfile_id = "5f4294d20002e9000000066b"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J381"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "Pro38-6G"
+delay_adjustable = true
+propellant = "Skidmark"
+listed_impulse = 659.86
+listed_average_thrust = 380.56
+listed_burn_time = 1.6301
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/660j381-15a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-6g-sk?variant=607601098759"
+price_usd = 123.82
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

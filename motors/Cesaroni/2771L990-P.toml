@@ -1,0 +1,21 @@
+id = "tc:5f4294d20002310000000294"
+simfile_id = "5f4294d20002e9000000062a"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L990"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-6GXL"
+propellant = "Blue Streak"
+listed_impulse = 2771.0
+listed_average_thrust = 991.0
+listed_burn_time = 2.8
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-6gxl-b?variant=607609094151"
+price_usd = 299.37
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000001ea"
+simfile_id = "5f4294d20002e90000000427"
+manufacturer_name = "AeroTech"
+common_name = "I599"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/426"
+propellant = "Warp 9"
+listed_impulse = 404.87
+listed_average_thrust = 667.82
+listed_burn_time = 0.6
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_b1fdff40-9dc1-fea6-44fa-887706c88349?variant=42142315086038"
+price_usd = 91.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i599n-p-warp-9?variant=50855072530729"
+price_usd = 91.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i599n?variant=607505514503"
+price_usd = 91.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

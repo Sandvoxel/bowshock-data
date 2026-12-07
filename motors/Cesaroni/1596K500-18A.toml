@@ -1,0 +1,22 @@
+id = "tc:5f4294d20002310000000227"
+simfile_id = "5f4294d20002e90000000520"
+manufacturer_name = "Cesaroni Technology"
+common_name = "K500"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro54-4G"
+delay_adjustable = true
+propellant = "Red Lightning"
+listed_impulse = 1595.6
+listed_average_thrust = 498.2
+listed_burn_time = 3.2
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-4g-r?variant=607490408455"
+price_usd = 195.95
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

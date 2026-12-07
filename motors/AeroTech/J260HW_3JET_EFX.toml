@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000fb"
+simfile_id = "5f4294d20002e9000000046d"
+manufacturer_name = "AeroTech"
+common_name = "J260"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "RMS-54/1280"
+propellant = ""
+listed_impulse = 1170.22
+listed_average_thrust = 260.05
+listed_burn_time = 4.5
+updated_on = "2022-06-15"

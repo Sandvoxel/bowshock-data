@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000003af"
+simfile_id = "5f4294d20002e9000000073d"
+manufacturer_name = "Animal Motor Works"
+common_name = "K1075"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "AMW 54-2550"
+propellant = "Skidmark"
+listed_impulse = 2245.1
+listed_average_thrust = 1073.0
+listed_burn_time = 2.09
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001dc"
+simfile_id = "5f4294d20002e90000000410"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "I550"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "AMW 38-640"
+propellant = "Redline"
+listed_impulse = 575.0
+listed_average_thrust = 587.0
+listed_burn_time = 0.98
+updated_on = "2020-01-27"

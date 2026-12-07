@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000176"
+simfile_id = "5f4294d20002e9000000050b"
+manufacturer_name = "R.A.T.T. Works"
+common_name = "L600"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "h 1858 cc"
+propellant = ""
+listed_impulse = 3152.0
+listed_average_thrust = 600.0
+listed_burn_time = 7.1
+updated_on = "2019-04-17"

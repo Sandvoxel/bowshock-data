@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000031b"
+simfile_id = "5f4294d20002e900000006f3"
+manufacturer_name = "Animal Motor Works"
+common_name = "L1290"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "ABC 75-6000"
+propellant = "Skidmark"
+listed_impulse = 4701.1
+listed_average_thrust = 1291.4
+listed_burn_time = 3.64
+updated_on = "2019-04-17"

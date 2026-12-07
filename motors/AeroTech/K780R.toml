@@ -1,0 +1,35 @@
+id = "tc:5f4294d2000231000000015d"
+simfile_id = "5f4294d20002e9000000007b"
+manufacturer_name = "AeroTech"
+common_name = "K780"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-75/2560"
+propellant = "Redline"
+listed_impulse = 2371.0
+listed_average_thrust = 780.0
+listed_burn_time = 2.98
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_6a075c24-2d52-0900-36b3-3f1730c6416f?variant=42142312661206"
+price_usd = 227.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k780r-p-redline?variant=50855088980265"
+price_usd = 227.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k780r?variant=607511707655"
+price_usd = 227.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

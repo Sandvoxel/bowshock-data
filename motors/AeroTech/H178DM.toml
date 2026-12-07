@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000003c5"
+simfile_id = "5f4294d20002e9000000078e"
+manufacturer_name = "AeroTech"
+common_name = "H178"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-38/360"
+propellant = "Dark Matter"
+listed_impulse = 283.0
+listed_average_thrust = 162.0
+listed_burn_time = 1.74
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_994cb2b2-2ef7-d152-f012-719888477df3?variant=42142319739094"
+price_usd = 69.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h178dm-14a-metalstorm-dark-matter?variant=50855057391913"
+price_usd = 68.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/h178dm?variant=607645171719"
+price_usd = 69.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

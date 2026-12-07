@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000001ee"
+simfile_id = "5f4294d20002e90000000533"
+manufacturer_name = "AeroTech"
+common_name = "K513"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-54/1706"
+propellant = "Black Max"
+listed_impulse = 1496.27
+listed_average_thrust = 556.84
+listed_burn_time = 2.79
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k513fj-14a-fast-jack?variant=50855079903529"
+price_usd = 159.59
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

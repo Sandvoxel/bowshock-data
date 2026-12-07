@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000388"
+simfile_id = "5f4294d20002e9000000071a"
+manufacturer_name = "AeroTech"
+common_name = "J340"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-38/720"
+propellant = "Metalstorm"
+listed_impulse = 651.68
+listed_average_thrust = 354.1
+listed_burn_time = 1.836
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_84f663f8-d116-10d1-93fb-38aa5ad66621?variant=42142317805782"
+price_usd = 107.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j340m-14a-metalstorm-sparky?variant=50855238926633"
+price_usd = 91.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j340m?variant=607626133511"
+price_usd = 107.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

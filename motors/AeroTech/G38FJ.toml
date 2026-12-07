@@ -1,0 +1,28 @@
+id = "tc:5f4294d20002310000000057"
+simfile_id = "5f4294d20002e90000000462"
+manufacturer_name = "AeroTech"
+common_name = "G38"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = "Black Max"
+listed_impulse = 87.68
+listed_average_thrust = 40.22
+listed_burn_time = 2.18
+updated_on = "2026-09-03"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g38-black-jack-29-mm-single-use?variant=50855193542953"
+price_usd = 31.19
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g38-black-jack-29-mm-single-use?variant=50855193575721"
+price_usd = 31.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

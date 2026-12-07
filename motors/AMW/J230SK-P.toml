@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000264"
+simfile_id = "5f4294d20002e900000005ab"
+manufacturer_name = "Animal Motor Works"
+common_name = "J230"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 945.89
+listed_average_thrust = 231.84
+listed_burn_time = 4.08
+updated_on = "2019-04-17"

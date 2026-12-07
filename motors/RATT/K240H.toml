@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000130"
+simfile_id = "5f4294d20002e90000000103"
+manufacturer_name = "R.A.T.T. Works"
+common_name = "K240"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 1844.7
+listed_average_thrust = 240.0
+listed_burn_time = 7.68625
+updated_on = "2019-04-17"

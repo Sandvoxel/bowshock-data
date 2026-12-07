@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000001b"
+simfile_id = "5f4294d20002e90000000493"
+manufacturer_name = "Apogee Components"
+common_name = "D3"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 18.36
+listed_average_thrust = 2.87
+listed_burn_time = 6.39
+updated_on = "2019-04-17"

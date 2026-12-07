@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000001cc"
+simfile_id = "5f4294d20002e90000000290"
+manufacturer_name = "AeroTech"
+common_name = "J575"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-38/1080"
+propellant = "Black Max"
+listed_impulse = 798.116
+listed_average_thrust = 593.95
+listed_burn_time = 1.34
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j575fj-14a-fast-jack?variant=50855068369193"
+price_usd = 110.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

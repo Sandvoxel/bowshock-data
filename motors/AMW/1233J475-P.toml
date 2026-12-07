@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000289"
+simfile_id = "5f4294d20002e9000000061f"
+manufacturer_name = "Animal Motor Works"
+common_name = "J475"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "AMW 54-1400"
+propellant = "Blue Baboon"
+listed_impulse = 1233.4
+listed_average_thrust = 475.4
+listed_burn_time = 2.6
+updated_on = "2019-04-17"

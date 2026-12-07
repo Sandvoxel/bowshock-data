@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000144"
+simfile_id = "5f4294d20002e9000000048a"
+manufacturer_name = "Animal Motor Works"
+common_name = "K530"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 54-1400"
+propellant = "Green Gorilla"
+listed_impulse = 1401.58
+listed_average_thrust = 526.91
+listed_burn_time = 2.66
+updated_on = "2019-04-17"

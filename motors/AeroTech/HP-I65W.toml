@@ -1,0 +1,21 @@
+id = "tc:5f4294d20002310000000409"
+simfile_id = "5f4294d20002e900000007fa"
+manufacturer_name = "AeroTech"
+common_name = "I65"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 634.97
+listed_average_thrust = 80.16
+listed_burn_time = 7.92
+updated_on = "2022-08-31"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i65-p-white-lightning-54-mm-dms?variant=50855115653417"
+price_usd = 110.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

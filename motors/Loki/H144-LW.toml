@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000086"
+simfile_id = "5f4294d20002e90000000129"
+manufacturer_name = "Loki Research"
+common_name = "H144"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "38/240"
+propellant = "Loki White"
+listed_impulse = 239.25
+listed_average_thrust = 155.0
+listed_burn_time = 1.53
+updated_on = "2021-07-24"

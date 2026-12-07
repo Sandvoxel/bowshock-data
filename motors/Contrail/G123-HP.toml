@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000006e"
+simfile_id = "5f4294d20002e90000000498"
+manufacturer_name = "Contrail Rockets"
+common_name = "G123"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "38 16 S HP (140CC)"
+propellant = ""
+listed_impulse = 142.0
+listed_average_thrust = 123.0
+listed_burn_time = 1.15
+updated_on = "2019-04-17"

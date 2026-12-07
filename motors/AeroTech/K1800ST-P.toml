@@ -1,0 +1,35 @@
+id = "tc:62f9c49d6ae9e200040442ab"
+simfile_id = "62fa61998859e1000491b7e4"
+manufacturer_name = "AeroTech"
+common_name = "K1800"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-75/2560"
+propellant = "Super Thunder"
+listed_impulse = 2443.7
+listed_average_thrust = 1776.5
+listed_burn_time = 1.37
+updated_on = "2023-10-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/k1800st-ps-rms-75-5120-reload-kit-1-pack-11180p?variant=43832475222230"
+price_usd = 279.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k1800st-ps?variant=50855337394473"
+price_usd = 279.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k1800st-p?variant=43674295107834"
+price_usd = 279.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

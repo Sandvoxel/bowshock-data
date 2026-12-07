@@ -1,0 +1,98 @@
+id = "tc:5f4294d200023100000003f2"
+simfile_id = "5f4294d20002e900000007e5"
+manufacturer_name = "Estes Industries"
+common_name = "F15"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 49.61
+listed_average_thrust = 14.38
+listed_burn_time = 3.45
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/f15-0-engines?variant=50516589576497"
+price_usd = 33.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/f15-2-engines?variant=52038983221553"
+price_usd = 33.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/f15-4-engine-bulk-pack?variant=45583523414321"
+price_usd = 109.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/f15-4-engines?variant=50318733082929"
+price_usd = 33.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/f15-6-engines?variant=50317619691825"
+price_usd = 33.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/f15-8-engines?variant=50489282462001"
+price_usd = 33.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "modelrocketguy"
+url = "https://modelrocketguy.com/products/010032-estes-f15-6-engines-29mm?variant=45221350866978"
+price_usd = 33.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-f15?variant=47540590543146"
+price_usd = 33.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-f15?variant=47540590575914"
+price_usd = 33.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-f15?variant=47540590608682"
+price_usd = 33.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-f15?variant=47540590641450"
+price_usd = 33.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-f15?variant=51894336880938"
+price_usd = 33.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

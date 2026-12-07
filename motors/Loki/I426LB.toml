@@ -1,0 +1,14 @@
+id = "tc:66225d52b1ba54000208d807"
+simfile_id = "66229b94f873440002ab2f24"
+manufacturer_name = "Loki Research"
+common_name = "I426"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "38/480"
+propellant = "Loki Blue"
+listed_impulse = 505.04
+listed_average_thrust = 425.67
+listed_burn_time = 1.19
+updated_on = "2024-04-22"

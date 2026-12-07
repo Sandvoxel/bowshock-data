@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000019d"
+simfile_id = "5f4294d20002e900000004f6"
+manufacturer_name = "Hypertek"
+common_name = "M960"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 5126.0
+listed_average_thrust = 960.0
+listed_burn_time = 5.3395834
+updated_on = "2019-04-17"

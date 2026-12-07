@@ -1,0 +1,56 @@
+id = "tc:5f4294d20002310000000049"
+simfile_id = "5f4294d20002e9000000045b"
+manufacturer_name = "AeroTech"
+common_name = "F50"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "Blue Thunder"
+listed_impulse = 76.83
+listed_average_thrust = 53.73
+listed_burn_time = 1.43
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_1ecf9c8f-173d-320c-2f09-6b2be1926c75?variant=42142334550230"
+price_usd = 40.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_1f44b4e1-7906-e54f-d730-c340b6d89842?variant=42142334091478"
+price_usd = 40.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_24cdff8c-59d9-6dcb-a66e-8bc9babb0c2c?variant=42142335467734"
+price_usd = 40.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f50-blue-thunder-29-mm-single-use?variant=50855188758825"
+price_usd = 40.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f50-blue-thunder-29-mm-single-use?variant=50855188791593"
+price_usd = 40.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f50-blue-thunder-29-mm-single-use?variant=50855188824361"
+price_usd = 40.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

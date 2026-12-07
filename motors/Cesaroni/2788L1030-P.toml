@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000022a"
+simfile_id = "5f4294d20002e9000000051e"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L1030"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro54-6GXL"
+propellant = "Red Lightning"
+listed_impulse = 2787.9
+listed_average_thrust = 1031.0
+listed_burn_time = 2.7
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-6gxl-r?variant=607490572295"
+price_usd = 299.37
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

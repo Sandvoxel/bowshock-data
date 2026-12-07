@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000141"
+simfile_id = "5f4294d20002e9000000047a"
+manufacturer_name = "Animal Motor Works"
+common_name = "K475"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 54-1400"
+propellant = "White Wolf"
+listed_impulse = 1393.99
+listed_average_thrust = 474.15
+listed_burn_time = 2.94
+updated_on = "2019-04-17"

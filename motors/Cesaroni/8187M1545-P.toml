@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003ad"
+simfile_id = "5f4294d20002e90000000741"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M1545"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-6GXL"
+propellant = "Green3"
+listed_impulse = 8186.7
+listed_average_thrust = 1547.3
+listed_burn_time = 5.29
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-6gxl-g?variant=607630753799"
+price_usd = 658.63
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

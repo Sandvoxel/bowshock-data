@@ -1,0 +1,36 @@
+id = "tc:5f4294d20002310000000455"
+simfile_id = "5f4294d20002e90000000872"
+manufacturer_name = "AeroTech"
+common_name = "H283"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "DMS"
+delay_adjustable = true
+propellant = "Super Thunder"
+listed_impulse = 201.0
+listed_average_thrust = 283.0
+listed_burn_time = 0.7
+updated_on = "2026-02-24"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_3b93c88c-21ab-ae24-dc14-a061c82ff2e1?variant=42142329372886"
+price_usd = 61.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h283-15a-super-blue-thunder-38-mm-dms?variant=50855204192553"
+price_usd = 52.24
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/h283st?variant=607708610567"
+price_usd = 61.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

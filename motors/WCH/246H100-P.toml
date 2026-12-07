@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000007d"
+simfile_id = "5f4294d20002e90000000547"
+manufacturer_name = "West Coast Hybrids"
+common_name = "H100"
+motor_type = "hybrid"
+cert_org = "Canadian Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 266.0
+listed_average_thrust = 96.9
+listed_burn_time = 2.56
+updated_on = "2019-04-17"

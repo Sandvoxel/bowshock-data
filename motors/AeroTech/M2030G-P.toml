@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000212"
+simfile_id = "5f4294d20002e9000000042e"
+manufacturer_name = "AeroTech"
+common_name = "M2030"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "RMS-75/5120"
+propellant = "Mojave Green"
+listed_impulse = 5485.0
+listed_average_thrust = 2030.0
+listed_burn_time = 2.6
+updated_on = "2019-04-17"

@@ -1,0 +1,77 @@
+id = "tc:5f4294d20002310000000067"
+simfile_id = "5f4294d20002e90000000468"
+manufacturer_name = "AeroTech"
+common_name = "G79"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-29/120"
+propellant = "White Lightning"
+listed_impulse = 108.56
+listed_average_thrust = 79.0
+listed_burn_time = 1.42
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_68ec8c32-c7c1-b48f-bee3-dfd3d69ac87c?variant=42142322262230"
+price_usd = 34.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_699cb2cf-cf15-88bb-de37-63792c523ec9?variant=42142330159318"
+price_usd = 40.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g79-white-lightning-29-mm-single-use?variant=50855182106921"
+price_usd = 31.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g79-white-lightning-29-mm-single-use?variant=50855182139689"
+price_usd = 31.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g79-white-lightning-29-mm-single-use?variant=50855182172457"
+price_usd = 31.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g79w-14a-white-lightning-rms-29-120?variant=50855189479721"
+price_usd = 34.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-lms-g79w-white-lightning-29mm-single-use-model-rocket-motor?variant=49177035604266"
+price_usd = 40.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-120-g79w-14a-white-lightning-model-rocket-motor-reload-kit?variant=49177039831338"
+price_usd = 34.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g79w?variant=607601328135"
+price_usd = 34.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

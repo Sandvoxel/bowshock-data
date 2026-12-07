@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000125"
+simfile_id = "5f4294d20002e900000004bc"
+manufacturer_name = "Contrail Rockets"
+common_name = "J555"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "38 48 XF HP (735CC)"
+propellant = ""
+listed_impulse = 795.0
+listed_average_thrust = 497.0
+listed_burn_time = 1.6
+updated_on = "2019-04-17"

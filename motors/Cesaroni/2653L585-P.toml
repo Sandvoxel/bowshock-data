@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000002a0"
+simfile_id = "5f4294d20002e90000000636"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L585"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-2G"
+propellant = "Imax"
+listed_impulse = 2653.4
+listed_average_thrust = 583.8
+listed_burn_time = 4.55
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-2g-i?variant=607614009351"
+price_usd = 322.5
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

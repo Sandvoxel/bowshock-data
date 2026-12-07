@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002b4"
+simfile_id = "5f4294d20002e900000006c7"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "K630"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "54/1400"
+propellant = "White Cloud"
+listed_impulse = 1414.8
+listed_average_thrust = 631.0
+listed_burn_time = 2.24
+updated_on = "2019-04-17"

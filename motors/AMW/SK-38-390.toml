@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001d2"
+simfile_id = "5f4294d20002e90000000288"
+manufacturer_name = "Animal Motor Works"
+common_name = "I220"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "AMW 38-390"
+propellant = "Skidmark"
+listed_impulse = 358.0
+listed_average_thrust = 223.0
+listed_burn_time = 1.61
+updated_on = "2019-04-17"

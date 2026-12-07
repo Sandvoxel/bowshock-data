@@ -1,0 +1,142 @@
+id = "tc:5f4294d2000231000000045e"
+simfile_id = "5f4294d20002e900000008a4"
+manufacturer_name = "Quest Aerospace"
+common_name = "C12"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Black Max"
+listed_impulse = 9.8
+listed_average_thrust = 11.7
+listed_burn_time = 0.84
+updated_on = "2024-06-12"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_02cffe7b-3217-21bb-0753-a256b483be0a?variant=42142340448470"
+price_usd = 123.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_1b0341b4-06ad-e6aa-eb48-201167075aee?variant=42142333632726"
+price_usd = 61.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_20e49254-3424-5a63-2ae1-0fa5644734a1?variant=42142340415702"
+price_usd = 123.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_3456e407-41ad-606e-72a3-0fdf8a138f66?variant=42142333665494"
+price_usd = 61.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4dfa0eed-60c0-3c2b-5a4d-008f3b166200?variant=42142341103830"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_707eca90-a879-a2b0-a09e-7a1dcc9e2385?variant=42142341136598"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_f74677cb-2911-6bea-8a95-45b1d85b5b5b?variant=42142341038294"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-c12-q-jet-single-use-2-pack?variant=50855209992489"
+price_usd = 9.74
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-c12-q-jet-single-use-2-pack?variant=50855210025257"
+price_usd = 9.74
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-c12-q-jet-single-use-2-pack?variant=50855210058025"
+price_usd = 9.74
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c12-4-q-jet?variant=29306239057972"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c12-4fj-q-jet-12-pack?variant=46815093784826"
+price_usd = 61.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c12-4fj-q-jet-25-pack?variant=46815332401402"
+price_usd = 123.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c12-6-q-jet?variant=29306256621620"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c12-6fj-q-jet-12-pack?variant=46815125635322"
+price_usd = 61.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c12-6fj-q-jet-25-pack?variant=46815350456570"
+price_usd = 123.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

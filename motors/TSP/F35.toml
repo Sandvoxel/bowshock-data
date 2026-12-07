@@ -1,0 +1,14 @@
+id = "tc:66a0d4a4a8c15d000226a881"
+simfile_id = "66afbff81292070002368f61"
+manufacturer_name = "Piotr Tendera Rocket Motors"
+common_name = "F35"
+motor_type = "SU"
+cert_org = "Uncertified"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "composite"
+listed_impulse = 65.0
+listed_average_thrust = 35.0
+listed_burn_time = 2.0
+updated_on = "2024-07-24"

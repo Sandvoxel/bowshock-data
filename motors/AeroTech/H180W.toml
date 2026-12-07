@@ -1,0 +1,42 @@
+id = "tc:5f4294d2000231000000008b"
+simfile_id = "5f4294d20002e90000000013"
+manufacturer_name = "AeroTech"
+common_name = "H180"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-29/240"
+propellant = "White Lightning"
+listed_impulse = 217.7
+listed_average_thrust = 180.0
+listed_burn_time = 1.3
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_ce8bb1ff-d7df-14e6-9234-f9aa15ff31e8?variant=42142321967318"
+price_usd = 47.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h180w-14a-white-lightning?variant=50855044415785"
+price_usd = 47.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-240-h180w-14a-white-lightning-model-rocket-motor-reload-kit?variant=49177041305898"
+price_usd = 47.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/h180w?variant=607476514823"
+price_usd = 47.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

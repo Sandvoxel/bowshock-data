@@ -1,0 +1,77 @@
+id = "tc:5f4294d200023100000003b0"
+simfile_id = "5f4294d20002e9000000076c"
+manufacturer_name = "AeroTech"
+common_name = "F30"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = ""
+propellant = "Black Max"
+listed_impulse = 47.0
+listed_average_thrust = 30.4
+listed_burn_time = 1.55
+updated_on = "2022-07-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4377e88f-71eb-eb1b-c355-2bf84beb09c7?variant=42142340710614"
+price_usd = 28.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4994c553-20b3-4b07-da72-535d8bc812c7?variant=42142340645078"
+price_usd = 28.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_a1480d78-274c-0a25-80a3-cb0f39280e97?variant=42142336549078"
+price_usd = 28.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f30-fast-jack-24-mm-single-use?variant=50855249576233"
+price_usd = 19.12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f30-fast-jack-24-mm-single-use?variant=50855249609001"
+price_usd = 19.12
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f30-fast-jack-24-mm-single-use?variant=50855249641769"
+price_usd = 19.12
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/enerjet-by-aerotech-f30fj-classic-rocket-motor?variant=48389131567402"
+price_usd = 28.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/enerjet-by-aerotech-f30fj-classic-rocket-motor?variant=48389131600170"
+price_usd = 28.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/enerjet-by-aerotech-f30fj-classic-rocket-motor?variant=48389131632938"
+price_usd = 28.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000302"
+simfile_id = "5f4294d20002e900000006c9"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "K980"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "54/2550"
+propellant = "Black Lightning"
+listed_impulse = 2123.0
+listed_average_thrust = 981.0
+listed_burn_time = 2.17
+updated_on = "2019-04-17"

@@ -1,0 +1,28 @@
+id = "tc:5f4294d200023100000002e8"
+simfile_id = "5f4294d20002e90000000694"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J357"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro38-5G"
+delay_adjustable = true
+propellant = "Blue Streak"
+listed_impulse = 657.62
+listed_average_thrust = 357.0
+listed_burn_time = 1.845
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/658j357-17a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-5g-b?variant=607608700935"
+price_usd = 103.41
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

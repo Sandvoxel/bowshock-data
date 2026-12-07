@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000160"
+simfile_id = "5f4294d20002e90000000130"
+manufacturer_name = "Loki Research"
+common_name = "K960"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "54/2000"
+propellant = "Loki White"
+listed_impulse = 1946.45
+listed_average_thrust = 960.0
+listed_burn_time = 1.98
+updated_on = "2019-04-17"

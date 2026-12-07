@@ -1,0 +1,22 @@
+id = "tc:5f4294d20002310000000226"
+simfile_id = "5f4294d20002e90000000521"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J355"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro54-3G"
+delay_adjustable = true
+propellant = "Red Lightning"
+listed_impulse = 1189.5
+listed_average_thrust = 353.3
+listed_burn_time = 3.37
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-3g-r?variant=607490277383"
+price_usd = 161.93
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

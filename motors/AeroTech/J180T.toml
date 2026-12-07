@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000000ee"
+simfile_id = "5f4294d20002e9000000004f"
+manufacturer_name = "AeroTech"
+common_name = "J180"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/852"
+propellant = "Blue Thunder"
+listed_impulse = 764.0
+listed_average_thrust = 180.0
+listed_burn_time = 4.5
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_f5212d20-da76-a27f-867a-241839fac0fe?variant=42142314954966"
+price_usd = 123.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j180t-14a-blue-thunder?variant=50855073906985"
+price_usd = 104.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j180t?variant=607506071559"
+price_usd = 123.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

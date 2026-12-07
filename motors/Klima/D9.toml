@@ -1,0 +1,14 @@
+id = "tc:5f7697979503a10004898859"
+simfile_id = "5f8b0680d5fa3b000447e831"
+manufacturer_name = "Raketenmodellbau Klima"
+common_name = "D9"
+motor_type = "SU"
+cert_org = "Uncertified"
+availability = "regular"
+data_source = "mfr"
+case_info = ""
+propellant = "composite"
+listed_impulse = 20.0
+listed_average_thrust = 9.0
+listed_burn_time = 2.1
+updated_on = "2020-12-06"

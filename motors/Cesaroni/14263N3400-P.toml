@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000002f9"
+simfile_id = "5f4294d20002e900000006c2"
+manufacturer_name = "Cesaroni Technology"
+common_name = "N3400"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro98-6GXL"
+propellant = "Skidmark"
+listed_impulse = 14263.3
+listed_average_thrust = 3403.1
+listed_burn_time = 4.19
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-6gxl-sk?variant=607617941511"
+price_usd = 1588.08
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

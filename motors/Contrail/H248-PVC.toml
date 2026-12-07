@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000020d"
+simfile_id = "5f4294d20002e90000000303"
+manufacturer_name = "Contrail Rockets"
+common_name = "H248"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 261.5
+listed_average_thrust = 245.0
+listed_burn_time = 1.06
+updated_on = "2019-04-17"

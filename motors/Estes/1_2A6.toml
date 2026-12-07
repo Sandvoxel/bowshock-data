@@ -1,0 +1,36 @@
+id = "tc:5f4294d20002310000000007"
+simfile_id = "5f4294d20002e900000004e1"
+manufacturer_name = "Estes Industries"
+common_name = "1/2A6"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 1.13
+listed_average_thrust = 3.42
+listed_burn_time = 0.33
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/1-2a6-2-engines?variant=51459579642161"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-1-2a6-2?variant=47538242257194"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/1-2a6-2?variant=607595331591"
+price_usd = 11.29
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

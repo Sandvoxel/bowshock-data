@@ -1,0 +1,36 @@
+id = "tc:5f4294d20002310000000450"
+simfile_id = "5f4294d20002e9000000086c"
+manufacturer_name = "AeroTech"
+common_name = "K400"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+delay_adjustable = true
+propellant = "Classic"
+listed_impulse = 1304.0
+listed_average_thrust = 409.0
+listed_burn_time = 3.2
+updated_on = "2025-08-10"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_e4f00fc3-edc0-551b-b2fd-e6a61195baed?variant=42142328619222"
+price_usd = 216.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k400-14a-classic-54-mm-dms?variant=50855205044521"
+price_usd = 183.34
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k400c?variant=607704842247"
+price_usd = 216.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

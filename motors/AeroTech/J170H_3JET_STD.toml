@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000ed"
+simfile_id = "5f4294d20002e900000007ee"
+manufacturer_name = "AeroTech"
+common_name = "J170"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "RMS-54/1280"
+propellant = ""
+listed_impulse = 739.0
+listed_average_thrust = 170.0
+listed_burn_time = 4.4
+updated_on = "2022-06-15"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000c0"
+simfile_id = "5f4294d20002e9000000009f"
+manufacturer_name = "Cesaroni Technology"
+common_name = "I240"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "Pro38-4G"
+propellant = ""
+listed_impulse = 556.0
+listed_average_thrust = 240.0
+listed_burn_time = 2.0
+updated_on = "2019-04-17"

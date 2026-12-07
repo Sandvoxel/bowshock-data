@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000096"
+simfile_id = "5f4294d20002e900000004a2"
+manufacturer_name = "Contrail Rockets"
+common_name = "H300"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "38 20 F HP (185CC)"
+propellant = ""
+listed_impulse = 161.0
+listed_average_thrust = 259.0
+listed_burn_time = 0.62
+updated_on = "2019-04-17"

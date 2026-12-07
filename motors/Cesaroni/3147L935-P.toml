@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000002f6"
+simfile_id = "5f4294d20002e900000006ac"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L935"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-6GXL"
+propellant = "Imax"
+listed_impulse = 3146.8
+listed_average_thrust = 933.8
+listed_burn_time = 3.371
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-6gxl-i?variant=607611977735"
+price_usd = 347.0
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

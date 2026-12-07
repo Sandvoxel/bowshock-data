@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000082"
+simfile_id = "5f4294d20002e9000000000b"
+manufacturer_name = "AeroTech"
+common_name = "H125"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "SU 29x330"
+propellant = "White Lightning"
+listed_impulse = 299.4
+listed_average_thrust = 125.0
+listed_burn_time = 2.6
+updated_on = "2019-04-17"

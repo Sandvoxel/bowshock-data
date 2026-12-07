@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000052"
+simfile_id = "5f4294d20002e900000007ea"
+manufacturer_name = "AeroTech"
+common_name = "G25"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-29/120"
+propellant = "White Lightning"
+listed_impulse = 117.5
+listed_average_thrust = 22.17
+listed_burn_time = 5.3
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_c968e0dc-44a1-0a42-42dc-d69b16336291?variant=42142322294998"
+price_usd = 34.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g25-10a-white-lightning-rms-29-120?variant=50855178502441"
+price_usd = 29.44
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g25w?variant=607670075399"
+price_usd = 34.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

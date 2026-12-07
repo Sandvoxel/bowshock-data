@@ -1,0 +1,28 @@
+id = "tc:5f4294d200023100000003d4"
+simfile_id = "5f4294d20002e9000000079f"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J316"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro38-5G"
+delay_adjustable = true
+propellant = "Pink"
+listed_impulse = 654.3
+listed_average_thrust = 315.1
+listed_burn_time = 2.08
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/654j316-17a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-5g-p?variant=607646023687"
+price_usd = 103.41
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002bb"
+simfile_id = "5f4294d20002e90000000644"
+manufacturer_name = "Cesaroni Technology"
+common_name = "H175"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro29-4G"
+delay_adjustable = true
+propellant = "Smoky Sam"
+listed_impulse = 166.0
+listed_average_thrust = 175.1
+listed_burn_time = 0.95
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr29-4g-ss?variant=607607357447"
+price_usd = 47.62
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

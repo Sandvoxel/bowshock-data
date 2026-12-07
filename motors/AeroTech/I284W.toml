@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000000c5"
+simfile_id = "5f4294d20002e9000000003b"
+manufacturer_name = "AeroTech"
+common_name = "I284"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-38/600"
+propellant = "White Lightning"
+listed_impulse = 607.3
+listed_average_thrust = 284.0
+listed_burn_time = 1.94
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_6881af1d-e80d-377a-fdb8-80f89dd02b80?variant=42142318100694"
+price_usd = 92.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i284w-14a-38mm-rms-plus-white-lightning?variant=50855061979433"
+price_usd = 92.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i284w?variant=607502041095"
+price_usd = 92.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

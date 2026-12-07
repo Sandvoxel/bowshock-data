@@ -1,0 +1,35 @@
+id = "tc:5f4294d2000231000000038e"
+simfile_id = "5f4294d20002e9000000076a"
+manufacturer_name = "AeroTech"
+common_name = "L1520"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-75/3840"
+propellant = "Blue Thunder"
+listed_impulse = 3715.9
+listed_average_thrust = 1567.8
+listed_burn_time = 2.36
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_e6f35302-0dae-3222-db77-c5796a4803f3?variant=42142312431830"
+price_usd = 324.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-l1520t-ps-blue-thunder?variant=50855091077417"
+price_usd = 275.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/l1520t?variant=607635570695"
+price_usd = 324.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

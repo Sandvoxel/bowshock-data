@@ -1,0 +1,28 @@
+id = "tc:5f4294d20002310000000444"
+simfile_id = "5f4294d20002e9000000085f"
+manufacturer_name = "AeroTech"
+common_name = "L2500"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/5120"
+propellant = "Super Thunder"
+listed_impulse = 4668.0
+listed_average_thrust = 2504.0
+listed_burn_time = 1.86
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_47c99fff-89f2-1aa1-bca2-5d27ede0f382?variant=42142310400214"
+price_usd = 517.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/l2500st?variant=607705006087"
+price_usd = 517.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

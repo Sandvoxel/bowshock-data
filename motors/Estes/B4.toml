@@ -1,0 +1,42 @@
+id = "tc:5f4294d2000231000000000e"
+simfile_id = "5f4294d20002e90000000834"
+manufacturer_name = "Estes Industries"
+common_name = "B4"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 5.0
+listed_average_thrust = 4.17
+listed_burn_time = 1.03
+updated_on = "2025-09-26"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/b4-2-engines?variant=52136557019441"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/b4-4-engines?variant=51615494177073"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-b4?variant=47538439553322"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-b4?variant=47538439586090"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

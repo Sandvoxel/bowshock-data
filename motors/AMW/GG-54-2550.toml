@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000165"
+simfile_id = "5f4294d20002e9000000047f"
+manufacturer_name = "Animal Motor Works"
+common_name = "K1075"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 54-2550"
+propellant = "Green Gorilla"
+listed_impulse = 2392.47
+listed_average_thrust = 526.91
+listed_burn_time = 2.2
+updated_on = "2019-04-17"

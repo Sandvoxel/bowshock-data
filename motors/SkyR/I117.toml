@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000a3"
+simfile_id = "5f4294d20002e90000000154"
+manufacturer_name = "Sky Ripper Systems"
+common_name = "I117"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "38/580"
+propellant = ""
+listed_impulse = 591.62
+listed_average_thrust = 117.0
+listed_burn_time = 4.4
+updated_on = "2019-04-17"

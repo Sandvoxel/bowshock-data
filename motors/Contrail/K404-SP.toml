@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000013a"
+simfile_id = "5f4294d20002e900000004c3"
+manufacturer_name = "Contrail Rockets"
+common_name = "K404"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "75 40 S SP (2050CC)"
+propellant = ""
+listed_impulse = 2441.0
+listed_average_thrust = 379.0
+listed_burn_time = 6.4
+updated_on = "2019-04-17"

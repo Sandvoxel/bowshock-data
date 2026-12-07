@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003b3"
+simfile_id = "5f4294d20002e90000000766"
+manufacturer_name = "Cesaroni Technology"
+common_name = "N1800"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro98-4G"
+propellant = "White"
+listed_impulse = 10366.9
+listed_average_thrust = 1759.8
+listed_burn_time = 5.89
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-4g-w?variant=607636488199"
+price_usd = 952.57
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

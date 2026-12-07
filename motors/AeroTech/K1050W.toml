@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000024e"
+simfile_id = "5f4294d20002e90000000564"
+manufacturer_name = "AeroTech"
+common_name = "K1050"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-54/2800"
+propellant = "White Lightning"
+listed_impulse = 2426.35
+listed_average_thrust = 1132.92
+listed_burn_time = 2.14
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k1050w-p-white-lightning?variant=50855086326057"
+price_usd = 244.14
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

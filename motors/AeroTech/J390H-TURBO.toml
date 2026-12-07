@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000116"
+simfile_id = "5f4294d20002e9000000046e"
+manufacturer_name = "AeroTech"
+common_name = "J390"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "RMS-54/1280"
+propellant = ""
+listed_impulse = 1280.0
+listed_average_thrust = 390.0
+listed_burn_time = 3.28
+updated_on = "2022-06-15"

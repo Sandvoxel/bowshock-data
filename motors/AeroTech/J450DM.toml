@@ -1,0 +1,36 @@
+id = "tc:5f4294d2000231000000044f"
+simfile_id = "5f4294d20002e9000000086b"
+manufacturer_name = "AeroTech"
+common_name = "J450"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+delay_adjustable = true
+propellant = "Dark Matter"
+listed_impulse = 1055.0
+listed_average_thrust = 465.0
+listed_burn_time = 2.27
+updated_on = "2025-08-10"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_754bd768-f599-d784-167f-53c3f50c3be4?variant=42142328651990"
+price_usd = 188.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j450-14a-metalstorm-dark-matter-54-mm-dms?variant=50855204716841"
+price_usd = 188.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j450dm?variant=607704809479"
+price_usd = 188.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

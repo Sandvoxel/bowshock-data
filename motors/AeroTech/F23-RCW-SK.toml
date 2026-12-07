@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000003d"
+simfile_id = "5f4294d20002e90000000454"
+manufacturer_name = "AeroTech"
+common_name = "F23"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-R/C-32/60-100"
+propellant = "White Lightning"
+listed_impulse = 70.0
+listed_average_thrust = 23.0
+listed_burn_time = 3.47
+updated_on = "2022-07-20"

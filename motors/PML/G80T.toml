@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000069"
+simfile_id = "5f4294d20002e90000000422"
+manufacturer_name = "Public Missiles, Ltd."
+common_name = "G80"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "SU 29x124"
+propellant = ""
+listed_impulse = 116.25
+listed_average_thrust = 77.5
+listed_burn_time = 1.5
+updated_on = "2019-04-17"

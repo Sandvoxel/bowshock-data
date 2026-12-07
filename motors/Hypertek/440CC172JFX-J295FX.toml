@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000104"
+simfile_id = "5f4294d20002e900000004f2"
+manufacturer_name = "Hypertek"
+common_name = "J295"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 998.8
+listed_average_thrust = 295.0
+listed_burn_time = 3.3857627
+updated_on = "2019-04-17"

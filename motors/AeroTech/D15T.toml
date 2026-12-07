@@ -1,0 +1,46 @@
+id = "tc:5f4294d20002310000000022"
+simfile_id = "5f4294d20002e9000000027b"
+manufacturer_name = "AeroTech"
+common_name = "D15"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-24/40"
+propellant = "Blue Thunder"
+listed_impulse = 18.96
+listed_average_thrust = 16.49
+listed_burn_time = 1.15
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_2fae525a-c7be-a834-d077-34d94864c82a?variant=42142327505110"
+price_usd = 30.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-d15-blue-thunder-rms-24-40-3-pack?variant=50855200129321"
+price_usd = 23.24
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-d15-blue-thunder-rms-24-40-3-pack?variant=50855200162089"
+price_usd = 23.24
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-d15t-blue-thunder-model-rocket-motor-reload-kit-3-pack?variant=49177037799722"
+price_usd = 30.99
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

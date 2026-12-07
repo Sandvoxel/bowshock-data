@@ -1,0 +1,35 @@
+id = "tc:5f4294d2000231000000015a"
+simfile_id = "5f4294d20002e90000000079"
+manufacturer_name = "AeroTech"
+common_name = "K700"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/2560"
+propellant = "White Lightning"
+listed_impulse = 2261.0
+listed_average_thrust = 700.0
+listed_burn_time = 3.51
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_2233976f-37dc-f9c2-6351-8a5a60142c2f?variant=42142313971926"
+price_usd = 260.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k700w-p-white-lightning?variant=50855083901225"
+price_usd = 221.34
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k700w?variant=607510986759"
+price_usd = 260.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

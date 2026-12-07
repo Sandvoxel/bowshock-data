@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000002d3"
+simfile_id = "5f4294d20002e90000000667"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M1770"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-6G"
+propellant = "Skidmark"
+listed_impulse = 5933.4
+listed_average_thrust = 1776.8
+listed_burn_time = 3.34
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-6g-sk?variant=607615483911"
+price_usd = 606.92
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

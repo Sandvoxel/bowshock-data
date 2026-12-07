@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001c4"
+simfile_id = "5f4294d20002e900000004d1"
+manufacturer_name = "Contrail Rockets"
+common_name = "O6300"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 27244.0
+listed_average_thrust = 6353.57
+listed_burn_time = 4.29
+updated_on = "2019-04-17"

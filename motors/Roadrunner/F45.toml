@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001e1"
+simfile_id = "5f4294d20002e90000000295"
+manufacturer_name = "Roadrunner Rocketry"
+common_name = "F45"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "SU 29x93"
+propellant = "Rapid propellant"
+listed_impulse = 61.0
+listed_average_thrust = 45.0
+listed_burn_time = 1.4
+updated_on = "2019-04-17"

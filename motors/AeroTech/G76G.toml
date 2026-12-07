@@ -1,0 +1,98 @@
+id = "tc:5f4294d20002310000000214"
+simfile_id = "5f4294d20002e90000000439"
+manufacturer_name = "AeroTech"
+common_name = "G76"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-29/40-120"
+propellant = "Mojave Green"
+listed_impulse = 118.0
+listed_average_thrust = 76.0
+listed_burn_time = 1.5
+updated_on = "2022-07-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_029ad5bf-217e-3230-b70b-22a75e5f501c?variant=42142325309654"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_03d0f64b-7249-36ef-b4ad-c6eb940835ab?variant=42142325276886"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_357f40de-f60a-2860-9bdd-e11117a7e75e?variant=42142325342422"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g76-mojave-green-rms-29-40-120?variant=50855171522857"
+price_usd = 29.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g76-mojave-green-rms-29-40-120?variant=50855171555625"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g76-mojave-green-rms-29-40-120?variant=50855171588393"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-g76g-mojave-green-model-rocket-motor-reload-kit?variant=49177038618922"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-g76g-mojave-green-model-rocket-motor-reload-kit?variant=49273897419050"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-g76g-mojave-green-model-rocket-motor-reload-kit?variant=49273897451818"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g76-10g?variant=607559778311"
+price_usd = 29.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g76-4g?variant=607559319559"
+price_usd = 29.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g76-7g?variant=607559516167"
+price_usd = 29.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

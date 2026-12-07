@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000025b"
+simfile_id = "5f4294d20002e90000000570"
+manufacturer_name = "Cesaroni Technology"
+common_name = "H400"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro38-2G"
+delay_adjustable = true
+propellant = "Vmax"
+listed_impulse = 255.0
+listed_average_thrust = 396.0
+listed_burn_time = 0.64
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/255h400-13a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

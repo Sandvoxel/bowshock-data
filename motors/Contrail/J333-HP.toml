@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000010b"
+simfile_id = "5f4294d20002e900000004b7"
+manufacturer_name = "Contrail Rockets"
+common_name = "J333"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "38 48 M PVC (830CC)"
+propellant = ""
+listed_impulse = 733.0
+listed_average_thrust = 305.0
+listed_burn_time = 2.4
+updated_on = "2019-04-17"

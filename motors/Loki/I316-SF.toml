@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002ac"
+simfile_id = "5f4294d20002e900000005d6"
+manufacturer_name = "Loki Research"
+common_name = "I316"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "38/480"
+propellant = "Spitfire"
+listed_impulse = 408.58
+listed_average_thrust = 316.0
+listed_burn_time = 1.5
+updated_on = "2021-07-24"

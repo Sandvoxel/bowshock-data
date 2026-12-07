@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000463"
+simfile_id = "5f4294d20002e900000008ae"
+manufacturer_name = "AeroTech"
+common_name = "G11"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Super Thunder"
+listed_impulse = 139.0
+listed_average_thrust = 10.2
+listed_burn_time = 13.6
+updated_on = "2019-04-17"

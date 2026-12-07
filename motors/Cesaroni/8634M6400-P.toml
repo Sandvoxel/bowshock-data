@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000003ed"
+simfile_id = "5f4294d20002e900000007c1"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M6400"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro98-4G"
+propellant = "Vmax"
+listed_impulse = 8634.4
+listed_average_thrust = 6365.2
+listed_burn_time = 1.36
+updated_on = "2019-04-17"

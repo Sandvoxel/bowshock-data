@@ -1,0 +1,21 @@
+id = "tc:5f4294d20002310000000256"
+simfile_id = "5f4294d20002e90000000563"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "J520"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "Kosdon 38-640"
+propellant = "Kosdon Fast"
+listed_impulse = 645.93
+listed_average_thrust = 525.5
+listed_burn_time = 1.22
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j520-13a-white-lightning?variant=50855210615081"
+price_usd = 99.74
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

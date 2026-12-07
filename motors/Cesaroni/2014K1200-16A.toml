@@ -1,0 +1,22 @@
+id = "tc:5f4294d20002310000000260"
+simfile_id = "5f4294d20002e90000000590"
+manufacturer_name = "Cesaroni Technology"
+common_name = "K1200"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro54-5G"
+delay_adjustable = true
+propellant = "White Thunder"
+listed_impulse = 2014.0
+listed_average_thrust = 1194.0
+listed_burn_time = 1.69
+updated_on = "2026-08-13"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-5g-wt?variant=607489392647"
+price_usd = 239.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,21 @@
+id = "tc:5f4294d20002310000000238"
+simfile_id = "5f4294d20002e90000000523"
+manufacturer_name = "Cesaroni Technology"
+common_name = "N3180"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro98-6G"
+propellant = "Red Lightning"
+listed_impulse = 14200.1
+listed_average_thrust = 3179.3
+listed_burn_time = 4.47
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-6g-r?variant=607496863751"
+price_usd = 1336.32
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

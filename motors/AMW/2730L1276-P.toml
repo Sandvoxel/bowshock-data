@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002d4"
+simfile_id = "5f4294d20002e90000000670"
+manufacturer_name = "Animal Motor Works"
+common_name = "L1276"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "AMW 54-2550"
+propellant = "Red Rhino"
+listed_impulse = 2729.3
+listed_average_thrust = 1276.2
+listed_burn_time = 2.077
+updated_on = "2019-04-17"

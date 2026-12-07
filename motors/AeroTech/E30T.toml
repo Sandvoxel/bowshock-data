@@ -1,0 +1,62 @@
+id = "tc:5f4294d20002310000000034"
+simfile_id = "62431a34ee302a00044520da"
+manufacturer_name = "AeroTech"
+common_name = "E30"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Blue Thunder"
+listed_impulse = 33.56
+listed_average_thrust = 32.38
+listed_burn_time = 1.02
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_1272be91-0c3d-93aa-9113-99e9246a5089?variant=42142340841686"
+price_usd = 38.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_e44135e0-1cfb-9b51-82eb-3b3304e911fa?variant=42142340874454"
+price_usd = 38.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/enerjet-by-aerotech-e30-blue-thunder-24-mm-single-use-2-pack?variant=50855201669417"
+price_usd = 38.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/enerjet-by-aerotech-e30-blue-thunder-24-mm-single-use-2-pack?variant=50855201702185"
+price_usd = 38.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-e30-blue-thunder-24mm-single-use-model-rocket-motor-2-pack?variant=49177034391850"
+price_usd = 38.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-e30-blue-thunder-24mm-single-use-model-rocket-motor-2-pack?variant=50002206327082"
+price_usd = 38.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

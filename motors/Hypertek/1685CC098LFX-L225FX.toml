@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000016a"
+simfile_id = "5f4294d20002e900000000b7"
+manufacturer_name = "Hypertek"
+common_name = "L225"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 2788.7
+listed_average_thrust = 225.0
+listed_burn_time = 12.394222
+updated_on = "2019-04-17"

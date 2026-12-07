@@ -1,0 +1,35 @@
+id = "tc:5f4294d2000231000000010e"
+simfile_id = "5f4294d20002e900000002a7"
+manufacturer_name = "AeroTech"
+common_name = "J350"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "RMS-38/720"
+propellant = "White Lightning"
+listed_impulse = 697.4
+listed_average_thrust = 394.2
+listed_burn_time = 1.78
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_b9b02bd6-5b37-67c9-0266-b73badee40f6?variant=42142317773014"
+price_usd = 107.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j350w-14a-38mm-rms-plus-white-lightning?variant=50855066403113"
+price_usd = 107.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j350w?variant=607502925831"
+price_usd = 107.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000089"
+simfile_id = "5f4294d20002e90000000151"
+manufacturer_name = "Sky Ripper Systems"
+common_name = "H155"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "H 38/220"
+propellant = ""
+listed_impulse = 228.68
+listed_average_thrust = 155.0
+listed_burn_time = 1.69
+updated_on = "2019-04-17"

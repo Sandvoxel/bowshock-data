@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000005c"
+simfile_id = "5f4294d20002e90000000420"
+manufacturer_name = "Rocketvision Flight-Star"
+common_name = "G55"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "SU 24x177"
+propellant = ""
+listed_impulse = 119.57
+listed_average_thrust = 49.0
+listed_burn_time = 2.44
+updated_on = "2019-04-17"

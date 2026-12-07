@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000000c7"
+simfile_id = "5f4294d20002e9000000003d"
+manufacturer_name = "AeroTech"
+common_name = "I285"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-38/480"
+propellant = "Redline"
+listed_impulse = 420.0
+listed_average_thrust = 285.0
+listed_burn_time = 1.47
+updated_on = "2022-07-23"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_91ebb239-d4a4-a66f-a56f-4f9d85c4baad?variant=42142318592214"
+price_usd = 81.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i285r-14a-redline?variant=50855059915049"
+price_usd = 81.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i285r?variant=607501811719"
+price_usd = 81.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

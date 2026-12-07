@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000001cf"
+simfile_id = "5f4294d20002e90000000877"
+manufacturer_name = "AeroTech"
+common_name = "J1799"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/1280"
+propellant = "Warp 9"
+listed_impulse = 1214.8
+listed_average_thrust = 1963.39
+listed_burn_time = 0.61
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_6c181381-9d6a-db54-918f-06be861f93bc?variant=42142314692822"
+price_usd = 166.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j1799n-p-warp-9?variant=50855079280937"
+price_usd = 141.54
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j1799n?variant=607509151751"
+price_usd = 166.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,22 @@
+id = "tc:5f4294d20002310000000100"
+simfile_id = "5f4294d20002e90000000145"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J280"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro54-2G"
+delay_adjustable = true
+propellant = "Smoky Sam"
+listed_impulse = 716.5
+listed_average_thrust = 280.0
+listed_burn_time = 2.5589285
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-2g-ss?variant=607488737287"
+price_usd = 123.82
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

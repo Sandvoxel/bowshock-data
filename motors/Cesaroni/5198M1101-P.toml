@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000041d"
+simfile_id = "5f4294d20002e900000008a1"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M1101"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro75-4G"
+propellant = "White"
+listed_impulse = 5197.6
+listed_average_thrust = 1111.2
+listed_burn_time = 4.68
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-4g-w?variant=607676563463"
+price_usd = 428.65
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

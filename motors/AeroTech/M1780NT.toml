@@ -1,0 +1,35 @@
+id = "tc:5f4294d2000231000000030b"
+simfile_id = "5f4294d20002e9000000071d"
+manufacturer_name = "AeroTech"
+common_name = "M1780"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-75/5120"
+propellant = "New Blue Thunder"
+listed_impulse = 5783.0
+listed_average_thrust = 1859.0
+listed_burn_time = 3.1
+updated_on = "2020-11-26"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_a7721070-b112-f5a9-1fae-f6304bc3ff3b?variant=42142311809238"
+price_usd = 422.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-m1780nt-ps-new-blue-thunder?variant=50855094649129"
+price_usd = 358.14
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/m1780nt?variant=607621316615"
+price_usd = 422.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

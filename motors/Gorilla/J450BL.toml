@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001f5"
+simfile_id = "5f4294d20002e90000000346"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "J450"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "54/1400"
+propellant = "Black Lightning"
+listed_impulse = 1120.76
+listed_average_thrust = 442.46
+listed_burn_time = 2.57
+updated_on = "2019-04-17"

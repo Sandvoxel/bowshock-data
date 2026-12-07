@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000c8"
+simfile_id = "5f4294d20002e90000000268"
+manufacturer_name = "Animal Motor Works"
+common_name = "I285"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 38-390"
+propellant = "Green Gorilla"
+listed_impulse = 353.0
+listed_average_thrust = 285.0
+listed_burn_time = 1.49
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000003b5"
+simfile_id = "5f4294d20002e90000000785"
+manufacturer_name = "Animal Motor Works"
+common_name = "K935"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "AMW 54-1400"
+propellant = "Wild Wolf"
+listed_impulse = 1581.2
+listed_average_thrust = 933.2
+listed_burn_time = 1.7
+updated_on = "2019-04-17"

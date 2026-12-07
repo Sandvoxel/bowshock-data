@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000009e"
+simfile_id = "5f4294d20002e900000004d8"
+manufacturer_name = "Ellis Mountain"
+common_name = "I69"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "SU 29x406"
+propellant = ""
+listed_impulse = 369.0
+listed_average_thrust = 69.0
+listed_burn_time = 5.0
+updated_on = "2019-04-17"

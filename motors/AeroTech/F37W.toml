@@ -1,0 +1,28 @@
+id = "tc:5f4294d20002310000000045"
+simfile_id = "5f4294d20002e90000000458"
+manufacturer_name = "AeroTech"
+common_name = "F37"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-29/60"
+propellant = "White Lightning"
+listed_impulse = 50.67
+listed_average_thrust = 31.67
+listed_burn_time = 1.6
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f37-14a-white-lightning-rms-29-60?variant=50855190429993"
+price_usd = 24.69
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-60-f37w-14a-white-lightning-model-rocket-motor-reload-kit?variant=50788073406762"
+price_usd = 13.79
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

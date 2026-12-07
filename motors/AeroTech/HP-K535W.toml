@@ -1,0 +1,22 @@
+id = "tc:5f4294d2000231000000040a"
+simfile_id = "5f4294d20002e900000007ff"
+manufacturer_name = "AeroTech"
+common_name = "K535"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+delay_adjustable = true
+propellant = "White Lightning"
+listed_impulse = 1434.0
+listed_average_thrust = 535.0
+listed_burn_time = 2.8
+updated_on = "2025-08-10"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k535-14a-white-lightning-54-mm-dms?variant=50855116112169"
+price_usd = 183.34
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

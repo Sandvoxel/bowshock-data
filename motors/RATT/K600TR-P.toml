@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000038c"
+simfile_id = "692f10f500b9e000020f7816"
+manufacturer_name = "R.A.T.T. Works"
+common_name = "K600"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = "Tribrid: ABS/Alcohol/Nitrous"
+listed_impulse = 2170.0
+listed_average_thrust = 561.0
+listed_burn_time = 3.67
+updated_on = "2019-04-17"

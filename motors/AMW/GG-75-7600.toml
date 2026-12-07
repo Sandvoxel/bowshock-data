@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001b7"
+simfile_id = "5f4294d20002e90000000117"
+manufacturer_name = "Animal Motor Works"
+common_name = "M2500"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "AMW 75-7600"
+propellant = "Green Gorilla"
+listed_impulse = 7784.4
+listed_average_thrust = 2501.38
+listed_burn_time = 3.11
+updated_on = "2019-04-17"

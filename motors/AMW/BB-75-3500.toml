@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000189"
+simfile_id = "5f4294d20002e90000000481"
+manufacturer_name = "Animal Motor Works"
+common_name = "L1080"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 75-3500"
+propellant = "Blue Baboon"
+listed_impulse = 3700.0
+listed_average_thrust = 1080.0
+listed_burn_time = 3.37
+updated_on = "2019-04-17"

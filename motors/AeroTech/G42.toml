@@ -1,0 +1,14 @@
+id = "tc:5f7d3c0f606b5d00041d9f9b"
+simfile_id = "5f7d3f81606b5d00041da14b"
+manufacturer_name = "AeroTech"
+common_name = "G42"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 89.16
+listed_average_thrust = 42.0
+listed_burn_time = 2.56
+updated_on = "2020-10-07"

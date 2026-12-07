@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000022e"
+simfile_id = "5f4294d20002e9000000051a"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M1890"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro98-4G"
+propellant = "Red Lightning"
+listed_impulse = 9875.6
+listed_average_thrust = 1889.0
+listed_burn_time = 5.25
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-4g-r?variant=607496568839"
+price_usd = 952.57
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000013f"
+simfile_id = "5f4294d20002e90000000479"
+manufacturer_name = "Animal Motor Works"
+common_name = "K470"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 75-1700"
+propellant = "Super Tiger"
+listed_impulse = 1679.0
+listed_average_thrust = 470.0
+listed_burn_time = 3.7
+updated_on = "2019-04-17"

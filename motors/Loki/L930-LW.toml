@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000184"
+simfile_id = "5f4294d20002e9000000012d"
+manufacturer_name = "Loki Research"
+common_name = "L930"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "76/3600"
+propellant = "Loki White"
+listed_impulse = 3587.18
+listed_average_thrust = 930.0
+listed_burn_time = 3.79
+updated_on = "2019-04-17"

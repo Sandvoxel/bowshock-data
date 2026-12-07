@@ -1,0 +1,76 @@
+id = "tc:5f4294d20002310000000033"
+simfile_id = "5f4294d20002e9000000027f"
+manufacturer_name = "AeroTech"
+common_name = "E28"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-24/40"
+propellant = "Blue Thunder"
+listed_impulse = 39.69
+listed_average_thrust = 32.53
+listed_burn_time = 1.22
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_48987bfc-f6e5-416c-8b40-b57d122410dc?variant=42142327242966"
+price_usd = 42.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_50940c20-cf2e-41c0-2605-54f81ba5b39d?variant=42142327308502"
+price_usd = 42.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-e28-blue-thunder-rms-24-40-3-pack?variant=50855185711401"
+price_usd = 30.39
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-e28-blue-thunder-rms-24-40-3-pack?variant=50855185744169"
+price_usd = 30.39
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-e28t-blue-thunder-model-rocket-motor-reload-kit-3-pack?variant=49177037865258"
+price_usd = 42.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-e28t-blue-thunder-model-rocket-motor-reload-kit-3-pack?variant=51462111035690"
+price_usd = 42.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e28-4t?variant=607552995335"
+price_usd = 42.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e28-7t?variant=607609323527"
+price_usd = 42.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

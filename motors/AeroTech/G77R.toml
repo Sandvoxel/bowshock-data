@@ -1,0 +1,140 @@
+id = "tc:5f4294d20002310000000065"
+simfile_id = "5f4294d20002e90000000120"
+manufacturer_name = "AeroTech"
+common_name = "G77"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-29/120"
+propellant = "Redline"
+listed_impulse = 105.0
+listed_average_thrust = 77.0
+listed_burn_time = 1.3636364
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_557625bd-b2c2-d0f2-eaa9-0dd6441c90f2?variant=42142339924182"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_58bbbd3e-dd29-9605-e10e-23fe592d217a?variant=42142339989718"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_758869c8-a46d-40de-9ef7-457dff960f22?variant=42142322229462"
+price_usd = 34.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_89688001-c221-3206-dc75-d57faaa0f436?variant=42142330421462"
+price_usd = 40.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_fe541af0-aaba-cf0b-42f7-2742f151861a?variant=42142339956950"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g77-redline-29-mm-single-use?variant=50855182827817"
+price_usd = 31.19
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g77-redline-29-mm-single-use?variant=50855182860585"
+price_usd = 31.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g77-redline-29-mm-single-use?variant=50855182893353"
+price_usd = 31.19
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g77r-14a-redline-rms-29-120?variant=50855189938473"
+price_usd = 34.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-g77r-redline-29mm-single-use-model-rocket-motor?variant=49177035145514"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-g77r-redline-29mm-single-use-model-rocket-motor?variant=51461994053930"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-g77r-redline-29mm-single-use-model-rocket-motor?variant=51461994086698"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-lms-g77r-redline-29mm-single-use-model-rocket-motor?variant=49177035243818"
+price_usd = 40.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-120-g77r-14a-redline-model-rocket-motor-reload-kit?variant=49177040224554"
+price_usd = 34.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g77-10r?variant=607565021191"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g77-4r?variant=607564955655"
+price_usd = 43.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g77-7r?variant=607564988423"
+price_usd = 43.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g77r?variant=607601590279"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

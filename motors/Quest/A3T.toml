@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000038a"
+simfile_id = "5f4294d20002e900000007f5"
+manufacturer_name = "Quest Aerospace"
+common_name = "A3"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 1.71
+listed_average_thrust = 0.82
+listed_burn_time = 2.09
+updated_on = "2019-04-17"

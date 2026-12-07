@@ -1,0 +1,35 @@
+id = "tc:5f4294d2000231000000046b"
+simfile_id = "5f4294d20002e900000008b7"
+manufacturer_name = "AeroTech"
+common_name = "M2050"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-75/5120"
+propellant = "Propellant X"
+listed_impulse = 5493.35
+listed_average_thrust = 2047.6
+listed_burn_time = 2.7
+updated_on = "2021-02-14"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_7507ba39-b578-7535-990b-6c3c68bd6d5d?variant=42142311710934"
+price_usd = 429.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-m2050x-ps-propellant-x?variant=50855320420649"
+price_usd = 385.69
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/m2050x?variant=31762926174260"
+price_usd = 429.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

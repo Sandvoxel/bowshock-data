@@ -1,0 +1,22 @@
+id = "tc:5f4294d2000231000000041b"
+simfile_id = "5f4294d20002e9000000080b"
+manufacturer_name = "Cesaroni Technology"
+common_name = "K711"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-6G"
+delay_adjustable = true
+propellant = "White"
+listed_impulse = 2377.3
+listed_average_thrust = 710.4
+listed_burn_time = 3.35
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-6g-w?variant=607676399623"
+price_usd = 265.35
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

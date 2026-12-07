@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000019c"
+simfile_id = "5f4294d20002e900000004f7"
+manufacturer_name = "Hypertek"
+common_name = "M956"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 6421.0
+listed_average_thrust = 956.0
+listed_burn_time = 6.716527
+updated_on = "2019-04-17"

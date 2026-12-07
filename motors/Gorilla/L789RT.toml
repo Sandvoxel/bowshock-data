@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000027d"
+simfile_id = "5f4294d20002e900000005c2"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "L789"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "75/3500"
+propellant = "Red Twister"
+listed_impulse = 3251.78
+listed_average_thrust = 789.0
+listed_burn_time = 4.17
+updated_on = "2019-04-17"

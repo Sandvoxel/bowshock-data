@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000375"
+simfile_id = "5f4294d20002e900000006fc"
+manufacturer_name = "Quest Aerospace"
+common_name = "D8"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 18.59
+listed_average_thrust = 8.44
+listed_burn_time = 2.2
+updated_on = "2019-04-17"

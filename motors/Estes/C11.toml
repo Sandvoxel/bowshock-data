@@ -1,0 +1,124 @@
+id = "tc:5f4294d2000231000000001a"
+simfile_id = "5f4294d20002e900000004e8"
+manufacturer_name = "Estes Industries"
+common_name = "C11"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 8.8
+listed_average_thrust = 10.86
+listed_burn_time = 0.81
+updated_on = "2019-10-05"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/c11-0-engines?variant=51991730880817"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/c11-3-engine-bulk-pack?variant=44470273114417"
+price_usd = 82.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/c11-5-engines?variant=51682195538225"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/c11-7-engines?variant=51624787214641"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "modelrocketguy"
+url = "https://modelrocketguy.com/products/010025-estes-c11-3-engines-24mm?variant=45221307908130"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "modelrocketguy"
+url = "https://modelrocketguy.com/products/010026-estes-c11-5-engines-24mm?variant=45221324423202"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-c11?variant=47538490278186"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-c11?variant=47538490310954"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-c11?variant=47538490343722"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-c11?variant=47538490376490"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c11-0?variant=607622692871"
+price_usd = 9.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c11-3-12-pack?variant=36677675090087"
+price_usd = 56.99
+pack_qty = 12
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c11-3?variant=607596281863"
+price_usd = 9.99
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c11-5?variant=607621382151"
+price_usd = 9.99
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c11-7?variant=607621414919"
+price_usd = 9.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

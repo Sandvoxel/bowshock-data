@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000250"
+simfile_id = "5f4294d20002e900000005d5"
+manufacturer_name = "Loki Research"
+common_name = "H100"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "38/240"
+propellant = "Spitfire"
+listed_impulse = 200.0
+listed_average_thrust = 100.0
+listed_burn_time = 2.0
+updated_on = "2021-07-24"

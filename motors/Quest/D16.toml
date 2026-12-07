@@ -1,0 +1,134 @@
+id = "tc:5f4294d2000231000000045f"
+simfile_id = "5f4294d20002e90000000893"
+manufacturer_name = "Quest Aerospace"
+common_name = "D16"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Black Max"
+listed_impulse = 12.4
+listed_average_thrust = 15.6
+listed_burn_time = 0.79
+updated_on = "2024-06-12"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_167c0b55-4aba-827c-357f-546585db91e7?variant=42142333567190"
+price_usd = 85.49
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_2ffc3277-b2b9-17a1-7839-5efc6ec3d348?variant=42142340939990"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_32dcb20f-c57c-762d-d4bc-177be386e2d3?variant=42142340972758"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_3a6fb05e-4aef-ee70-0bd8-7344618d83aa?variant=42142333534422"
+price_usd = 85.49
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4d62cfe2-8dc5-e95d-6eb3-7fbaca85430e?variant=42142340382934"
+price_usd = 145.0
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_94cd14e5-0f10-5897-9928-51a49fd5e83a?variant=42142340350166"
+price_usd = 145.0
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_d1bbffaf-618b-a9f4-1842-a802956e087a?variant=42142341005526"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-d16-q-jet-single-use-2-pack?variant=50855209468201"
+price_usd = 11.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-d16-q-jet-single-use-2-pack?variant=50855209500969"
+price_usd = 11.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-d16-q-jet-single-use-2-pack?variant=50855209533737"
+price_usd = 11.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/d16-4-q-jet?variant=29306290667572"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/d16-4fj-q-jet-12-pack?variant=46815140774138"
+price_usd = 85.49
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/d16-6-q-jet?variant=29306300727348"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/d16-6fj-q-jet-12-pack?variant=46815152701690"
+price_usd = 85.49
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/d16-8-q-jet?variant=29306310164532"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

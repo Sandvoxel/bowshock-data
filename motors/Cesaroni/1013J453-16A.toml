@@ -1,0 +1,28 @@
+id = "tc:5f4294d200023100000003d3"
+simfile_id = "5f4294d20002e900000007d1"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J453"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro38-6GXL"
+delay_adjustable = true
+propellant = "White"
+listed_impulse = 1012.6
+listed_average_thrust = 452.7
+listed_burn_time = 2.24
+updated_on = "2021-02-26"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/1013j453-16a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-6gxl-w?variant=607645990919"
+price_usd = 129.27
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

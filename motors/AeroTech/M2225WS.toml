@@ -1,0 +1,21 @@
+id = "tc:63bb66061d26f30004b4b07e"
+simfile_id = "63bd1874292aef00048b8bda"
+manufacturer_name = "AeroTech"
+common_name = "M2225"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-75/5120"
+propellant = "Super White Lightning"
+listed_impulse = 5205.0
+listed_average_thrust = 2239.2
+listed_burn_time = 2.32
+updated_on = "2023-01-09"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-m2225ws-ps-super-white-lightning-new?variant=50855320781097"
+price_usd = 385.69
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

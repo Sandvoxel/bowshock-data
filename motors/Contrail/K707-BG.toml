@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000015b"
+simfile_id = "5f4294d20002e900000004c7"
+manufacturer_name = "Contrail Rockets"
+common_name = "K707"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "75 32 M BG (1400CC)"
+propellant = ""
+listed_impulse = 1385.82
+listed_average_thrust = 698.0
+listed_burn_time = 1.98
+updated_on = "2019-04-17"

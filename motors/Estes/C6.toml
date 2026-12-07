@@ -1,0 +1,84 @@
+id = "tc:5f4294d20002310000000015"
+simfile_id = "69eb2379c7d63000021d8c29"
+manufacturer_name = "Estes Industries"
+common_name = "C6"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 8.82
+listed_average_thrust = 4.74
+listed_burn_time = 1.86
+updated_on = "2019-10-05"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/c6-0-engines?variant=51717642420529"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/c6-3-engines?variant=51529597616433"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/c6-5-engine-bulk-pack?variant=44470353756465"
+price_usd = 109.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/c6-5-engine-flight-pack?variant=51608604803377"
+price_usd = 15.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/c6-5-engines?variant=51459933995313"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/c6-7-engines?variant=50800250159409"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-c6?variant=47538464424234"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-c6?variant=47538464457002"
+price_usd = 14.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-c6?variant=47538464489770"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-c6?variant=47538464522538"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

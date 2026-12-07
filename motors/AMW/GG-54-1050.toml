@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000114"
+simfile_id = "5f4294d20002e90000000473"
+manufacturer_name = "Animal Motor Works"
+common_name = "J370"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 54-1050"
+propellant = "Green Gorilla"
+listed_impulse = 1030.9
+listed_average_thrust = 365.57
+listed_burn_time = 2.82
+updated_on = "2019-04-17"

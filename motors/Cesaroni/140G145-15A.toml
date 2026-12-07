@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000003ea"
+simfile_id = "5f4294d20002e900000007db"
+manufacturer_name = "Cesaroni Technology"
+common_name = "G145"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "Pro24-6G"
+delay_adjustable = true
+propellant = "Pink"
+listed_impulse = 139.7
+listed_average_thrust = 145.2
+listed_burn_time = 0.96
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr24-6g-p?variant=607646646279"
+price_usd = 40.81
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

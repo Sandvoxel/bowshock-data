@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000003ca"
+simfile_id = "5f4294d20002e90000000796"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "M1465"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "98/11000"
+propellant = "Black Lightning"
+listed_impulse = 7532.0
+listed_average_thrust = 1465.0
+listed_burn_time = 5.11
+updated_on = "2019-04-17"

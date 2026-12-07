@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002af"
+simfile_id = "5f4294d20002e900000005e2"
+manufacturer_name = "Loki Research"
+common_name = "K830"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "54/2800"
+propellant = "Spitfire"
+listed_impulse = 2287.0
+listed_average_thrust = 835.0
+listed_burn_time = 2.73
+updated_on = "2019-04-17"

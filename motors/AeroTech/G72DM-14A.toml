@@ -1,0 +1,36 @@
+id = "tc:5f4294d20002310000000467"
+simfile_id = "5f4294d20002e900000008b3"
+manufacturer_name = "AeroTech"
+common_name = "G72"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+delay_adjustable = true
+propellant = "Dark Matter"
+listed_impulse = 105.02
+listed_average_thrust = 80.78
+listed_burn_time = 1.3
+updated_on = "2019-05-21"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_594e86fa-a9ad-ddf7-720f-d85e63000921?variant=42142329995478"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g72-14a-metalstorm-dark-matter-29-mm-dms?variant=50855248462121"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g72dm?variant=31306654679092"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

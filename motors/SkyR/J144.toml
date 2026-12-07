@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000e6"
+simfile_id = "5f4294d20002e90000000155"
+manufacturer_name = "Sky Ripper Systems"
+common_name = "J144"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = ""
+propellant = ""
+listed_impulse = 699.0
+listed_average_thrust = 144.0
+listed_burn_time = 4.8541665
+updated_on = "2019-04-17"

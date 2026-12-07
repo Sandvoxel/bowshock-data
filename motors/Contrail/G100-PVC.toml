@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000006b"
+simfile_id = "5f4294d20002e90000000497"
+manufacturer_name = "Contrail Rockets"
+common_name = "G100"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "38 16 S PVC (140CC)"
+propellant = ""
+listed_impulse = 146.0
+listed_average_thrust = 101.0
+listed_burn_time = 1.43
+updated_on = "2019-04-17"

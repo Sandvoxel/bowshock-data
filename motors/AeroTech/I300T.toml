@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000000cb"
+simfile_id = "5f4294d20002e9000000046a"
+manufacturer_name = "AeroTech"
+common_name = "I300"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-38/480"
+propellant = "Blue Thunder"
+listed_impulse = 426.51
+listed_average_thrust = 300.36
+listed_burn_time = 1.42
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_522f4d45-d44f-1c29-9acc-c56c0398beb0?variant=42142318198998"
+price_usd = 81.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i300t-14a-blue-thunder?variant=50855060439337"
+price_usd = 81.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i300t?variant=607501844487"
+price_usd = 81.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

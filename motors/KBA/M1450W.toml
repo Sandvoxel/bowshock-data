@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001df"
+simfile_id = "5f4294d20002e90000000413"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "M1450"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "AMW 75-7600"
+propellant = "White Lightning"
+listed_impulse = 7813.0
+listed_average_thrust = 1432.0
+listed_burn_time = 5.46
+updated_on = "2020-01-27"

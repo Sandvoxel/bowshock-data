@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000024a"
+simfile_id = "5f4294d20002e90000000532"
+manufacturer_name = "AeroTech"
+common_name = "J401"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-54/1280"
+propellant = "Black Max"
+listed_impulse = 1115.38
+listed_average_thrust = 408.88
+listed_burn_time = 2.8
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j401fj-l-fast-jack?variant=50855077773609"
+price_usd = 129.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

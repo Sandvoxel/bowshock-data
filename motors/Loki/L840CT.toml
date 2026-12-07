@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000043b"
+simfile_id = "5f4294d20002e90000000837"
+manufacturer_name = "Loki Research"
+common_name = "L840"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "76/3600"
+propellant = "Cocktail"
+listed_impulse = 3889.0
+listed_average_thrust = 834.0
+listed_burn_time = 4.6
+updated_on = "2019-04-17"

@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000000ad"
+simfile_id = "5f4294d20002e9000000002b"
+manufacturer_name = "AeroTech"
+common_name = "I154"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-38/480"
+propellant = "Blackjack"
+listed_impulse = 378.0
+listed_average_thrust = 154.0
+listed_burn_time = 2.99
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i154j-10a-black-jack?variant=50855058473257"
+price_usd = 69.34
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

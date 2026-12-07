@@ -1,0 +1,42 @@
+id = "tc:5f4294d2000231000000004d"
+simfile_id = "5f4294d20002e9000000011e"
+manufacturer_name = "AeroTech"
+common_name = "F62"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-29/60"
+propellant = "Blue Thunder"
+listed_impulse = 51.0
+listed_average_thrust = 62.0
+listed_burn_time = 1.13
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_39193c40-fdbe-6cf4-67d8-3aefd264da8e?variant=42142322393302"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f62t-14a-blue-thunder-rms-29-60?variant=50855190855977"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-60-f62t-14a-blue-thunder-model-rocket-motor-reload-kit?variant=49177039110442"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f62t?variant=607603851271"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

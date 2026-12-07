@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002ad"
+simfile_id = "5f4294d20002e900000005e0"
+manufacturer_name = "Loki Research"
+common_name = "M1200"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "76/6000"
+propellant = "Spitfire"
+listed_impulse = 5122.6
+listed_average_thrust = 1241.6
+listed_burn_time = 4.485
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000014f"
+simfile_id = "5f4294d20002e9000000047c"
+manufacturer_name = "Animal Motor Works"
+common_name = "K605"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 75-2500"
+propellant = "Red Rhino"
+listed_impulse = 2410.0
+listed_average_thrust = 605.0
+listed_burn_time = 3.97
+updated_on = "2019-04-17"

@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003df"
+simfile_id = "5f4294d20002e900000007bc"
+manufacturer_name = "Cesaroni Technology"
+common_name = "N2540"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro98-6GXL"
+propellant = "Green3"
+listed_impulse = 17907.0
+listed_average_thrust = 2543.4
+listed_burn_time = 7.04
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-6gxl-g?variant=607646416903"
+price_usd = 1838.47
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

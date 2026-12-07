@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000027c"
+simfile_id = "5f4294d20002e900000005c3"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "L985"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "75/3500"
+propellant = "Green Tornado"
+listed_impulse = 3580.0
+listed_average_thrust = 985.0
+listed_burn_time = 3.6
+updated_on = "2019-04-17"

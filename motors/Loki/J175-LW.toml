@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000206"
+simfile_id = "5f4294d20002e900000005d1"
+manufacturer_name = "Loki Research"
+common_name = "J175"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "54/1200"
+propellant = "Loki White"
+listed_impulse = 1146.3
+listed_average_thrust = 215.0
+listed_burn_time = 5.3
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000cf"
+simfile_id = "5f4294d20002e9000000026c"
+manufacturer_name = "Animal Motor Works"
+common_name = "I315"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "AMW 38-640"
+propellant = "Skidmark"
+listed_impulse = 572.0
+listed_average_thrust = 315.0
+listed_burn_time = 1.8
+updated_on = "2019-04-17"

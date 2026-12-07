@@ -1,0 +1,62 @@
+id = "tc:60ac76068dc4640004c24d93"
+simfile_id = "60ae6058d83fc60004c69f18"
+manufacturer_name = "Quest Aerospace"
+common_name = "B6"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 4.87
+listed_average_thrust = 4.22
+listed_burn_time = 1.17
+updated_on = "2021-05-25"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_23abe190-a867-8644-320e-a3ad43807f7d?variant=42142317215958"
+price_usd = 54.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_82ecf9a3-8256-460b-2be2-3cea2dd7a6d8?variant=42142317248726"
+price_usd = 12.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_8c4592e4-0080-de66-b83f-c7d806b6b954?variant=42142317281494"
+price_usd = 12.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_e85bdce0-465b-8123-0ae7-06bef4f9b20b?variant=42142317183190"
+price_usd = 110.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-b6-q-jet-single-use-2-pack?variant=50855286178089"
+price_usd = 8.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-b6-q-jet-single-use-2-pack?variant=50855286210857"
+price_usd = 8.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

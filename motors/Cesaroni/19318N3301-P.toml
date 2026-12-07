@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003c2"
+simfile_id = "5f4294d20002e90000000775"
+manufacturer_name = "Cesaroni Technology"
+common_name = "N3301"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro98-6GXL"
+propellant = "White"
+listed_impulse = 19317.6
+listed_average_thrust = 3294.3
+listed_burn_time = 5.86
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-6gxl-w?variant=607639437319"
+price_usd = 1588.08
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002d5"
+simfile_id = "5f4294d20002e90000000671"
+manufacturer_name = "Cesaroni Technology"
+common_name = "K780"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-5G"
+delay_adjustable = true
+propellant = "Blue Streak"
+listed_impulse = 2107.8003
+listed_average_thrust = 779.88
+listed_burn_time = 2.6962
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-5g-b?variant=607609028615"
+price_usd = 231.33
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

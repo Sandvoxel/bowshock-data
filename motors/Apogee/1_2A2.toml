@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000005"
+simfile_id = "5f4294d20002e9000000048c"
+manufacturer_name = "Apogee Components"
+common_name = "1/2A2"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 1.22
+listed_average_thrust = 1.94
+listed_burn_time = 0.63
+updated_on = "2019-04-17"

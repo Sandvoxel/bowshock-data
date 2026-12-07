@@ -1,0 +1,107 @@
+id = "tc:5f4294d2000231000000022f"
+simfile_id = "5f4294d20002e90000000511"
+manufacturer_name = "AeroTech"
+common_name = "F35"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-24/60"
+propellant = "White Lightning"
+listed_impulse = 57.1
+listed_average_thrust = 34.9
+listed_burn_time = 1.63
+updated_on = "2022-07-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_83baa3b6-73b8-bfe8-6125-2e00399c4098?variant=42142326653142"
+price_usd = 42.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_b13c3665-016c-a6b1-2394-28482d9cb1da?variant=42142326620374"
+price_usd = 42.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_f94d0f4d-032a-413d-9023-abb98d64aa4d?variant=42142326685910"
+price_usd = 42.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f35-white-lightning-24-mm-reloadable-2-pack?variant=50855186989353"
+price_usd = 28.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f35-white-lightning-24-mm-reloadable-2-pack?variant=50855187022121"
+price_usd = 28.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f35-white-lightning-24-mm-reloadable-2-pack?variant=50855187054889"
+price_usd = 28.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-60-f35w-white-lightning-model-rocket-motor-reload-kit-2-pack?variant=49177038029098"
+price_usd = 42.99
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-60-f35w-white-lightning-model-rocket-motor-reload-kit-2-pack?variant=49273907282218"
+price_usd = 42.99
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-60-f35w-white-lightning-model-rocket-motor-reload-kit-2-pack?variant=49273907314986"
+price_usd = 42.99
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f35-11w?variant=607554109447"
+price_usd = 42.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f35-5w?variant=607553847303"
+price_usd = 42.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f35-8w?variant=607553978375"
+price_usd = 42.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

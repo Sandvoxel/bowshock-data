@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000149"
+simfile_id = "5f4294d20002e90000000073"
+manufacturer_name = "AeroTech"
+common_name = "K560"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-75/2560"
+propellant = "White Lightning"
+listed_impulse = 2417.0
+listed_average_thrust = 560.0
+listed_burn_time = 4.09
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_81748741-42a6-c709-18a9-7c60a7cd7f04?variant=42142312693974"
+price_usd = 227.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k560w-ps-white-lightning?variant=50855088619817"
+price_usd = 192.84
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k560w?variant=607609487367"
+price_usd = 227.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

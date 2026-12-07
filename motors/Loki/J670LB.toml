@@ -1,0 +1,14 @@
+id = "tc:66225c88b1ba54000208d7b9"
+simfile_id = "66229756f873440002ab2cbc"
+manufacturer_name = "Loki Research"
+common_name = "J670"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "54/1200"
+propellant = "Loki Blue"
+listed_impulse = 1269.8
+listed_average_thrust = 669.88
+listed_burn_time = 1.89
+updated_on = "2024-07-08"

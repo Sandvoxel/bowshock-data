@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000f7"
+simfile_id = "5f4294d20002e900000004b3"
+manufacturer_name = "Contrail Rockets"
+common_name = "J245"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 643.5
+listed_average_thrust = 245.3
+listed_burn_time = 2.62
+updated_on = "2019-04-17"

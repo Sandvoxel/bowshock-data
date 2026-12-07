@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000000d"
+simfile_id = "5f4294d20002e9000000048e"
+manufacturer_name = "Apogee Components"
+common_name = "B2"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 4.82
+listed_average_thrust = 1.91
+listed_burn_time = 2.53
+updated_on = "2019-04-17"

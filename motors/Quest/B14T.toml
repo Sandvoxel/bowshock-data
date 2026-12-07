@@ -1,0 +1,107 @@
+id = "tc:6623d0bcf873440002ac79dc"
+simfile_id = "66253719f307ea0002dbd83d"
+manufacturer_name = "Quest Aerospace"
+common_name = "B14"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Blue Thunder"
+listed_impulse = 4.97
+listed_average_thrust = 13.0
+listed_burn_time = 0.38
+updated_on = "2024-04-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/quest-q-jet™-b14-3fj-blue-thunder-complete-2-motor-launch-pack-q6170?variant=46013068738774"
+price_usd = 13.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/quest-q-jet™-b14-5t-blue-thunder-complete-2-motor-launch-pack-q6172?variant=46013136502998"
+price_usd = 13.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/quest-q-jet™-b14-7t-blue-thunder-complete-2-motor-launch-pack-q6174?variant=46013158457558"
+price_usd = 13.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-b14-q-jet-blue-thunder-single-use-2-pack?variant=52701888184617"
+price_usd = 8.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-b14-q-jet-blue-thunder-single-use-2-pack?variant=52701890674985"
+price_usd = 8.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-b14-q-jet-blue-thunder-single-use-2-pack?variant=53170573541673"
+price_usd = 8.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-b14t?variant=49109088895274"
+price_usd = 13.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-b14t?variant=49109088928042"
+price_usd = 13.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-b14t?variant=49109088960810"
+price_usd = 13.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/b14-3t-q-jet-2-pk-copy?variant=46810949714170"
+price_usd = 13.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/b14-3t-q-jet-2-pk?variant=46810947223802"
+price_usd = 13.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/b14-5t-q-jet-2-pk-copy?variant=46810951844090"
+price_usd = 13.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

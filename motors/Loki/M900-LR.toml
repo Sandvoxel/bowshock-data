@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002f0"
+simfile_id = "5f4294d20002e90000000850"
+manufacturer_name = "Loki Research"
+common_name = "M900"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "76/6000"
+propellant = "Loki Red"
+listed_impulse = 5477.0
+listed_average_thrust = 920.0
+listed_burn_time = 6.0
+updated_on = "2019-11-22"

@@ -1,0 +1,56 @@
+id = "tc:6919f1512d19df0002c39fbb"
+simfile_id = "691a279d2d19df0002c3d279"
+manufacturer_name = "AeroTech"
+common_name = "G73"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Classic"
+listed_impulse = 128.64
+listed_average_thrust = 69.32
+listed_burn_time = 1.85
+updated_on = "2025-11-16"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/aerotech-classic-enerjet®-g73c-7c-enerjet®-30-29mm-single-use-rocket-motor-77308-copy?variant=48389239308502"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/aerotech-classic-enerjet®-g73c-enerjet®-30-29mm-single-use-rocket-motor-77311-copy-1?variant=48389237571798"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/aerotech-classic-enerjet®-g73c-enerjet®-30-29mm-single-use-rocket-motor-77311?variant=47704014684374"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g73-11c?variant=48998814155002"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g73-15c?variant=48998817562874"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g73-7c?variant=48998811599098"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

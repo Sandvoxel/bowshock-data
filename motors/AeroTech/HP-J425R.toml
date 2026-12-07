@@ -1,0 +1,22 @@
+id = "tc:5f4294d20002310000000408"
+simfile_id = "5f4294d20002e900000007fe"
+manufacturer_name = "AeroTech"
+common_name = "J425"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+delay_adjustable = true
+propellant = "Redline"
+listed_impulse = 680.33
+listed_average_thrust = 417.6
+listed_burn_time = 1.63
+updated_on = "2025-08-10"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j425-14a-redline-38-mm-dms?variant=50855115260201"
+price_usd = 97.84
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

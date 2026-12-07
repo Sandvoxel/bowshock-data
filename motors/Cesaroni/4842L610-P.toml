@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000001fc"
+simfile_id = "5f4294d20002e900000002ab"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L610"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro98-2G"
+propellant = "Classic"
+listed_impulse = 4842.0
+listed_average_thrust = 613.0
+listed_burn_time = 8.13
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-2g-c?variant=607494701063"
+price_usd = 468.11
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

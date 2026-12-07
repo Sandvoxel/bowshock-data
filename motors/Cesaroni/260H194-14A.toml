@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002df"
+simfile_id = "5f4294d20002e900000006a9"
+manufacturer_name = "Cesaroni Technology"
+common_name = "H194"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro29-5G"
+delay_adjustable = true
+propellant = "Red Lightning"
+listed_impulse = 260.3
+listed_average_thrust = 194.3
+listed_burn_time = 1.34
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr29-5g-r?variant=607611191303"
+price_usd = 54.42
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000013e"
+simfile_id = "5f4294d20002e9000000006d"
+manufacturer_name = "AeroTech"
+common_name = "K458"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/2560"
+propellant = "White Lightning"
+listed_impulse = 2464.6
+listed_average_thrust = 458.0
+listed_burn_time = 6.0
+updated_on = "2019-04-17"

@@ -1,0 +1,21 @@
+id = "tc:5f4294d20002310000000263"
+simfile_id = "619407d993bf5b000475eded"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L2375"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro75-4G"
+propellant = "White Thunder"
+listed_impulse = 4864.0
+listed_average_thrust = 2451.0
+listed_burn_time = 1.9
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-4g-wt?variant=607494569991"
+price_usd = 485.8
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

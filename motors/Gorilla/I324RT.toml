@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000277"
+simfile_id = "5f4294d20002e900000005bf"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "I324"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "38/640"
+propellant = "Red Twister"
+listed_impulse = 526.46
+listed_average_thrust = 324.0
+listed_burn_time = 1.65
+updated_on = "2019-04-17"

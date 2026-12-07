@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000466"
+simfile_id = "5f4294d20002e900000008b2"
+manufacturer_name = "Loki Research"
+common_name = "J474"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "38/740"
+propellant = "Cocktail"
+listed_impulse = 709.1
+listed_average_thrust = 474.0
+listed_burn_time = 1.49
+updated_on = "2019-04-28"

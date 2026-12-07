@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002ab"
+simfile_id = "5f4294d20002e900000005e6"
+manufacturer_name = "Alpha Hybrids"
+common_name = "I250"
+motor_type = "hybrid"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = ""
+propellant = ""
+listed_impulse = 540.0
+listed_average_thrust = 231.0
+listed_burn_time = 2.32
+updated_on = "2022-07-24"

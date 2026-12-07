@@ -1,0 +1,28 @@
+id = "tc:5f4294d200023100000001ec"
+simfile_id = "5f4294d20002e90000000428"
+manufacturer_name = "AeroTech"
+common_name = "J250"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/852"
+propellant = "Black Max"
+listed_impulse = 731.0
+listed_average_thrust = 250.0
+listed_burn_time = 2.9
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j250-14a-white-lightning-54-mm-dms?variant=50855184793897"
+price_usd = 149.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j250fj-14a-fast-jack?variant=50855074398505"
+price_usd = 128.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

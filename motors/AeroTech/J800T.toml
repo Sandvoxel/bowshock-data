@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000129"
+simfile_id = "5f4294d20002e9000000005f"
+manufacturer_name = "AeroTech"
+common_name = "J800"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/1280"
+propellant = "Blue Thunder"
+listed_impulse = 1229.11
+listed_average_thrust = 696.5
+listed_burn_time = 1.76
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_bc715def-b86b-5b7e-86e0-379be32d180b?variant=42142314561750"
+price_usd = 152.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j800t-14a-blue-thunder?variant=50855078822185"
+price_usd = 129.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j800t?variant=607508856839"
+price_usd = 152.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

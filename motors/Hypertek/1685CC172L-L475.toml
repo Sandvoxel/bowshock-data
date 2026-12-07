@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000170"
+simfile_id = "5f4294d20002e900000000bd"
+manufacturer_name = "Hypertek"
+common_name = "L475"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 2774.4
+listed_average_thrust = 475.0
+listed_burn_time = 5.8408422
+updated_on = "2019-04-17"

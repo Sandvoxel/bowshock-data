@@ -1,0 +1,91 @@
+id = "tc:5f4294d20002310000000010"
+simfile_id = "5f4294d20002e90000000414"
+manufacturer_name = "Estes Industries"
+common_name = "B6"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 4.33
+listed_average_thrust = 5.03
+listed_burn_time = 0.86
+updated_on = "2022-11-30"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/b6-0-b6-6-engine-bulk-pack?variant=44470358507825"
+price_usd = 99.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/b6-0-engines?variant=52143358050609"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/b6-2-engines?variant=51642365509937"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/b6-4-engine-bulk-pack?variant=44470359589169"
+price_usd = 99.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/b6-4-engine-flight-pack?variant=50583695294769"
+price_usd = 14.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/b6-4-engines?variant=51399857963313"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/b6-6-engines?variant=51681490927921"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-b6?variant=47538454135082"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-b6?variant=47538454167850"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-b6?variant=47538454528298"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-b6?variant=47538454561066"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

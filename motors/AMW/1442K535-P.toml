@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000026c"
+simfile_id = "5f4294d20002e900000005b8"
+manufacturer_name = "Animal Motor Works"
+common_name = "K535"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "AMW 54-1400"
+propellant = "Red Rhino"
+listed_impulse = 1441.8
+listed_average_thrust = 532.6
+listed_burn_time = 2.71
+updated_on = "2026-08-13"

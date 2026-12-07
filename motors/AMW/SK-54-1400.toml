@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000113"
+simfile_id = "5f4294d20002e9000000011a"
+manufacturer_name = "Animal Motor Works"
+common_name = "J365"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 54-1400"
+propellant = "Skidmark"
+listed_impulse = 1125.0
+listed_average_thrust = 365.0
+listed_burn_time = 3.16
+updated_on = "2019-04-17"

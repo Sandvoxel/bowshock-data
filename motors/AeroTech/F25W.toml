@@ -1,0 +1,70 @@
+id = "tc:5f4294d20002310000000040"
+simfile_id = "5f4294d20002e90000000455"
+manufacturer_name = "AeroTech"
+common_name = "F25"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 77.92
+listed_average_thrust = 25.55
+listed_burn_time = 3.05
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_732ee1d9-2b96-6249-e081-d67c296eae9f?variant=42142333993174"
+price_usd = 40.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_7cf36b7b-3bad-ffcc-6e33-4d66d7c21ab2?variant=42142333960406"
+price_usd = 35.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_8e71dffb-cf57-d98d-0d99-dfd523d49547?variant=42142334025942"
+price_usd = 40.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f25-white-lightning-29-mm-single-use?variant=50855189119273"
+price_usd = 27.0
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f25-white-lightning-29-mm-single-use?variant=50855189152041"
+price_usd = 27.0
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f25-white-lightning-29-mm-single-use?variant=50855189184809"
+price_usd = 27.0
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f25-4w?variant=607564169223"
+price_usd = 40.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f25-6w?variant=607564333063"
+price_usd = 40.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

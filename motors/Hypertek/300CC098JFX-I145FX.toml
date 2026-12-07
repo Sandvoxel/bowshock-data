@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000aa"
+simfile_id = "5f4294d20002e900000004ed"
+manufacturer_name = "Hypertek"
+common_name = "I145"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 541.0
+listed_average_thrust = 145.0
+listed_burn_time = 3.7310345
+updated_on = "2019-04-17"

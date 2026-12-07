@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002d6"
+simfile_id = "5f4294d20002e90000000672"
+manufacturer_name = "Cesaroni Technology"
+common_name = "K630"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-4G"
+delay_adjustable = true
+propellant = "Blue Streak"
+listed_impulse = 1679.4
+listed_average_thrust = 629.12
+listed_burn_time = 2.677
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-4g-b?variant=607608995847"
+price_usd = 195.95
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002f1"
+simfile_id = "5f4294d20002e9000000071c"
+manufacturer_name = "Loki Research"
+common_name = "M3000"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "76/8000"
+propellant = "Loki White"
+listed_impulse = 8838.0
+listed_average_thrust = 2946.0
+listed_burn_time = 3.0
+updated_on = "2019-04-17"

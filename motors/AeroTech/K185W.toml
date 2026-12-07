@@ -1,0 +1,35 @@
+id = "tc:5f4294d2000231000000012d"
+simfile_id = "5f4294d20002e90000000069"
+manufacturer_name = "AeroTech"
+common_name = "K185"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/1706"
+propellant = "White Lightning"
+listed_impulse = 1417.2
+listed_average_thrust = 185.0
+listed_burn_time = 6.87
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4408c1c5-c499-1bb3-26a1-153de0e98bf6?variant=42142314528982"
+price_usd = 188.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k185w-14a-white-lightning?variant=50855079477545"
+price_usd = 159.59
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k185w?variant=607509413895"
+price_usd = 188.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

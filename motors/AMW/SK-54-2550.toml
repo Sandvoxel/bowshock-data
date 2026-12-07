@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000162"
+simfile_id = "5f4294d20002e9000000047e"
+manufacturer_name = "Animal Motor Works"
+common_name = "K1000"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "AMW 54-2550"
+propellant = "Skidmark"
+listed_impulse = 2120.0
+listed_average_thrust = 1000.0
+listed_burn_time = 2.0
+updated_on = "2026-08-21"

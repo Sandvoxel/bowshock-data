@@ -1,0 +1,38 @@
+id = "tc:5f4294d20002310000000028"
+simfile_id = "5f4294d20002e90000000416"
+manufacturer_name = "Estes Industries"
+common_name = "E9"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 27.87
+listed_average_thrust = 9.02
+listed_burn_time = 3.09
+updated_on = "2021-07-31"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e9-4?variant=36677924520103"
+price_usd = 26.49
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e9-6?variant=36677987893415"
+price_usd = 26.49
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e9-8?variant=607598444551"
+price_usd = 26.49
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

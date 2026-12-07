@@ -1,0 +1,28 @@
+id = "tc:5f4294d2000231000000021a"
+simfile_id = "5f4294d20002e90000000433"
+manufacturer_name = "Cesaroni Technology"
+common_name = "I345"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro38-3G"
+delay_adjustable = true
+propellant = "White Thunder"
+listed_impulse = 407.58
+listed_average_thrust = 345.06
+listed_burn_time = 1.18
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/408i345-15a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-3g-wt?variant=607627149319"
+price_usd = 77.55
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

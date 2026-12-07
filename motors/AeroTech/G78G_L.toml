@@ -1,0 +1,84 @@
+id = "tc:5f4294d20002310000000230"
+simfile_id = "5f4294d20002e90000000513"
+manufacturer_name = "AeroTech"
+common_name = "G78"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Mojave Green"
+listed_impulse = 109.94
+listed_average_thrust = 79.9
+listed_burn_time = 1.38
+updated_on = "2022-07-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_2f02e4a3-fc68-8700-6983-b3495306a77e?variant=42142339825878"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_7d65fb5f-6907-59a2-baf8-772f06402164?variant=42142339891414"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_d9723a48-ee7f-7e71-c622-79d20eabe499?variant=42142339858646"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g78-mojave-green-29-mm-single-use?variant=50855182434601"
+price_usd = 31.19
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g78-mojave-green-29-mm-single-use?variant=50855182467369"
+price_usd = 31.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g78-mojave-green-29-mm-single-use?variant=50855182500137"
+price_usd = 31.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-g78g-mojave-green-29mm-single-use-model-rocket-motor?variant=49177035178282"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-g78g-mojave-green-29mm-single-use-model-rocket-motor?variant=51461995888938"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-g78g-mojave-green-29mm-single-use-model-rocket-motor?variant=51461995921706"
+price_usd = 43.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-lms-g78g-mojave-green-29mm-single-use-model-rocket-motor?variant=49177035538730"
+price_usd = 40.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

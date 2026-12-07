@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000002f7"
+simfile_id = "5f4294d20002e900000006b2"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M1790"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro98-4G"
+propellant = "Skidmark"
+listed_impulse = 8088.9
+listed_average_thrust = 1786.0
+listed_burn_time = 4.53
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-4g-sk?variant=607617515527"
+price_usd = 952.57
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

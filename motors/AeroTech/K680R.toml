@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000157"
+simfile_id = "5f4294d20002e9000000046f"
+manufacturer_name = "AeroTech"
+common_name = "K680"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-98/2560"
+propellant = "Redline"
+listed_impulse = 2358.0
+listed_average_thrust = 680.0
+listed_burn_time = 3.49
+updated_on = "2019-04-17"

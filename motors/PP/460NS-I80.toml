@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000a0"
+simfile_id = "5f4294d20002e90000000506"
+manufacturer_name = "Propulsion Polymers"
+common_name = "I80"
+motor_type = "hybrid"
+cert_org = "Canadian Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 460.0
+listed_average_thrust = 80.0
+listed_burn_time = 5.75
+updated_on = "2021-06-13"

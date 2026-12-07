@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000166"
+simfile_id = "5f4294d20002e90000000065"
+manufacturer_name = "AeroTech"
+common_name = "K1100"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/1706"
+propellant = "Blue Thunder"
+listed_impulse = 1472.0
+listed_average_thrust = 1100.0
+listed_burn_time = 1.61
+updated_on = "2026-05-19"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_63cb0ac6-6573-be54-7b08-7d5f1beb1684?variant=42142314201302"
+price_usd = 188.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k1100t-14a-blue-thunder?variant=50855081935145"
+price_usd = 159.59
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k1100t?variant=607510691847"
+price_usd = 188.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

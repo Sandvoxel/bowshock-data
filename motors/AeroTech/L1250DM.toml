@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003fd"
+simfile_id = "5f4294d20002e900000007ec"
+manufacturer_name = "AeroTech"
+common_name = "L1250"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-75/6400"
+propellant = "Dark Matter"
+listed_impulse = 4374.0
+listed_average_thrust = 1254.0
+listed_burn_time = 3.7
+updated_on = "2020-08-13"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-l1250dm-ps-metalstorm-dark-matter?variant=50855321174313"
+price_usd = 275.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

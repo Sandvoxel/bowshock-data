@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000006f"
+simfile_id = "5f4294d20002e9000000050f"
+manufacturer_name = "Sky Ripper Systems"
+common_name = "G125"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 145.0
+listed_average_thrust = 125.0
+listed_burn_time = 1.16
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:5f8b05a5d5fa3b000447e825"
+simfile_id = "5f8b05dad5fa3b000447e827"
+manufacturer_name = "Raketenmodellbau Klima"
+common_name = "B4"
+motor_type = "SU"
+cert_org = "Uncertified"
+availability = "regular"
+data_source = "mfr"
+case_info = ""
+propellant = "composite"
+listed_impulse = 5.0
+listed_average_thrust = 4.0
+listed_burn_time = 1.2
+updated_on = "2020-10-17"

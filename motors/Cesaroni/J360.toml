@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000112"
+simfile_id = "5f4294d20002e900000000a3"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J360"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "Pro38-6G"
+propellant = ""
+listed_impulse = 826.0
+listed_average_thrust = 360.0
+listed_burn_time = 1.9
+updated_on = "2019-04-17"

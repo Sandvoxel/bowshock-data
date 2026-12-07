@@ -1,0 +1,76 @@
+id = "tc:5f4294d20002310000000031"
+simfile_id = "5f4294d20002e9000000027e"
+manufacturer_name = "AeroTech"
+common_name = "E18"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-24/40"
+propellant = "White Lightning"
+listed_impulse = 36.54
+listed_average_thrust = 17.07
+listed_burn_time = 2.14
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_902a309c-4257-aa56-95c1-f454c861fc8a?variant=42142327374038"
+price_usd = 42.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_a82a8199-8dad-2913-46e1-548b329fc68e?variant=42142327406806"
+price_usd = 42.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-e18-white-lightning-rms-24-40-3-pack?variant=50855186235689"
+price_usd = 42.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-e18-white-lightning-rms-24-40-3-pack?variant=50855186268457"
+price_usd = 42.99
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-e18w-white-lightning-model-rocket-motor-reload-kit-3-pack?variant=49177037832490"
+price_usd = 42.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-e18w-white-lightning-model-rocket-motor-reload-kit-3-pack?variant=49177134367018"
+price_usd = 42.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e18-4w?variant=607552831495"
+price_usd = 42.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e18-7w?variant=607552897031"
+price_usd = 42.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

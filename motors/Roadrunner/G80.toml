@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000006a"
+simfile_id = "5f4294d20002e90000000264"
+manufacturer_name = "Roadrunner Rocketry"
+common_name = "G80"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "SU 29x140"
+propellant = "Rapid propellant"
+listed_impulse = 108.0
+listed_average_thrust = 80.0
+listed_burn_time = 1.4
+updated_on = "2019-04-17"

@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000003cf"
+simfile_id = "5f4294d20002e900000007d3"
+manufacturer_name = "Cesaroni Technology"
+common_name = "E31"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro24-1G"
+delay_adjustable = true
+propellant = "White Thunder"
+listed_impulse = 26.1
+listed_average_thrust = 30.8
+listed_burn_time = 0.85
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr24-1g-wt?variant=607645892615"
+price_usd = 24.48
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

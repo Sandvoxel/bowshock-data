@@ -1,0 +1,28 @@
+id = "tc:5f4294d20002310000000064"
+simfile_id = "5f4294d20002e90000000005"
+manufacturer_name = "AeroTech"
+common_name = "G75"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-29/180"
+propellant = "Blackjack"
+listed_impulse = 135.6
+listed_average_thrust = 75.0
+listed_burn_time = 2.43
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g75-13a-metalstorm-29-mm-dms?variant=50855256555817"
+price_usd = 37.04
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g75j-10a-black-jack?variant=50855041925417"
+price_usd = 33.24
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

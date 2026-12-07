@@ -1,0 +1,36 @@
+id = "tc:5f4294d20002310000000432"
+simfile_id = "5f4294d20002e9000000081f"
+manufacturer_name = "AeroTech"
+common_name = "H550"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "38 DMS"
+delay_adjustable = true
+propellant = "Super Thunder"
+listed_impulse = 312.0
+listed_average_thrust = 552.0
+listed_burn_time = 0.56
+updated_on = "2025-08-10"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h550-14a-super-blue-thunder-38-mm-dms?variant=50855169753385"
+price_usd = 59.84
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h550-14a-super-thunder-rms-plus-reload?variant=50855184204073"
+price_usd = 62.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/h550st?variant=607682396167"
+price_usd = 78.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

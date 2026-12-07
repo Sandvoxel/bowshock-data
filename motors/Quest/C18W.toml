@@ -1,0 +1,142 @@
+id = "tc:5f7d2f71606b5d00041d9aba"
+simfile_id = "5f8325318d60410004e91a0b"
+manufacturer_name = "Quest Aerospace"
+common_name = "C18"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "Fast White Lightning"
+listed_impulse = 9.83
+listed_average_thrust = 19.1
+listed_burn_time = 0.52
+updated_on = "2020-10-07"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_427bb969-60ff-adf2-17b3-5dc76ae55208?variant=42142331142358"
+price_usd = 123.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4ac802d0-609b-3e4c-69aa-a76bbef3ab72?variant=42142331338966"
+price_usd = 61.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_7e2d206c-b253-6d2f-0eb1-45ebb432b845?variant=42142331470038"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_95dc98f5-aeae-c0e5-8bd4-a0713d6c9846?variant=42142331502806"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_9acd8663-8f90-ad47-7674-b75f66983c52?variant=42142331273430"
+price_usd = 61.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_eb556f8c-39fe-db67-04d8-7c01b51722be?variant=42142331535574"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_f9a0d582-feab-3238-1f1c-da0ad4124cfa?variant=42142331109590"
+price_usd = 123.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-c18-q-jet-single-use-2-pack?variant=50855257342249"
+price_usd = 9.74
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-c18-q-jet-single-use-2-pack?variant=50855257375017"
+price_usd = 9.74
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-c18-q-jet-single-use-2-pack?variant=50855257407785"
+price_usd = 9.74
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c18-4w-2-pack-q-jet?variant=37434411319463"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c18-4w-q-jet-12-pack?variant=46815188091130"
+price_usd = 61.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c18-4w-q-jet-25-pack?variant=46815393513722"
+price_usd = 123.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c18-6w-2-pack-q-jet?variant=37434454311079"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c18-6w-q-jet-12-pack?variant=46815192908026"
+price_usd = 61.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/c18-6w-q-jet-25-pack?variant=46815424741626"
+price_usd = 123.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000004a"
+simfile_id = "5f4294d20002e90000000417"
+manufacturer_name = "Public Missiles, Ltd."
+common_name = "F50"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "SU 29x98"
+propellant = ""
+listed_impulse = 76.83
+listed_average_thrust = 53.73
+listed_burn_time = 1.43
+updated_on = "2019-04-17"

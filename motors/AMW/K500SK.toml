@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000249"
+simfile_id = "5f4294d20002e90000000531"
+manufacturer_name = "Animal Motor Works"
+common_name = "K500"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 75-2500"
+propellant = "Skidmark"
+listed_impulse = 1811.61
+listed_average_thrust = 459.05
+listed_burn_time = 3.95
+updated_on = "2019-04-17"

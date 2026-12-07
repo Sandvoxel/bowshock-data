@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000288"
+simfile_id = "5f4294d20002e9000000061e"
+manufacturer_name = "Animal Motor Works"
+common_name = "J440"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "AMW 54-1050"
+propellant = "Blue Baboon"
+listed_impulse = 1109.0
+listed_average_thrust = 441.7
+listed_burn_time = 2.48
+updated_on = "2019-04-17"

@@ -1,0 +1,70 @@
+id = "tc:5f4294d20002310000000009"
+simfile_id = "5f4294d20002e900000004e2"
+manufacturer_name = "Estes Industries"
+common_name = "A3"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 2.22
+listed_average_thrust = 2.2
+listed_burn_time = 1.01
+updated_on = "2025-11-21"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a3-2t-engines?variant=52968869003569"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a3-4t-engine-flight-pack?variant=49767747027249"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a3-4t-engines?variant=51642497466673"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a3-6t-engines?variant=54149864882481"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "modelrocketguy"
+url = "https://modelrocketguy.com/products/010013-estes-a3-4t-engines-13mm?variant=50457006506018"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-a3?variant=47538388369706"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-a3?variant=47538388402474"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-a3?variant=47538388435242"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

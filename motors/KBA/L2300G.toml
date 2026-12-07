@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000244"
+simfile_id = "5f4294d20002e9000000089f"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "L2300"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 54-2550"
+propellant = "Mojave Green"
+listed_impulse = 2756.0
+listed_average_thrust = 2435.0
+listed_burn_time = 1.25
+updated_on = "2020-01-27"

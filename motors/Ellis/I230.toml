@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000bf"
+simfile_id = "5f4294d20002e900000000a9"
+manufacturer_name = "Ellis Mountain"
+common_name = "I230"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "38X387.4 38X416(D)"
+propellant = ""
+listed_impulse = 540.0
+listed_average_thrust = 230.0
+listed_burn_time = 3.07
+updated_on = "2019-04-17"

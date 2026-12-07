@@ -1,0 +1,14 @@
+id = "tc:5f8b0753d5fa3b000447e835"
+simfile_id = "5f8b0767d5fa3b000447e837"
+manufacturer_name = "Raketenmodellbau Klima"
+common_name = "D3"
+motor_type = "SU"
+cert_org = "Uncertified"
+availability = "regular"
+data_source = "mfr"
+case_info = ""
+propellant = "composite"
+listed_impulse = 17.4
+listed_average_thrust = 3.0
+listed_burn_time = 5.5
+updated_on = "2020-10-27"

@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002d8"
+simfile_id = "5f4294d20002e90000000674"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J293"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-2G"
+delay_adjustable = true
+propellant = "Blue Streak"
+listed_impulse = 837.87
+listed_average_thrust = 292.69
+listed_burn_time = 2.8479
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-2g-b?variant=607608930311"
+price_usd = 126.54
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

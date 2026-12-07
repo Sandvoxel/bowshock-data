@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000136"
+simfile_id = "5f4294d20002e900000004c2"
+manufacturer_name = "Contrail Rockets"
+common_name = "K321"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "54 48 M BG (1490CC)"
+propellant = ""
+listed_impulse = 1569.9
+listed_average_thrust = 320.5
+listed_burn_time = 4.89
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:61ec46faa1cd0a000491cf48"
+simfile_id = "61ec5d89a1cd0a000491cffd"
+manufacturer_name = "Estes Industries"
+common_name = "L2350"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 3886.0
+listed_average_thrust = 2129.0
+listed_burn_time = 1.82
+updated_on = "2022-01-22"

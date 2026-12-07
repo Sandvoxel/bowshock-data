@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003dc"
+simfile_id = "5f4294d20002e900000007c6"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L1350"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-3G"
+propellant = "C-Star"
+listed_impulse = 4263.1
+listed_average_thrust = 1349.6
+listed_burn_time = 3.16
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-3g-cs?variant=607646384135"
+price_usd = 329.31
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

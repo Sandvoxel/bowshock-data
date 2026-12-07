@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000275"
+simfile_id = "5f4294d20002e900000005c1"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "H186"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "38/390"
+propellant = "Red Twister"
+listed_impulse = 312.12
+listed_average_thrust = 186.0
+listed_burn_time = 1.69
+updated_on = "2019-04-17"

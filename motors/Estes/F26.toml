@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000003e5"
+simfile_id = "5fc5ac0c995c080004e6edc8"
+manufacturer_name = "Estes Industries"
+common_name = "F26"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 62.19
+listed_average_thrust = 26.96
+listed_burn_time = 2.31
+updated_on = "2019-10-05"

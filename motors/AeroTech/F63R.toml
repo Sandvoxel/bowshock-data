@@ -1,0 +1,45 @@
+id = "tc:5f4294d20002310000000461"
+simfile_id = "5f4294d20002e90000000899"
+manufacturer_name = "AeroTech"
+common_name = "F63"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-24/60"
+propellant = "Redline"
+listed_impulse = 49.5
+listed_average_thrust = 58.06
+listed_burn_time = 0.85
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_d1cd45b5-fbdf-faa6-77c6-24d9f1e19b36?variant=42142326522070"
+price_usd = 42.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f63-redline-24-mm-reloadable-2-pack?variant=50855203078441"
+price_usd = 28.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-60-f63-10r-redline-model-rocket-motor-reload-kit-2-pak?variant=49177038291242"
+price_usd = 42.99
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f63-10r?variant=9293808795700"
+price_usd = 42.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003eb"
+simfile_id = "5f4294d20002e900000007da"
+manufacturer_name = "Cesaroni Technology"
+common_name = "N2200"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro98-5G"
+propellant = "Pink"
+listed_impulse = 12066.0
+listed_average_thrust = 2174.0
+listed_burn_time = 5.55
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-5g-p?variant=607647039495"
+price_usd = 1170.3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

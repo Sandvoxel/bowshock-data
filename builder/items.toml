@@ -1,0 +1,140 @@
+# The parts bin's tiles, by category and in the order the bin lists them. Each tile adds `axial`, `radial` or `internal`: the
+# default part, in the model's serde form (the form presets and documents use; a left-out optional value is none, a left-out
+# `tip_radius` is zero). Lengths are metres, masses kilograms. `aliases` are extra search words.
+#
+# The bin's code knows four tiles by name (it places them in its own way): "Avionics bay", "Bulkhead / ring", "Tube coupler" and
+# "Pod / strap-on". Renaming one needs the matching constant in `crates/bowshock-build/src/build/parts_bin/items.rs`.
+
+# Airframe
+
+[[airframe]]
+name = "Nose cone"
+axial = { NoseCone = { shape = "TangentOgive", length = 0.2286, diameter = 0.0762 } }
+
+[[airframe]]
+name = "Conical nose"
+axial = { NoseCone = { shape = "Conical", length = 0.2286, diameter = 0.0762 } }
+
+[[airframe]]
+name = "Elliptical nose"
+axial = { NoseCone = { shape = "Elliptical", length = 0.2286, diameter = 0.0762 } }
+
+[[airframe]]
+name = "Von Kármán nose"
+axial = { NoseCone = { shape = "VonKarman", length = 0.2286, diameter = 0.0762 } }
+
+[[airframe]]
+name = "Parabolic nose"
+axial = { NoseCone = { shape = "Parabolic", length = 0.2286, diameter = 0.0762 } }
+
+[[airframe]]
+name = "Body tube"
+axial = { BodyTube = { length = 0.6, diameter = 0.0762 } }
+
+[[airframe]]
+name = "Transition"
+axial = { Transition = { length = 0.0762, fore_diameter = 0.0762, aft_diameter = 0.054 } }
+
+[[airframe]]
+name = "Tube coupler"
+internal = { Coupler = { thickness = 0.0016, length = 0.1524 } }
+
+[[airframe]]
+name = "Boattail"
+axial = { Transition = { length = 0.05, fore_diameter = 0.0762, aft_diameter = 0.06 } }
+
+[[airframe]]
+name = "Payload bay"
+axial = { BodyTube = { length = 0.25, diameter = 0.0762 } }
+
+[[airframe]]
+name = "Avionics bay"
+axial = { BodyTube = { length = 0.0254, diameter = 0.0762 } }
+
+[[airframe]]
+name = "Pod / strap-on"
+radial = { Pod = { gap = 0.0, body = { parts = [
+    { id = 0, kind = { NoseCone = { shape = "TangentOgive", length = 0.1143, diameter = 0.0381 } }, material = "polystyrene", finish = "RegularPaint", thickness = 0.002 },
+    { id = 1, kind = { BodyTube = { length = 0.36, diameter = 0.0381 } }, material = "cardboard", finish = "RegularPaint", thickness = 0.0016 },
+] } } }
+
+# Fins & guides
+
+[[fins]]
+name = "Trapezoidal fins"
+radial = { FinSet = { root_chord = 0.12, tip_chord = 0.05, span = 0.0762, sweep = 0.06, thickness = 0.00318 } }
+
+[[fins]]
+name = "Elliptical fins"
+radial = { EllipticalFin = { root_chord = 0.12, span = 0.0762, thickness = 0.00318 } }
+
+[[fins]]
+name = "Freeform fins"
+radial = { FreeformFin = { points = [[0.0, 0.0], [0.03, 0.0762], [0.07, 0.0762], [0.09, 0.03], [0.12, 0.0]], thickness = 0.00318 } }
+
+[[fins]]
+name = "Launch lug"
+radial = { LaunchLug = { length = 0.0508, diameter = 0.0095 } }
+
+[[fins]]
+name = "Rail button"
+radial = { RailButton = { height = 0.008, diameter = 0.011 } }
+
+# Internal
+
+[[internal]]
+name = "Motor mount"
+internal = { InnerTube = { outer_diameter = 0.0413, thickness = 0.0016, length = 0.2, motor_mount = true, overhang = 0.0 } }
+
+[[internal]]
+name = "Bulkhead / ring"
+aliases = ["centering ring", "bulkhead", "e-bay"]
+internal = { Bulkhead = { hole = "Auto", disc = { thickness = 0.00635, stepped = "Auto", cap = 0.0032, hardware = "None" }, face = "Aft", cup = "Auto" } }
+
+[[internal]]
+name = "Coupler"
+internal = { Coupler = { thickness = 0.0016, length = 0.1524 } }
+
+# Recovery
+
+[[recovery]]
+name = "Parachute"
+internal = { Parachute = { diameter = 0.4572, cd = 0.8, line_count = 8, line_length = 0.4572, line_material = "braided_nylon_2mm", packed_length = 0.12, deploy = { event = { Altitude = 244.0 }, delay = 0.0 } } }
+
+[[recovery]]
+name = "Drogue"
+internal = { Parachute = { diameter = 0.3048, cd = 0.75, line_count = 6, line_length = 0.3048, line_material = "braided_nylon_2mm", packed_length = 0.09, deploy = { event = "Apogee", delay = 0.0 } } }
+
+[[recovery]]
+name = "Streamer"
+internal = { Streamer = { length = 0.762, width = 0.0508, cd = 0.6, deploy = { event = "Ejection", delay = 0.0 } } }
+
+[[recovery]]
+name = "Shock cord"
+internal = { ShockCord = { length = 3.0, packed_length = 0.08 } }
+
+[[recovery]]
+name = "Ejection charge"
+internal = { EjectionCharge = { setup = { role = "Primary", pins = 0, pin = "Nylon256", size_by = "Pressure", margin = 1.5, packing = "Protector" } } }
+
+# Mass
+
+[[mass]]
+name = "Altimeter"
+internal = { MassComponent = { mass = 0.03, length = 0.06, role = "Altimeter" } }
+
+[[mass]]
+name = "Battery"
+internal = { MassComponent = { mass = 0.045, length = 0.05, role = "Battery" } }
+
+[[mass]]
+name = "Tracker"
+internal = { MassComponent = { mass = 0.05, length = 0.07, role = "Tracker" } }
+
+[[mass]]
+name = "Payload"
+internal = { MassComponent = { mass = 0.25, length = 0.12, role = "Payload" } }
+
+[[mass]]
+name = "Ballast"
+internal = { MassComponent = { mass = 0.1, length = 0.03, role = "Ballast" } }

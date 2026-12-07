@@ -1,0 +1,28 @@
+id = "tc:5f4294d200023100000001ca"
+simfile_id = "5f4294d20002e9000000087c"
+manufacturer_name = "AeroTech"
+common_name = "K1999"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/2560"
+propellant = "Warp 9"
+listed_impulse = 2540.0
+listed_average_thrust = 1887.37
+listed_burn_time = 1.34
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_8507018e-7f06-d6be-fa64-7a8d8f84ac51?variant=42142310662358"
+price_usd = 287.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k1999n?variant=607513346055"
+price_usd = 287.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

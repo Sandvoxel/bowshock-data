@@ -1,0 +1,85 @@
+id = "tc:5f4294d2000231000000045b"
+simfile_id = "666a56b5071776000212afe3"
+manufacturer_name = "Quest Aerospace"
+common_name = "A3"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Black Max"
+listed_impulse = 2.5
+listed_average_thrust = 3.24
+listed_burn_time = 0.77
+updated_on = "2024-06-12"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_1a9f9c4b-3f89-f654-9f94-0a9e27b0116d?variant=42142341234902"
+price_usd = 11.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_3ccc8c6c-6589-329a-a13b-f0e2e79f6ebd?variant=42142333763798"
+price_usd = 51.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_675279b6-6e8c-dbfb-b2c0-95ad0a1b5728?variant=42142333731030"
+price_usd = 64.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_7f92a22d-d8d9-9b8c-6140-d4b3e45e3f76?variant=42142340514006"
+price_usd = 101.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-a3-q-jet-single-use-2-packa?variant=50855205929257"
+price_usd = 7.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-a3-q-jet-single-use-2-packa?variant=50855205962025"
+price_usd = 7.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/a3-4-q-jet?variant=29305600606260"
+price_usd = 11.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/a3-4fj-q-jet-25-pack?variant=46815307170042"
+price_usd = 101.99
+pack_qty = 25
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/q-jet-a3-4fj-value-12-pack?variant=46815033426170"
+price_usd = 51.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

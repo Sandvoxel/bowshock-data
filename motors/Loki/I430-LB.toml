@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000240"
+simfile_id = "5f4294d20002e9000000052a"
+manufacturer_name = "Loki Research"
+common_name = "I430"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "38/480"
+propellant = "Loki Blue"
+listed_impulse = 532.55
+listed_average_thrust = 436.96
+listed_burn_time = 1.21
+updated_on = "2021-07-24"

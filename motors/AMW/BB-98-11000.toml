@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001bb"
+simfile_id = "5f4294d20002e90000000489"
+manufacturer_name = "Animal Motor Works"
+common_name = "N2700"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "AMW 98-11000"
+propellant = "Blue Baboon"
+listed_impulse = 11452.0
+listed_average_thrust = 2700.0
+listed_burn_time = 4.16
+updated_on = "2026-08-21"

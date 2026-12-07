@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000b8"
+simfile_id = "5f4294d20002e900000004a6"
+manufacturer_name = "Contrail Rockets"
+common_name = "I210"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "38 36 M PVC (550CC)"
+propellant = ""
+listed_impulse = 497.0
+listed_average_thrust = 182.0
+listed_burn_time = 2.72
+updated_on = "2019-04-17"

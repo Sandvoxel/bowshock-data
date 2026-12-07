@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000207"
+simfile_id = "5f4294d20002e900000005d2"
+manufacturer_name = "Loki Research"
+common_name = "J820"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "54/1200"
+propellant = "Loki White"
+listed_impulse = 1108.0
+listed_average_thrust = 840.0
+listed_burn_time = 1.3
+updated_on = "2019-04-17"

@@ -1,0 +1,84 @@
+id = "tc:5f4294d20002310000000020"
+simfile_id = "5f4294d20002e900000004ea"
+manufacturer_name = "Estes Industries"
+common_name = "D12"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 16.84
+listed_average_thrust = 10.21
+listed_burn_time = 1.65
+updated_on = "2022-07-27"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/d12-0-engines?variant=50851845374257"
+price_usd = 15.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/d12-3-engines?variant=51450039992625"
+price_usd = 15.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/d12-5-engine-bulk-pack?variant=44470251749681"
+price_usd = 86.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/d12-5-engines?variant=51437394133297"
+price_usd = 15.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/d12-7-engines?variant=50850667495729"
+price_usd = 15.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "modelrocketguy"
+url = "https://modelrocketguy.com/products/010027-estes-d12-3-engines-24mm?variant=44814122745890"
+price_usd = 15.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-d12?variant=47540568949034"
+price_usd = 15.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-d12?variant=47540568981802"
+price_usd = 15.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-d12?variant=47540569014570"
+price_usd = 15.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-d12?variant=47540569047338"
+price_usd = 15.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

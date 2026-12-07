@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000e8"
+simfile_id = "5f4294d20002e900000004dc"
+manufacturer_name = "Ellis Mountain"
+common_name = "J148"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 903.4
+listed_average_thrust = 148.0
+listed_burn_time = 6.1
+updated_on = "2019-04-17"

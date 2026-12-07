@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000274"
+simfile_id = "5f4294d20002e900000005c8"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "I223"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "38/390"
+propellant = "Green Tornado"
+listed_impulse = 327.93
+listed_average_thrust = 235.0
+listed_burn_time = 1.4
+updated_on = "2019-04-17"

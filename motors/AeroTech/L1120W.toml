@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000018e"
+simfile_id = "5f4294d20002e9000000007d"
+manufacturer_name = "AeroTech"
+common_name = "L1120"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "RMS-75/5120"
+propellant = "White Lightning"
+listed_impulse = 4947.0
+listed_average_thrust = 1120.0
+listed_burn_time = 4.43
+updated_on = "2019-04-17"

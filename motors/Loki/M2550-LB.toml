@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000024f"
+simfile_id = "5f4294d20002e900000005df"
+manufacturer_name = "Loki Research"
+common_name = "M2550"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "76/6000"
+propellant = "Loki Blue"
+listed_impulse = 6502.0
+listed_average_thrust = 2550.0
+listed_burn_time = 2.5
+updated_on = "2019-04-17"

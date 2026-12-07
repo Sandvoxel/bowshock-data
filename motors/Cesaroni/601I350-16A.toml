@@ -1,0 +1,28 @@
+id = "tc:5f4294d200023100000000d1"
+simfile_id = "5f4294d20002e9000000013d"
+manufacturer_name = "Cesaroni Technology"
+common_name = "I350"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro38-5G"
+delay_adjustable = true
+propellant = "Smoky Sam"
+listed_impulse = 601.0
+listed_average_thrust = 352.13
+listed_burn_time = 1.71
+updated_on = "2021-06-13"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/601i350-16a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-5g-ss?variant=607486574599"
+price_usd = 103.41
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

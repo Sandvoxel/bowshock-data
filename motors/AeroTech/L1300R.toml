@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000192"
+simfile_id = "5f4294d20002e9000000087d"
+manufacturer_name = "AeroTech"
+common_name = "L1300"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/5120"
+propellant = "Redline"
+listed_impulse = 4567.0
+listed_average_thrust = 1300.0
+listed_burn_time = 3.513077
+updated_on = "2019-04-17"

@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000431"
+simfile_id = "5f4294d20002e90000000875"
+manufacturer_name = "AeroTech"
+common_name = "M1350"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 5178.154
+listed_average_thrust = 1356.725
+listed_burn_time = 3.8166
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_a42ad3c8-186f-07ae-7be9-14118783892f?variant=42142328422614"
+price_usd = 799.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-m1350-p-white-lightning-75-mm-dms?variant=50855169458473"
+price_usd = 740.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/m1350w?variant=607682068487"
+price_usd = 799.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001f3"
+simfile_id = "5f4294d20002e90000000349"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "K222"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "54/1400"
+propellant = "White Cloud"
+listed_impulse = 1314.465
+listed_average_thrust = 221.56
+listed_burn_time = 5.9375
+updated_on = "2019-04-17"

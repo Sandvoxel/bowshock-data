@@ -1,0 +1,42 @@
+id = "tc:5f4294d20002310000000093"
+simfile_id = "5f4294d20002e9000000001d"
+manufacturer_name = "AeroTech"
+common_name = "H268"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-29/360"
+propellant = "Redline"
+listed_impulse = 320.0
+listed_average_thrust = 268.0
+listed_burn_time = 1.19
+updated_on = "2022-07-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_5b99aa97-f3d4-91c7-e3ca-a4fb45641aef?variant=42142321836246"
+price_usd = 58.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h268r-14a-redline?variant=50855046676777"
+price_usd = 58.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-360-h268r-14a-redline-model-rocket-motor-reload-kit?variant=49177041436970"
+price_usd = 58.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/h268r?variant=607477956615"
+price_usd = 58.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

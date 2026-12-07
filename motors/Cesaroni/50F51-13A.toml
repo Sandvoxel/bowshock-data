@@ -1,0 +1,29 @@
+id = "tc:5f4294d2000231000000040f"
+simfile_id = "5f4294d20002e9000000089a"
+manufacturer_name = "Cesaroni Technology"
+common_name = "F51"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro24-2G"
+delay_adjustable = true
+propellant = "Blue Streak"
+listed_impulse = 49.9
+listed_average_thrust = 49.6
+listed_burn_time = 1.0
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr24-2g-b?variant=607674859527"
+price_usd = 27.2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr24-3g-c?variant=607645859847"
+price_usd = 29.92
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

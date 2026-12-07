@@ -1,0 +1,21 @@
+id = "tc:5f4294d20002310000000295"
+simfile_id = "5f4294d20002e9000000062b"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L1395"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-4G"
+propellant = "Blue Streak"
+listed_impulse = 4895.4
+listed_average_thrust = 1395.7
+listed_burn_time = 3.51
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-4g-b?variant=607619448839"
+price_usd = 428.65
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

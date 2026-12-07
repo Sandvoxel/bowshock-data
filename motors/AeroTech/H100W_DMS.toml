@@ -1,0 +1,36 @@
+id = "tc:5f4294d20002310000000440"
+simfile_id = "5f4294d20002e90000000854"
+manufacturer_name = "AeroTech"
+common_name = "H100"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "DMS"
+delay_adjustable = true
+propellant = "White Lightning"
+listed_impulse = 226.8
+listed_average_thrust = 97.7
+listed_burn_time = 2.32
+updated_on = "2025-08-10"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_f89c2d4d-4c3c-9a99-bfd8-b2d0b1dcef8a?variant=42142329438422"
+price_usd = 61.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h100-14a-white-lightning-38-mm-dms?variant=50855185088809"
+price_usd = 61.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/h100w?variant=607694979079"
+price_usd = 61.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

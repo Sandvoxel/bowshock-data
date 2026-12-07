@@ -1,0 +1,70 @@
+id = "tc:5f4294d20002310000000032"
+simfile_id = "5f4294d20002e90000000281"
+manufacturer_name = "AeroTech"
+common_name = "E23"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-29/40-120"
+propellant = "Blue Thunder"
+listed_impulse = 35.32
+listed_average_thrust = 22.5
+listed_burn_time = 1.57
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_992898e1-e9df-a286-96c9-98b537ade148?variant=42142325997782"
+price_usd = 22.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_a3366319-72f0-595b-1f97-701d8df69a57?variant=42142325965014"
+price_usd = 22.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-e23-blue-thunder-rms-29-40-120?variant=50855176143145"
+price_usd = 15.0
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-e23-blue-thunder-rms-29-40-120?variant=50855176175913"
+price_usd = 15.0
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-e23t-blue-thunder-model-rocket-motor-reload-kit?variant=49177038422314"
+price_usd = 22.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-e23t-blue-thunder-model-rocket-motor-reload-kit?variant=49273895944490"
+price_usd = 22.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e23-5t?variant=607554961415"
+price_usd = 22.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e23-8t?variant=607555158023"
+price_usd = 22.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

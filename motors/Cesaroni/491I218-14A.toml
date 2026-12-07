@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002da"
+simfile_id = "5f4294d20002e90000000676"
+manufacturer_name = "Cesaroni Technology"
+common_name = "I218"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-1G"
+delay_adjustable = true
+propellant = "White Thunder"
+listed_impulse = 491.19
+listed_average_thrust = 218.31
+listed_burn_time = 2.2509
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-1g-wt?variant=607608832007"
+price_usd = 92.52
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

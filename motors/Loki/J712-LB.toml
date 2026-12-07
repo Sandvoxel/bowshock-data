@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000023a"
+simfile_id = "5f4294d20002e900000005dc"
+manufacturer_name = "Loki Research"
+common_name = "J712"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "38/740"
+propellant = "Loki Blue"
+listed_impulse = 751.91
+listed_average_thrust = 641.05
+listed_burn_time = 1.17
+updated_on = "2021-07-24"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000242"
+simfile_id = "5f4294d20002e90000000529"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "M3500"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "AMW 75-7600"
+propellant = "Redline"
+listed_impulse = 7310.0
+listed_average_thrust = 3469.0
+listed_burn_time = 2.11
+updated_on = "2019-04-17"

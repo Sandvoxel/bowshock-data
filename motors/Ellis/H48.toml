@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000074"
+simfile_id = "5f4294d20002e900000004d5"
+manufacturer_name = "Ellis Mountain"
+common_name = "H48"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "SU 38x172"
+propellant = ""
+listed_impulse = 249.0
+listed_average_thrust = 48.0
+listed_burn_time = 4.4
+updated_on = "2019-04-17"

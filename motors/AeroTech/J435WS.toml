@@ -1,0 +1,43 @@
+id = "tc:5f4294d20002310000000458"
+simfile_id = "5f4294d20002e90000000895"
+manufacturer_name = "AeroTech"
+common_name = "J435"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+delay_adjustable = true
+propellant = "Super White Lightning"
+listed_impulse = 742.77
+listed_average_thrust = 441.61
+listed_burn_time = 1.64
+updated_on = "2025-08-10"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_8421a95e-ef74-bb1c-b525-50e960651079?variant=42142328979670"
+price_usd = 134.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j435-14a-super-white-lightning-38-mm-dms?variant=50855204487465"
+price_usd = 134.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "modelrocketguy"
+url = "https://modelrocketguy.com/products/aerotech-j435ws-13a-single-use-dms-1-motor-kit-104314?variant=44584926019618"
+price_usd = 102.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j435ws?variant=607710085127"
+price_usd = 134.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

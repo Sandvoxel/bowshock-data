@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000000c4"
+simfile_id = "5f4294d20002e900000004fc"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "I280"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "38-390"
+propellant = ""
+listed_impulse = 382.0
+listed_average_thrust = 280.0
+listed_burn_time = 1.0
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i280-14a-metalstorm-dark-matter-sparky-38-mm-dms?variant=50855113195817"
+price_usd = 129.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000034a"
+simfile_id = "5f4294d20002e90000000802"
+manufacturer_name = "Kosdon TRM"
+common_name = "G65"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = ""
+propellant = "Dirty Harry"
+listed_impulse = 136.6
+listed_average_thrust = 71.6
+listed_burn_time = 1.9
+updated_on = "2019-04-17"

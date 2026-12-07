@@ -1,0 +1,98 @@
+id = "tc:5f4294d20002310000000060"
+simfile_id = "5f4294d20002e9000000081a"
+manufacturer_name = "AeroTech"
+common_name = "G64"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-29/40-120"
+propellant = "White Lightning"
+listed_impulse = 118.8
+listed_average_thrust = 56.84
+listed_burn_time = 2.09
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_094a0b2c-35a5-650d-b2ba-c96065a20734?variant=42142325375190"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_76116484-d2d3-a9aa-97a7-a2f92d7e55bf?variant=42142325407958"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_9799b01e-b359-8c99-54f9-9572acea732a?variant=42142325473494"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g64-white-lightning-rms-29-40-120?variant=50855171129641"
+price_usd = 29.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g64-white-lightning-rms-29-40-120?variant=50855171162409"
+price_usd = 29.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g64-white-lightning-rms-29-40-120?variant=50855171195177"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-g64w-white-lightning-model-rocket-motor-reload-kit?variant=49177038586154"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-g64w-white-lightning-model-rocket-motor-reload-kit?variant=49177132237098"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-g64w-white-lightning-model-rocket-motor-reload-kit?variant=49273896993066"
+price_usd = 29.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g64-10w?variant=607558893575"
+price_usd = 29.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g64-4w?variant=607558238215"
+price_usd = 25.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g64-7w?variant=607558565895"
+price_usd = 25.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

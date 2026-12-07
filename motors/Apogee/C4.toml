@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000013"
+simfile_id = "5f4294d20002e90000000490"
+manufacturer_name = "Apogee Components"
+common_name = "C4"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 8.92
+listed_average_thrust = 3.8
+listed_burn_time = 2.35
+updated_on = "2019-04-17"

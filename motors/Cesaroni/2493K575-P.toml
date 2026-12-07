@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000014c"
+simfile_id = "5f4294d20002e900000002f5"
+manufacturer_name = "Cesaroni Technology"
+common_name = "K575"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 2493.0
+listed_average_thrust = 578.0
+listed_burn_time = 4.31
+updated_on = "2021-06-13"

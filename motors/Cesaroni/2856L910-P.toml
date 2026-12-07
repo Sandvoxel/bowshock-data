@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003db"
+simfile_id = "5f4294d20002e900000007c8"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L910"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-2G"
+propellant = "C-Star"
+listed_impulse = 2856.1
+listed_average_thrust = 907.1
+listed_burn_time = 3.15
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-2g-cs?variant=607646318599"
+price_usd = 231.33
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

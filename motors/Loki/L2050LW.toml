@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000043e"
+simfile_id = "5f4294d20002e9000000083a"
+manufacturer_name = "Loki Research"
+common_name = "L2050"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "54/4000"
+propellant = "Loki White"
+listed_impulse = 4802.0
+listed_average_thrust = 2052.0
+listed_burn_time = 2.34
+updated_on = "2019-04-17"

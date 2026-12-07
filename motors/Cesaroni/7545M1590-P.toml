@@ -1,0 +1,21 @@
+id = "tc:5f4294d20002310000000315"
+simfile_id = "5f4294d20002e90000000830"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M1590"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-6G"
+propellant = "Classic"
+listed_impulse = 7544.6
+listed_average_thrust = 1592.4
+listed_burn_time = 4.74
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-6g-c?variant=607636258823"
+price_usd = 589.23
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000027a"
+simfile_id = "5f4294d20002e900000005c5"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "K700"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "54/1750"
+propellant = "Red Twister"
+listed_impulse = 1691.0
+listed_average_thrust = 700.0
+listed_burn_time = 2.41
+updated_on = "2019-04-17"

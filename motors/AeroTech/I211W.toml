@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000000b9"
+simfile_id = "5f4294d20002e90000000035"
+manufacturer_name = "AeroTech"
+common_name = "I211"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-38/480"
+propellant = "White Lightning"
+listed_impulse = 441.6
+listed_average_thrust = 211.0
+listed_burn_time = 1.72
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4965e800-f066-d926-55fc-54c6afecf19c?variant=42142318788822"
+price_usd = 81.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i211w-14a-38mm-rms-plus-white-lightning?variant=50855058866473"
+price_usd = 81.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i211w?variant=607665455111"
+price_usd = 81.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

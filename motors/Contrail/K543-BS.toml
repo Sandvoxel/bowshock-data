@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000209"
+simfile_id = "6ab540ab84e29c0002a5bd03"
+manufacturer_name = "Contrail Rockets"
+common_name = "K543"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 2096.0
+listed_average_thrust = 586.0
+listed_burn_time = 3.6
+updated_on = "2019-04-17"

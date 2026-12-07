@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000003cc"
+simfile_id = "5f4294d20002e9000000079a"
+manufacturer_name = "AeroTech"
+common_name = "M1305"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/7680"
+propellant = "Metalstorm"
+listed_impulse = 6891.0
+listed_average_thrust = 1406.0
+listed_burn_time = 4.8
+updated_on = "2019-04-17"

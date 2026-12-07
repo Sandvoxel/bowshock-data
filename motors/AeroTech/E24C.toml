@@ -1,0 +1,107 @@
+id = "tc:63628c12a244550004a0cf01"
+simfile_id = "6394ed0b67012f00045fc15e"
+manufacturer_name = "AeroTech"
+common_name = "E24"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Classic"
+listed_impulse = 36.32
+listed_average_thrust = 22.35
+listed_burn_time = 1.64
+updated_on = "2022-11-02"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/enerjet-by-aerotech-e24-10c-2-motor-pack-52410?variant=44120617124054"
+price_usd = 47.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/enerjet-by-aerotech-e24-4c-2-motor-pack-52404?variant=44120614895830"
+price_usd = 47.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/enerjet-by-aerotech-e24-4c-2-motor-pack-52407?variant=44120616042710"
+price_usd = 47.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/enerjet-by-aerotech-e24-2-pack?variant=50855317471529"
+price_usd = 33.59
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/enerjet-by-aerotech-e24-2-pack?variant=50855317504297"
+price_usd = 33.59
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/enerjet-by-aerotech-e24-2-pack?variant=50855317537065"
+price_usd = 33.59
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/enerjet-by-aerotech-e24c-classic-rocket-motor-2-pack?variant=48389114691882"
+price_usd = 41.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/enerjet-by-aerotech-e24c-classic-rocket-motor-2-pack?variant=48389114724650"
+price_usd = 41.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/enerjet-by-aerotech-e24c-classic-rocket-motor-2-pack?variant=48389114757418"
+price_usd = 41.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/copy-of-e24c-7-enerjet-2-pack?variant=44182316974330"
+price_usd = 47.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e24c-4-enerjet-2-pack?variant=44182310781178"
+price_usd = 47.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e24c-7-enerjet-2-pack?variant=44182316351738"
+price_usd = 47.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

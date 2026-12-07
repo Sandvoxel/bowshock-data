@@ -1,0 +1,22 @@
+id = "tc:5f4294d20002310000000293"
+simfile_id = "5f4294d20002e90000000629"
+manufacturer_name = "Cesaroni Technology"
+common_name = "K820"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-6G"
+delay_adjustable = true
+propellant = "Blue Streak"
+listed_impulse = 2383.0
+listed_average_thrust = 821.6
+listed_burn_time = 2.9
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-6g-b?variant=607609061383"
+price_usd = 265.35
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

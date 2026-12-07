@@ -1,0 +1,21 @@
+id = "tc:5f4294d20002310000000407"
+simfile_id = "5f4294d20002e900000007fd"
+manufacturer_name = "AeroTech"
+common_name = "H45"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 320.0
+listed_average_thrust = 45.0
+listed_burn_time = 6.0
+updated_on = "2022-03-11"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h45-p-white-lightning-38-mm-dms?variant=50855112311081"
+price_usd = 78.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

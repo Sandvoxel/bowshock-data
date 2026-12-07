@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000011b"
+simfile_id = "5f4294d20002e900000004bb"
+manufacturer_name = "Contrail Rockets"
+common_name = "J416"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 1130.0
+listed_average_thrust = 411.0
+listed_burn_time = 2.75
+updated_on = "2019-04-18"

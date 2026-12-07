@@ -1,0 +1,42 @@
+id = "tc:5f4294d2000231000000008c"
+simfile_id = "5f4294d20002e90000000015"
+manufacturer_name = "AeroTech"
+common_name = "H210"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-29/240"
+propellant = "Redline"
+listed_impulse = 215.41
+listed_average_thrust = 215.41
+listed_burn_time = 1.0
+updated_on = "2022-07-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_e4389c44-b231-0287-246b-0e234cf11e4a?variant=42142321934550"
+price_usd = 47.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h210r-14a-redline?variant=50855045398825"
+price_usd = 47.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-29-240-h210r-14a-redline-model-rocket-motor-reload-kit-requires-fsd?variant=49177041338666"
+price_usd = 47.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/h210r?variant=607477104647"
+price_usd = 47.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

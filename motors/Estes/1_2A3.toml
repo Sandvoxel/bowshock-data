@@ -1,0 +1,65 @@
+id = "tc:5f4294d20002310000000006"
+simfile_id = "5f4294d20002e900000004e0"
+manufacturer_name = "Estes Industries"
+common_name = "1/2A3"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 1.09
+listed_average_thrust = 3.03
+listed_burn_time = 0.36
+updated_on = "2019-10-05"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/1-2a3-2t-engines?variant=51459677618481"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/1-2a3-4t-engine-bulk-pack?variant=44470369583409"
+price_usd = 99.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/1-2a3-4t-engines?variant=51642139967793"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-1-2a3?variant=47538345902378"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-1-2a3?variant=47538345935146"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/1-2a3-2t?variant=607595233287"
+price_usd = 11.29
+pack_qty = 4
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/1-2a3-4t?variant=607597297671"
+price_usd = 11.29
+pack_qty = 4
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

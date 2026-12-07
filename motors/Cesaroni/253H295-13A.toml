@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002bd"
+simfile_id = "5f4294d20002e90000000646"
+manufacturer_name = "Cesaroni Technology"
+common_name = "H295"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro29-6G"
+delay_adjustable = true
+propellant = "Smoky Sam"
+listed_impulse = 252.7
+listed_average_thrust = 296.0
+listed_burn_time = 0.85
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr29-6g-ss?variant=607607586823"
+price_usd = 63.95
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

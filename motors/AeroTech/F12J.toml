@@ -1,0 +1,53 @@
+id = "tc:5f4294d20002310000000036"
+simfile_id = "5f4294d20002e90000000285"
+manufacturer_name = "AeroTech"
+common_name = "F12"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-24/40"
+propellant = "Blackjack"
+listed_impulse = 43.2
+listed_average_thrust = 14.74
+listed_burn_time = 2.93
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_f4d43776-8e3d-717a-04bb-d0cd56e09560?variant=42142327177430"
+price_usd = 48.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f12-black-jack-24-mm-reload-3-pack?variant=50855186628905"
+price_usd = 42.99
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f12-black-jack-24-mm-reload-3-pack?variant=50855186661673"
+price_usd = 42.99
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-f12-5j-black-jack-model-rocket-motor-reload-kit-3-pack?variant=49177037930794"
+price_usd = 48.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f12-5j?variant=607553159175"
+price_usd = 48.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

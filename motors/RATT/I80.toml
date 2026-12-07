@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000009f"
+simfile_id = "5f4294d20002e900000000ff"
+manufacturer_name = "R.A.T.T. Works"
+common_name = "I80"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "H 276 cc"
+propellant = ""
+listed_impulse = 359.5
+listed_average_thrust = 80.0
+listed_burn_time = 5.8
+updated_on = "2019-04-17"

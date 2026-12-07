@@ -1,0 +1,78 @@
+id = "tc:5f4294d200023100000001d4"
+simfile_id = "5f4294d20002e90000000372"
+manufacturer_name = "AeroTech"
+common_name = "F27"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "Redline"
+listed_impulse = 49.6
+listed_average_thrust = 24.4
+listed_burn_time = 2.03
+updated_on = "2022-08-09"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_641f776d-ef00-b4f0-7684-32d95e0343a4?variant=42142336385238"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_896f1538-1ae7-4d95-d1f6-5074ac8205f7?variant=42142340251862"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f27-redline-econojet-29-mm-single-use-2-pack?variant=50855181025577"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f27-redline-econojet-29-mm-single-use-2-pack?variant=50855181058345"
+price_usd = 49.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-f27r-redline-model-29mm-single-use-rocket-motor-2-pack?variant=49177034621226"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-f27r-redline-model-29mm-single-use-rocket-motor-2-pack?variant=49236815675690"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f27-4r?variant=607563612167"
+price_usd = 49.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f27-8r?variant=607563710471"
+price_usd = 49.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

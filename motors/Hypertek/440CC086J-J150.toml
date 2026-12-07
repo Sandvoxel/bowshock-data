@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000ea"
+simfile_id = "5f4294d20002e900000000e3"
+manufacturer_name = "Hypertek"
+common_name = "J150"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 751.4
+listed_average_thrust = 150.0
+listed_burn_time = 5.009333
+updated_on = "2019-04-17"

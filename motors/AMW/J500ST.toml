@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000121"
+simfile_id = "5f4294d20002e90000000476"
+manufacturer_name = "Animal Motor Works"
+common_name = "J500"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 38-640"
+propellant = ""
+listed_impulse = 660.0
+listed_average_thrust = 500.0
+listed_burn_time = 1.3
+updated_on = "2024-07-24"

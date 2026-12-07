@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000003e"
+simfile_id = "5f4294d20002e90000000544"
+manufacturer_name = "Ellis Mountain"
+common_name = "F23"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "SU 24x140"
+propellant = ""
+listed_impulse = 67.9
+listed_average_thrust = 23.0
+listed_burn_time = 3.58
+updated_on = "2019-04-17"

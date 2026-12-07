@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000199"
+simfile_id = "5f4294d20002e900000004f5"
+manufacturer_name = "Hypertek"
+common_name = "M740"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 5143.0
+listed_average_thrust = 740.0
+listed_burn_time = 6.95
+updated_on = "2019-04-17"

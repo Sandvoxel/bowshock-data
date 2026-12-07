@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000025e"
+simfile_id = "5f4294d20002e9000000057e"
+manufacturer_name = "Cesaroni Technology"
+common_name = "I800"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro38-4G"
+delay_adjustable = true
+propellant = "Vmax"
+listed_impulse = 419.2
+listed_average_thrust = 805.3
+listed_burn_time = 0.52
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/419i800-15a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

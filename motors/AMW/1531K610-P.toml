@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002a4"
+simfile_id = "5f4294d20002e900000005e7"
+manufacturer_name = "Animal Motor Works"
+common_name = "K610"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "AMW 54-1750"
+propellant = "Skidmark"
+listed_impulse = 1531.0
+listed_average_thrust = 612.1
+listed_burn_time = 2.5
+updated_on = "2019-04-17"

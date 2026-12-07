@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000087"
+simfile_id = "5f4294d20002e9000000000f"
+manufacturer_name = "AeroTech"
+common_name = "H148"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-38/240"
+propellant = "Redline"
+listed_impulse = 206.0
+listed_average_thrust = 148.0
+listed_burn_time = 1.3918918
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_5234c3bb-3833-ae4e-3b1a-e7c2ce572d9a?variant=42142319902934"
+price_usd = 50.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h148r-14a-redline?variant=50855051460905"
+price_usd = 42.74
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/h148r?variant=607499911175"
+price_usd = 50.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

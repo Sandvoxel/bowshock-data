@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001db"
+simfile_id = "5f4294d20002e9000000040f"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "I301"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "AMW 38-640"
+propellant = "White Lightning"
+listed_impulse = 554.0
+listed_average_thrust = 302.0
+listed_burn_time = 1.84
+updated_on = "2020-01-27"

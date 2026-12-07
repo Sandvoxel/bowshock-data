@@ -1,0 +1,28 @@
+id = "tc:656e92d97f1a4b00027f1588"
+simfile_id = "656e92ee7f1a4b00027f15ad"
+manufacturer_name = "AeroTech"
+common_name = "O6000"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 39620.0
+listed_average_thrust = 5853.0
+listed_burn_time = 6.77
+updated_on = "2023-12-05"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/aerotech-o6000w-p-152mm-x-1120mm-single-use-dms-1-motor-kit-15600p?variant=44941669236950"
+price_usd = 11199.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/o8000?variant=44787429441786"
+price_usd = 11199.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

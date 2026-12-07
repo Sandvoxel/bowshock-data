@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000f3"
+simfile_id = "5f4294d20002e900000004b0"
+manufacturer_name = "Contrail Rockets"
+common_name = "J222"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "38 48 M HP (830CC)"
+propellant = ""
+listed_impulse = 928.0
+listed_average_thrust = 216.0
+listed_burn_time = 4.3
+updated_on = "2019-04-17"

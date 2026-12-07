@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000003d8"
+simfile_id = "5f4294d20002e900000007cc"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L3200"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-3G"
+propellant = "Vmax"
+listed_impulse = 3300.3
+listed_average_thrust = 3209.4
+listed_burn_time = 1.03
+updated_on = "2019-04-17"

@@ -1,0 +1,76 @@
+id = "tc:5f4294d2000231000000003f"
+simfile_id = "5f4294d20002e90000000286"
+manufacturer_name = "AeroTech"
+common_name = "F24"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-24/40"
+propellant = "White Lightning"
+listed_impulse = 47.31
+listed_average_thrust = 22.21
+listed_burn_time = 2.13
+updated_on = "2022-10-12"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_3d8741ee-4876-ec09-8ed6-b13fdf45ea5a?variant=42142327111894"
+price_usd = 48.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_5c844747-7652-7f5b-8c40-44efbe91589b?variant=42142327144662"
+price_usd = 48.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f24-white-lightning-rms-24-40-3-pack?variant=50855183286569"
+price_usd = 48.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f24-white-lightning-rms-24-40-3-pack?variant=50855183319337"
+price_usd = 48.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-f24w-white-thunder-model-rocket-motor-reload-kit-3-pack?variant=49177037963562"
+price_usd = 48.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-f24w-white-thunder-model-rocket-motor-reload-kit-3-pack?variant=49177140592938"
+price_usd = 48.49
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f24-4w?variant=607553257479"
+price_usd = 48.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f24-7w?variant=607553388551"
+price_usd = 48.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,35 @@
+id = "tc:6919f2962d19df0002c3a09f"
+simfile_id = "691a27eb2d19df0002c3d2ce"
+manufacturer_name = "AeroTech"
+common_name = "J550"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/852"
+propellant = "Super Thunder"
+listed_impulse = 732.0
+listed_average_thrust = 557.0
+listed_burn_time = 1.31
+updated_on = "2025-11-16"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/aerotech-j550st-14-54mm-rms™rocket-motor-reload-kit?variant=47703966187734"
+price_usd = 123.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j615st-20a-super-thunder-54mm-rms?variant=50855317111081"
+price_usd = 104.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j550st-14?variant=47994065125626"
+price_usd = 123.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

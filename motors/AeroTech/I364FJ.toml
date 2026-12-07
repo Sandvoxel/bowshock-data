@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000001c7"
+simfile_id = "5f4294d20002e90000000278"
+manufacturer_name = "AeroTech"
+common_name = "I364"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-38/720"
+propellant = "Black Max"
+listed_impulse = 570.13
+listed_average_thrust = 373.8
+listed_burn_time = 1.52
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_c077eda9-3997-bbff-7b23-23b8da95d89e?variant=42142317871318"
+price_usd = 89.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

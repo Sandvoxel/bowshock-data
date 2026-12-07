@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000044c"
+simfile_id = "5f4294d20002e90000000867"
+manufacturer_name = "Loki Research"
+common_name = "M1378"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "54/4000"
+propellant = "Loki Red"
+listed_impulse = 5363.0
+listed_average_thrust = 1378.0
+listed_burn_time = 3.88
+updated_on = "2019-04-17"

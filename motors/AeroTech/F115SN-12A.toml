@@ -1,0 +1,36 @@
+id = "tc:6919efdd2d19df0002c39e51"
+simfile_id = "691a270b2d19df0002c3d0c9"
+manufacturer_name = "AeroTech"
+common_name = "F115"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+delay_adjustable = true
+propellant = "Slo Nine"
+listed_impulse = 79.15
+listed_average_thrust = 114.16
+listed_burn_time = 0.69
+updated_on = "2025-11-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/aerotech-classic-enerjet®-g73c-enerjet®-30-29mm-single-use-rocket-motor-77311-copy?variant=47712727335126"
+price_usd = 29.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f115-12a-blue-thunder-29-mm-dms?variant=52971033854249"
+price_usd = 28.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f115sn-12a-29mm-dms?variant=48655030321402"
+price_usd = 29.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

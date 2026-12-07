@@ -1,0 +1,14 @@
+id = "tc:6623cea6f873440002ac69a1"
+simfile_id = "66266b86f307ea0002dca9a7"
+manufacturer_name = "AeroTech"
+common_name = "L2775"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-75/3840"
+propellant = "Super Thunder"
+listed_impulse = 3149.9
+listed_average_thrust = 2773.5
+listed_burn_time = 1.14
+updated_on = "2024-04-20"

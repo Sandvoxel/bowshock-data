@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000106"
+simfile_id = "5f4294d20002e90000000053"
+manufacturer_name = "AeroTech"
+common_name = "J315"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/852"
+propellant = "Redline"
+listed_impulse = 763.3
+listed_average_thrust = 315.0
+listed_burn_time = 2.4231746
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_bd85764b-0269-d4ad-3285-d4d41180ff0c?variant=42142314823894"
+price_usd = 123.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j315r-14a-redline?variant=50855075741993"
+price_usd = 123.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j315r?variant=607506989063"
+price_usd = 123.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

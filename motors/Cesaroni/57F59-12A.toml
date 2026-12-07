@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002c1"
+simfile_id = "5f4294d20002e9000000064a"
+manufacturer_name = "Cesaroni Technology"
+common_name = "F59"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro29-1G"
+delay_adjustable = true
+propellant = "White Thunder"
+listed_impulse = 57.0
+listed_average_thrust = 58.9
+listed_burn_time = 0.96
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr29-1g-wt?variant=607608209415"
+price_usd = 32.65
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

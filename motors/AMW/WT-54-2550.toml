@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000161"
+simfile_id = "5f4294d20002e90000000112"
+manufacturer_name = "Animal Motor Works"
+common_name = "K975"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "AMW 54-2550"
+propellant = "White Wolf"
+listed_impulse = 2454.38
+listed_average_thrust = 976.41
+listed_burn_time = 2.51
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000001e"
+simfile_id = "5f4294d20002e90000000494"
+manufacturer_name = "Apogee Components"
+common_name = "D10"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 18.75
+listed_average_thrust = 13.39
+listed_burn_time = 1.4
+updated_on = "2019-04-17"

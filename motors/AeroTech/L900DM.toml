@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000003c8"
+simfile_id = "5f4294d20002e90000000791"
+manufacturer_name = "AeroTech"
+common_name = "L900"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-75/5120"
+propellant = "Dark Matter"
+listed_impulse = 3868.0
+listed_average_thrust = 900.0
+listed_burn_time = 4.4
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_7b6a0c37-d90c-ff7d-643c-edab1c89c289?variant=42142311940310"
+price_usd = 422.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-l900dm-ps-metalstorm-dark-matter?variant=50855093502249"
+price_usd = 358.14
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/l900dm?variant=607645204487"
+price_usd = 422.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

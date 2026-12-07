@@ -1,0 +1,22 @@
+id = "tc:5f4294d2000231000000039b"
+simfile_id = "5f4294d20002e90000000739"
+manufacturer_name = "Cesaroni Technology"
+common_name = "I243"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "Pro29-6GXL"
+delay_adjustable = true
+propellant = "White"
+listed_impulse = 381.7
+listed_average_thrust = 242.7
+listed_burn_time = 1.57
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr29-6xl-w?variant=607627575303"
+price_usd = 69.39
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

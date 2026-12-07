@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000223"
+simfile_id = "5f4294d20002e9000000043b"
+manufacturer_name = "Sky Ripper Systems"
+common_name = "K347"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "54/1130"
+propellant = "ABS/B, 1130cc nitrous"
+listed_impulse = 1529.0
+listed_average_thrust = 388.0
+listed_burn_time = 3.57
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:66a288cdd1517d00027bf3fc"
+simfile_id = "66a2fae4d1517d00027c3f75"
+manufacturer_name = "Piotr Tendera Rocket Motors"
+common_name = "D12"
+motor_type = "SU"
+cert_org = "Uncertified"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "composite"
+listed_impulse = 19.0
+listed_average_thrust = 12.0
+listed_burn_time = 1.4
+updated_on = "2024-07-25"

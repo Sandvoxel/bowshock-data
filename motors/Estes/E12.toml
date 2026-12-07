@@ -1,0 +1,42 @@
+id = "tc:5f4294d200023100000003e3"
+simfile_id = "5f4294d20002e900000007ad"
+manufacturer_name = "Estes Industries"
+common_name = "E12"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 27.24
+listed_average_thrust = 11.17
+listed_burn_time = 2.44
+updated_on = "2026-08-20"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-e12?variant=47540576321834"
+price_usd = 27.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-e12?variant=47540576354602"
+price_usd = 27.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-e12?variant=47540576387370"
+price_usd = 27.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-e12?variant=47540576420138"
+price_usd = 27.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000027b"
+simfile_id = "5f4294d20002e900000005c4"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "K1185"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = "54/2550"
+propellant = "Green Tornado"
+listed_impulse = 2460.0
+listed_average_thrust = 1185.0
+listed_burn_time = 2.1
+updated_on = "2019-04-17"

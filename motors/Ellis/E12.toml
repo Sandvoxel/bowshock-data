@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000002b"
+simfile_id = "5f4294d20002e90000000545"
+manufacturer_name = "Ellis Mountain"
+common_name = "E12"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "SU 24x102"
+propellant = ""
+listed_impulse = 35.8
+listed_average_thrust = 12.0
+listed_burn_time = 2.9833333
+updated_on = "2019-04-17"

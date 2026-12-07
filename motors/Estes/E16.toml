@@ -1,0 +1,77 @@
+id = "tc:5f4294d200023100000003f8"
+simfile_id = "5f4294d20002e900000007e6"
+manufacturer_name = "Estes Industries"
+common_name = "E16"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 33.38
+listed_average_thrust = 15.97
+listed_burn_time = 2.09
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/e16-0-engines?variant=50549792932145"
+price_usd = 31.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/e16-4-engines?variant=50549969813809"
+price_usd = 31.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/e16-6-engines?variant=50574659879217"
+price_usd = 31.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/e16-8-engines?variant=50574737441073"
+price_usd = 31.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "modelrocketguy"
+url = "https://modelrocketguy.com/products/010043-estes-e16-8-engines-29mm?variant=45221349195810"
+price_usd = 31.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-e16?variant=47540585005354"
+price_usd = 31.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-e16?variant=47540585038122"
+price_usd = 31.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-e16?variant=47540585070890"
+price_usd = 31.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-e16?variant=47540585103658"
+price_usd = 31.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

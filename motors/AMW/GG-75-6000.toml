@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001af"
+simfile_id = "5f4294d20002e90000000116"
+manufacturer_name = "Animal Motor Works"
+common_name = "M1850"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "AMW 75-6000"
+propellant = "Green Gorilla"
+listed_impulse = 5920.0
+listed_average_thrust = 1850.0
+listed_burn_time = 3.0
+updated_on = "2019-04-17"

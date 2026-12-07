@@ -1,0 +1,56 @@
+id = "tc:5f4294d20002310000000042"
+simfile_id = "5f4294d20002e90000000457"
+manufacturer_name = "AeroTech"
+common_name = "F32"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "SU 24x95"
+propellant = "White Lightning"
+listed_impulse = 79.2
+listed_average_thrust = 29.12
+listed_burn_time = 2.72
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_41f29438-42f1-a470-cfc6-8e515767cc88?variant=42142340612310"
+price_usd = 28.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_5dff856f-8322-895f-9254-4bb51aa368ed?variant=42142340579542"
+price_usd = 28.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_6dc5f946-006a-8929-e5f6-b808212ce83a?variant=42142340546774"
+price_usd = 28.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f32-blue-thunder-24-mm-single-use?variant=50855181746473"
+price_usd = 28.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f32-blue-thunder-24-mm-single-use?variant=50855181779241"
+price_usd = 28.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f32-blue-thunder-24-mm-single-use?variant=50855181812009"
+price_usd = 28.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

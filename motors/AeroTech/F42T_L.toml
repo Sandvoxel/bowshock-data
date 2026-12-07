@@ -1,0 +1,78 @@
+id = "tc:5f4294d20002310000000048"
+simfile_id = "5f4294d20002e9000000045a"
+manufacturer_name = "AeroTech"
+common_name = "F42"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "Blue Thunder"
+listed_impulse = 52.9
+listed_average_thrust = 42.0
+listed_burn_time = 1.26
+updated_on = "2022-08-09"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_34c2815f-221b-d9cd-9347-fb07479a99a9?variant=42142336352470"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_78037b31-3869-4e3c-39f3-f8276e93fc77?variant=42142340219094"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f42-blue-thunder-econojet-29-mm-single-use-2-pack?variant=50855181418793"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f42-blue-thunder-econojet-29-mm-single-use-2-pack?variant=50855181451561"
+price_usd = 49.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/econojet-by-aerotech-f42t-blue-thunder-rocket-motor-2-pack?variant=49102384070954"
+price_usd = 43.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/econojet-by-aerotech-f42t-blue-thunder-rocket-motor-2-pack?variant=49102384103722"
+price_usd = 43.99
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f42-4t?variant=607563874311"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f42-8t?variant=607564005383"
+price_usd = 49.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

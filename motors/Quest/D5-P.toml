@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000210"
+simfile_id = "5f4294d20002e90000000415"
+manufacturer_name = "Quest Aerospace"
+common_name = "D5"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 19.61
+listed_average_thrust = 4.93
+listed_burn_time = 3.98
+updated_on = "2019-04-17"

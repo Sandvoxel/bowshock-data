@@ -1,0 +1,28 @@
+id = "tc:5f4294d200023100000002e9"
+simfile_id = "5f4294d20002e90000000693"
+manufacturer_name = "Cesaroni Technology"
+common_name = "I303"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro38-4G"
+delay_adjustable = true
+propellant = "Blue Streak"
+listed_impulse = 537.62
+listed_average_thrust = 303.19
+listed_burn_time = 1.774
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/538i303-16a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-4g-b?variant=607608668167"
+price_usd = 88.44
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

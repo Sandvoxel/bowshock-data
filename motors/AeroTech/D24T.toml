@@ -1,0 +1,86 @@
+id = "tc:5f4294d20002310000000024"
+simfile_id = "61f977866f707500049c8fb3"
+manufacturer_name = "AeroTech"
+common_name = "D24"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-18/20"
+propellant = "Blue Thunder"
+listed_impulse = 18.02
+listed_average_thrust = 14.77
+listed_burn_time = 1.22
+updated_on = "2022-03-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_356a49ed-860c-549a-2e76-80f66a5d2ee9?variant=42142327996630"
+price_usd = 31.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_50f80cb1-d425-7c6b-9430-467d424c056b?variant=42142328029398"
+price_usd = 31.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_6e085b0b-913e-adbc-8c13-d6226df917a1?variant=42142328062166"
+price_usd = 31.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-d24-blue-thunder-rms-18-20-3-pack?variant=50855198916905"
+price_usd = 22.39
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-d24-blue-thunder-rms-18-20-3-pack?variant=50855198949673"
+price_usd = 22.39
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-d24-blue-thunder-rms-18-20-3-pack?variant=50855198982441"
+price_usd = 22.39
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-18-20-d24t-blue-thunder-model-rocket-motor-reload-kit-3-pack?variant=49177037766954"
+price_usd = 31.49
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-18-20-d24t-blue-thunder-model-rocket-motor-reload-kit-3-pack?variant=49546794795306"
+price_usd = 31.49
+pack_qty = 3
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-rms-18-20-d24t-blue-thunder-model-rocket-motor-reload-kit-3-pack?variant=51462096945450"
+price_usd = 31.49
+pack_qty = 3
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

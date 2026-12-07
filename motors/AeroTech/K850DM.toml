@@ -1,0 +1,36 @@
+id = "tc:5f4294d20002310000000451"
+simfile_id = "5f4294d20002e9000000086d"
+manufacturer_name = "AeroTech"
+common_name = "K850"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+delay_adjustable = true
+propellant = "Dark Matter"
+listed_impulse = 1869.0
+listed_average_thrust = 922.0
+listed_burn_time = 2.0
+updated_on = "2025-08-10"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_7aac99cb-1a1c-29a2-59bc-728d5a56ca83?variant=42142328520918"
+price_usd = 330.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k850-16a-metalstorm-dark-matter-54-mm-dms?variant=50855205306665"
+price_usd = 324.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k850dm?variant=607704875015"
+price_usd = 330.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

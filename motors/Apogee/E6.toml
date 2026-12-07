@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000020f"
+simfile_id = "5f4294d20002e90000000495"
+manufacturer_name = "Apogee Components"
+common_name = "E6"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 37.8
+listed_average_thrust = 6.47
+listed_burn_time = 5.84
+updated_on = "2020-09-01"

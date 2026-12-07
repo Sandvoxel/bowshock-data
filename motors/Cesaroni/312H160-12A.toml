@@ -1,0 +1,29 @@
+id = "tc:5f4294d2000231000000029c"
+simfile_id = "5f4294d20002e90000000632"
+manufacturer_name = "Cesaroni Technology"
+common_name = "H160"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro29-6G"
+delay_adjustable = true
+propellant = "Classic"
+listed_impulse = 311.7
+listed_average_thrust = 161.5
+listed_burn_time = 1.93
+updated_on = "2022-07-21"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr29-5g-sk?variant=607608471559"
+price_usd = 58.5
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr29-6g-c?variant=607606702087"
+price_usd = 63.95
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000002b2"
+simfile_id = "5f4294d20002e900000005e5"
+manufacturer_name = "Loki Research"
+common_name = "J650"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "38/1200"
+propellant = "Spitfire"
+listed_impulse = 942.0
+listed_average_thrust = 648.0
+listed_burn_time = 1.45
+updated_on = "2019-04-17"

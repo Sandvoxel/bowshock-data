@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000001aa"
+simfile_id = "5f4294d20002e9000000008b"
+manufacturer_name = "AeroTech"
+common_name = "M1550"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-75/6400"
+propellant = "Redline"
+listed_impulse = 5600.0
+listed_average_thrust = 1550.0
+listed_burn_time = 3.0
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_f9b22cdc-39a9-499a-9037-d7c7f1c0a284?variant=42142311547094"
+price_usd = 510.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-m1550r-ps-redline?variant=50855095861545"
+price_usd = 433.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/m1550r?variant=607512854535"
+price_usd = 510.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

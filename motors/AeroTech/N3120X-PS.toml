@@ -1,0 +1,28 @@
+id = "tc:6919f5c92d19df0002c3a2c9"
+simfile_id = "691a315a2d19df0002c3ed70"
+manufacturer_name = "AeroTech"
+common_name = "N3120"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = ""
+propellant = "Propellant X"
+listed_impulse = 10329.0
+listed_average_thrust = 3121.0
+listed_burn_time = 3.31
+updated_on = "2025-11-16"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/aerotech-n3120-ps-75mm-x-1-156mm-single-use-dms-1-motor-kit-14310p?variant=47512693113046"
+price_usd = 1679.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/n3120x-ps-75mm-dms?variant=47994048413946"
+price_usd = 1679.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

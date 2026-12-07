@@ -1,0 +1,158 @@
+id = "tc:5f4294d2000231000000045a"
+simfile_id = "5f4294d20002e9000000088a"
+manufacturer_name = "AeroTech"
+common_name = "F67"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 61.1
+listed_average_thrust = 69.0
+listed_burn_time = 0.88
+updated_on = "2025-09-22"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/copy-of-enerjet-by-aerotech-f67-6c-2-motor-pack-66710?variant=44120618533078"
+price_usd = 51.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/enerjet-by-aerotech-f67-14c-2-motor-pack-66714?variant=44120619319510"
+price_usd = 45.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/enerjet-by-aerotech-f67-6c-2-motor-pack-66710?variant=44120617943254"
+price_usd = 51.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_465df19e-3aca-7530-4a29-51bcb23f762e?variant=42142340186326"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_da9ae63c-16d5-65e9-ee20-26504747a4f5?variant=42142340153558"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_f7178012-1b22-3773-361d-065b13d4d2f4?variant=42142336614614"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f67-c-classic-enerjet-single-use-motor-2-pack?variant=50855317963049"
+price_usd = 34.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f67-c-classic-enerjet-single-use-motor-2-pack?variant=50855317995817"
+price_usd = 34.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f67-c-classic-enerjet-single-use-motor-2-pack?variant=50855318028585"
+price_usd = 34.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f67-white-lightning-economax-29-mm-single-use-2-pack?variant=50855203373353"
+price_usd = 49.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f67-white-lightning-economax-29-mm-single-use-2-pack?variant=50855203406121"
+price_usd = 49.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-f67-white-lightning-economax-29-mm-single-use-2-pack?variant=50855203438889"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-f67-6w-white-lightning-rocket-motor?variant=47851989991722"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-f67-6w-white-lightning-rocket-motor?variant=48388423221546"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/aerotech-f67-6w-white-lightning-rocket-motor?variant=49236821475626"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f67-4w?variant=9748423442484"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f67-6w?variant=9748458635316"
+price_usd = 49.49
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/f67-9w?variant=9748561985588"
+price_usd = 49.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

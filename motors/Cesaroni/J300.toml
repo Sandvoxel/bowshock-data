@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000105"
+simfile_id = "5f4294d20002e900000000a1"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J300"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "Pro38-5G"
+propellant = ""
+listed_impulse = 694.0
+listed_average_thrust = 300.0
+listed_burn_time = 2.05
+updated_on = "2019-04-17"

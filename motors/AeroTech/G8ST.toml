@@ -1,0 +1,21 @@
+id = "tc:5f4294d20002310000000462"
+simfile_id = "5f4294d20002e900000008a2"
+manufacturer_name = "AeroTech"
+common_name = "G8"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Super Thunder"
+listed_impulse = 129.99
+listed_average_thrust = 6.56
+listed_burn_time = 19.81
+updated_on = "2021-01-30"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g8-super-thunder-29-mm-single-use-plugged?variant=50855240925481"
+price_usd = 40.84
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

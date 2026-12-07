@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001e0"
+simfile_id = "5f4294d20002e90000000553"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "M2900"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 75-7600"
+propellant = "Redline"
+listed_impulse = 5290.0
+listed_average_thrust = 2558.0
+listed_burn_time = 2.07
+updated_on = "2019-04-17"

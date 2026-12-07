@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000072"
+simfile_id = "5f4294d20002e9000000049b"
+manufacturer_name = "Contrail Rockets"
+common_name = "G300"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "38 16 F PVC (90CC)"
+propellant = ""
+listed_impulse = 100.0
+listed_average_thrust = 288.0
+listed_burn_time = 0.25
+updated_on = "2022-01-08"

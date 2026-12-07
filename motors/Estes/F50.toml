@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000003e6"
+simfile_id = "5f4294d20002e900000007b3"
+manufacturer_name = "Estes Industries"
+common_name = "F50"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 76.83
+listed_average_thrust = 53.73
+listed_burn_time = 1.43
+updated_on = "2020-12-01"

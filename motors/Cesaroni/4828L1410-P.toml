@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000002ce"
+simfile_id = "5f4294d20002e90000000651"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L1410"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-5G"
+propellant = "Skidmark"
+listed_impulse = 4828.3
+listed_average_thrust = 1409.1
+listed_burn_time = 3.43
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-5g-sk?variant=607615188999"
+price_usd = 519.82
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

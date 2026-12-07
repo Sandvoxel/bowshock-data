@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000001fa"
+simfile_id = "5f4294d20002e9000000046b"
+manufacturer_name = "AeroTech"
+common_name = "I600"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-38/720"
+propellant = "Redline"
+listed_impulse = 597.3
+listed_average_thrust = 612.0
+listed_burn_time = 1.09
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_dfda8862-1968-4758-3983-c3ab8220cb33?variant=42142317838550"
+price_usd = 100.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i600r-14a-redline?variant=50855065878825"
+price_usd = 85.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i600r?variant=607502761991"
+price_usd = 100.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

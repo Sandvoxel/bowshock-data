@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000403"
+simfile_id = "5f4294d20002e900000007f4"
+manufacturer_name = "Southern Cross Rocketry"
+common_name = "C6"
+motor_type = "SU"
+cert_org = "Austrialian Model Rocket Society Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 8.83
+listed_average_thrust = 3.06
+listed_burn_time = 2.89
+updated_on = "2024-01-22"

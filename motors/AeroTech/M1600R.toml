@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001ac"
+simfile_id = "5f4294d20002e9000000008d"
+manufacturer_name = "AeroTech"
+common_name = "M1600"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/7680"
+propellant = "Redline"
+listed_impulse = 7084.0
+listed_average_thrust = 1600.0
+listed_burn_time = 4.0
+updated_on = "2019-04-17"

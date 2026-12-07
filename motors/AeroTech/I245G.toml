@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000001e4"
+simfile_id = "5f4294d20002e900000002a0"
+manufacturer_name = "AeroTech"
+common_name = "I245"
+motor_type = "reload"
+cert_org = "Unknown"
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-38/360"
+propellant = "Mojave Green"
+listed_impulse = 351.0
+listed_average_thrust = 245.0
+listed_burn_time = 1.4
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_be386fcf-484b-21e8-2241-f53a31c12036?variant=42142319345878"
+price_usd = 69.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i245g-14a-mojave-green?variant=50855055524137"
+price_usd = 58.89
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i245g?variant=607501090823"
+price_usd = 69.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

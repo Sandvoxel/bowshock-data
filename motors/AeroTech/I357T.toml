@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000000d3"
+simfile_id = "5f4294d20002e9000000003f"
+manufacturer_name = "AeroTech"
+common_name = "I357"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-38/360"
+propellant = "Blue Thunder"
+listed_impulse = 342.0
+listed_average_thrust = 357.0
+listed_burn_time = 1.0
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_008efbff-bca4-771e-62a0-3abb4f5bcb9e?variant=42142319313110"
+price_usd = 69.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i357t-14a-38mm-rms-plus-blue-thunder?variant=50855055950121"
+price_usd = 69.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i357t?variant=607665422343"
+price_usd = 69.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

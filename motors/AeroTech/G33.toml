@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000053"
+simfile_id = "5f4294d20002e90000000460"
+manufacturer_name = "AeroTech"
+common_name = "G33"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "RMS-29/40-120"
+propellant = ""
+listed_impulse = 98.39
+listed_average_thrust = 30.09
+listed_burn_time = 3.27
+updated_on = "2019-04-17"

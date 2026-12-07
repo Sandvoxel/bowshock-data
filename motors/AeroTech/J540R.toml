@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000124"
+simfile_id = "5f4294d20002e9000000005b"
+manufacturer_name = "AeroTech"
+common_name = "J540"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/1280"
+propellant = "Redline"
+listed_impulse = 1161.0
+listed_average_thrust = 540.0
+listed_burn_time = 2.15
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_81e3e163-705a-e218-8e6d-37da78e5d97b?variant=42142314594518"
+price_usd = 152.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-j540r-14a-redline?variant=50855078658345"
+price_usd = 129.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/j540r?variant=607508561927"
+price_usd = 188.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

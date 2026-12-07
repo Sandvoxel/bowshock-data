@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000016b"
+simfile_id = "645a08094d01ef0002706576"
+manufacturer_name = "Contrail Rockets"
+common_name = "L2525"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "75x1524 (3200CC)"
+propellant = ""
+listed_impulse = 4677.0
+listed_average_thrust = 2456.0
+listed_burn_time = 1.9
+updated_on = "2019-04-17"

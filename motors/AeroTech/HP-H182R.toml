@@ -1,0 +1,29 @@
+id = "tc:5f4294d20002310000000405"
+simfile_id = "5f4294d20002e900000007fb"
+manufacturer_name = "AeroTech"
+common_name = "H182"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+delay_adjustable = true
+propellant = "Redline"
+listed_impulse = 218.0
+listed_average_thrust = 182.0
+listed_burn_time = 1.2
+updated_on = "2025-08-10"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_41a81dd2-a4ae-f52e-b04d-d024ed13f1d3?variant=42142325244118"
+price_usd = 35.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h182-14a-redline-29-mm-dms?variant=50855110967593"
+price_usd = 52.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

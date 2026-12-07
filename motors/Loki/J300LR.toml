@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000433"
+simfile_id = "5f4294d20002e90000000823"
+manufacturer_name = "Loki Research"
+common_name = "J300"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "54/1200"
+propellant = "Loki Red"
+listed_impulse = 1208.0
+listed_average_thrust = 297.0
+listed_burn_time = 4.1
+updated_on = "2019-04-17"

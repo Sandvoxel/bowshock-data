@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000001e6"
+simfile_id = "5f4294d20002e90000000429"
+manufacturer_name = "AeroTech"
+common_name = "K270"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/2560"
+propellant = "White Lightning"
+listed_impulse = 1967.955
+listed_average_thrust = 249.76
+listed_burn_time = 7.87
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_b6137b6f-6064-eda8-1d83-7b79461ccd0a?variant=42142314102998"
+price_usd = 260.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k270w-p-white-lightning?variant=50855082328361"
+price_usd = 221.34
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k270w?variant=607510855687"
+price_usd = 260.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,15 @@
+id = "tc:5f4294d20002310000000379"
+simfile_id = "5f4294d20002e90000000701"
+manufacturer_name = "Cesaroni Technology"
+common_name = "G250"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "Pro29-2G"
+delay_adjustable = true
+propellant = "Vmax"
+listed_impulse = 110.0
+listed_average_thrust = 243.7
+listed_burn_time = 0.45
+updated_on = "2019-04-17"

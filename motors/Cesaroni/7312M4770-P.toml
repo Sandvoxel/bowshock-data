@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000022d"
+simfile_id = "5f4294d20002e9000000051b"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M4770"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro98-3G"
+propellant = "Vmax"
+listed_impulse = 7312.4
+listed_average_thrust = 4770.2
+listed_burn_time = 1.53
+updated_on = "2019-04-17"

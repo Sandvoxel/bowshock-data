@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001ae"
+simfile_id = "5f4294d20002e9000000012b"
+manufacturer_name = "Loki Research"
+common_name = "M1882"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "76/6000"
+propellant = "Loki White"
+listed_impulse = 6303.0
+listed_average_thrust = 1882.0
+listed_burn_time = 3.0
+updated_on = "2019-04-17"

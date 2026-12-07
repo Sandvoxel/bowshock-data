@@ -1,0 +1,139 @@
+id = "tc:5f7d30aa606b5d00041d9abc"
+simfile_id = "5f7d3159606b5d00041d9ac0"
+manufacturer_name = "Quest Aerospace"
+common_name = "D20"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Fast White Lightning"
+listed_impulse = 13.83
+listed_average_thrust = 18.25
+listed_burn_time = 0.76
+updated_on = "2020-10-07"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_0c31fb3e-afe8-d797-fcde-25ae09e6a940?variant=42142331404502"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_432de6e6-a9b4-5cb5-ccbd-7f75e22d7407?variant=42142331175126"
+price_usd = 85.49
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_52cc149d-65ab-7861-eef6-f09155889433?variant=42142331437270"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_8501e828-b84f-bbd0-3be2-a9bb0f1d71e4?variant=42142331371734"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_cec08417-69fd-ca05-9530-7da077aafee3?variant=42142331207894"
+price_usd = 85.49
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-d20-q-jet-single-use-2-pack?variant=50855257801001"
+price_usd = 11.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-d20-q-jet-single-use-2-pack?variant=50855257833769"
+price_usd = 11.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-d20-q-jet-single-use-2-pack?variant=50855257866537"
+price_usd = 11.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-d20w?variant=47866691223850"
+price_usd = 16.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-d20w?variant=47866691256618"
+price_usd = 16.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-d20w?variant=47866691289386"
+price_usd = 16.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/d20-4w-2-pack-q-jet?variant=37434635485351"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/d20-4w-q-jet-12-pack?variant=46815198707962"
+price_usd = 85.49
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/d20-6w-2-pack-q-jet?variant=37435280523431"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/d20-6w-q-jet-12-pack?variant=46815204868346"
+price_usd = 85.49
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/d20-8w-2-pack-q-jet?variant=37435298807975"
+price_usd = 16.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

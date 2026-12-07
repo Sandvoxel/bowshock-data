@@ -1,0 +1,28 @@
+id = "tc:5f4294d2000231000000029f"
+simfile_id = "5f4294d20002e90000000635"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J530"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro38-6GXL"
+delay_adjustable = true
+propellant = "Imax"
+listed_impulse = 1115.5
+listed_average_thrust = 531.2
+listed_burn_time = 2.1
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/1115j530-15a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-6gxl-i?variant=607608799239"
+price_usd = 146.96
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

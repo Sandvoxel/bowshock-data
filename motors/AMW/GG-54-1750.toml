@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000156"
+simfile_id = "5f4294d20002e90000000110"
+manufacturer_name = "Animal Motor Works"
+common_name = "K670"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "AMW 54-1750"
+propellant = "Green Gorilla"
+listed_impulse = 1751.08
+listed_average_thrust = 668.35
+listed_burn_time = 2.62
+updated_on = "2019-04-17"

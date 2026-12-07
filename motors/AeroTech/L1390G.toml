@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000258"
+simfile_id = "5f4294d20002e90000000565"
+manufacturer_name = "AeroTech"
+common_name = "L1390"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-75/3840"
+propellant = "Mojave Green"
+listed_impulse = 3949.0
+listed_average_thrust = 1390.0
+listed_burn_time = 2.63
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_cf60ba70-ce22-fdfa-7259-9355642cbab1?variant=42142312464598"
+price_usd = 324.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-l1390g-p-mojave-green?variant=50855090716969"
+price_usd = 289.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/l1390g?variant=607512035335"
+price_usd = 324.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

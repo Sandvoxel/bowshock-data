@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000003c4"
+simfile_id = "5f4294d20002e900000007d4"
+manufacturer_name = "Cesaroni Technology"
+common_name = "O25000"
+motor_type = "SU"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro130-"
+propellant = "Vmax"
+listed_impulse = 30794.0
+listed_average_thrust = 23507.0
+listed_burn_time = 1.31
+updated_on = "2021-07-04"

@@ -1,0 +1,28 @@
+id = "tc:5f4294d2000231000000030d"
+simfile_id = "5f4294d20002e90000000884"
+manufacturer_name = "AeroTech"
+common_name = "N3300"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/15360"
+propellant = "Redline"
+listed_impulse = 14041.0
+listed_average_thrust = 3168.0
+listed_burn_time = 4.37
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4a713877-dd26-42a3-82a2-adf6b4b498f1?variant=42142309581014"
+price_usd = 1292.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/n3300r?variant=607620923399"
+price_usd = 1292.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

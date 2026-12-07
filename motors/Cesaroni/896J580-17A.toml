@@ -1,0 +1,28 @@
+id = "tc:5f4294d200023100000002dc"
+simfile_id = "5f4294d20002e90000000679"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J580"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "Pro38-6GXL"
+delay_adjustable = true
+propellant = "Smoky Sam"
+listed_impulse = 896.37
+listed_average_thrust = 577.37
+listed_burn_time = 1.5529
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/896j580-17a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-6gxl-ss?variant=607635144711"
+price_usd = 129.27
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

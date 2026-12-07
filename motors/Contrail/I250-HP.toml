@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000f9"
+simfile_id = "5f4294d20002e9000000030b"
+manufacturer_name = "Contrail Rockets"
+common_name = "I250"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = ""
+listed_impulse = 430.0
+listed_average_thrust = 255.0
+listed_burn_time = 1.7
+updated_on = "2019-04-17"

@@ -1,0 +1,14 @@
+id = "tc:66a0d44ba8c15d000226a854"
+simfile_id = "66a2fd86d1517d00027c4109"
+manufacturer_name = "Piotr Tendera Rocket Motors"
+common_name = "E20"
+motor_type = "SU"
+cert_org = "Uncertified"
+availability = "regular"
+data_source = "user"
+case_info = ""
+propellant = "composite"
+listed_impulse = 36.0
+listed_average_thrust = 20.0
+listed_burn_time = 2.0
+updated_on = "2024-07-24"

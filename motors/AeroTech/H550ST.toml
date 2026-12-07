@@ -1,0 +1,42 @@
+id = "tc:5f4294d20002310000000456"
+simfile_id = "5f4294d20002e90000000873"
+manufacturer_name = "AeroTech"
+common_name = "H550"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-38/360"
+propellant = "Super Thunder"
+listed_impulse = 320.0
+listed_average_thrust = 550.0
+listed_burn_time = 0.57
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_a076ec4b-9994-a841-e9f9-889bac3bddc3?variant=42142329307350"
+price_usd = 78.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h550-14a-super-blue-thunder-38-mm-dms?variant=50855169753385"
+price_usd = 59.84
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h550-14a-super-thunder-rms-plus-reload?variant=50855184204073"
+price_usd = 62.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/h550st?variant=607682396167"
+price_usd = 78.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

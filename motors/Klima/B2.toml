@@ -1,0 +1,14 @@
+id = "tc:5f7695bd9503a10004898855"
+simfile_id = "5f8c7be563ef420004f3dfcc"
+manufacturer_name = "Raketenmodellbau Klima"
+common_name = "B2"
+motor_type = "SU"
+cert_org = "Uncertified"
+availability = "regular"
+data_source = "mfr"
+case_info = ""
+propellant = "composite"
+listed_impulse = 5.0
+listed_average_thrust = 2.0
+listed_burn_time = 2.5
+updated_on = "2020-10-02"

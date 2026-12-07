@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000095"
+simfile_id = "5f4294d20002e900000004a1"
+manufacturer_name = "Contrail Rockets"
+common_name = "H277"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "38 28 F HP (370CC)"
+propellant = ""
+listed_impulse = 292.0
+listed_average_thrust = 252.0
+listed_burn_time = 1.15
+updated_on = "2019-04-17"

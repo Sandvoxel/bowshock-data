@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000012f"
+simfile_id = "5f4294d20002e900000000eb"
+manufacturer_name = "Hypertek"
+common_name = "K240"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 1292.0
+listed_average_thrust = 240.0
+listed_burn_time = 5.38
+updated_on = "2024-02-15"

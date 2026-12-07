@@ -1,0 +1,28 @@
+id = "tc:5f4294d2000231000000027e"
+simfile_id = "5f4294d20002e900000005c9"
+manufacturer_name = "AeroTech"
+common_name = "N1000"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/15360"
+propellant = "White Lightning"
+listed_impulse = 14126.0
+listed_average_thrust = 1079.0
+listed_burn_time = 13.05
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_83b63096-bb03-e999-143a-548a10f8c58e?variant=42142309613782"
+price_usd = 1408.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/n1000w?variant=607513804807"
+price_usd = 1408.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

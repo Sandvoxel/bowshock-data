@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000135"
+simfile_id = "5f4294d20002e900000004c1"
+manufacturer_name = "Contrail Rockets"
+common_name = "K300"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "75 40 S BS (2050CC)"
+propellant = ""
+listed_impulse = 1909.0
+listed_average_thrust = 293.0
+listed_burn_time = 6.5
+updated_on = "2019-04-17"

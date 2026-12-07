@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000180"
+simfile_id = "5f4294d20002e900000004ca"
+manufacturer_name = "Contrail Rockets"
+common_name = "L800"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "75 54 M BG (3200CC)"
+propellant = ""
+listed_impulse = 3759.0
+listed_average_thrust = 813.0
+listed_burn_time = 4.6
+updated_on = "2019-04-17"

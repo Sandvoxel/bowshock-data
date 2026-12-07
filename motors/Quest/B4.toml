@@ -1,0 +1,54 @@
+id = "tc:5f4294d2000231000000045c"
+simfile_id = "5f4294d20002e9000000088e"
+manufacturer_name = "Quest Aerospace"
+common_name = "B4"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "Black Max"
+listed_impulse = 4.86
+listed_average_thrust = 4.4
+listed_burn_time = 1.1
+updated_on = "2024-06-12"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_4bd4892e-31dd-ff3f-8d24-eacff91d84d9?variant=42142333698262"
+price_usd = 54.99
+pack_qty = 12
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_aef91230-244b-e03a-f9da-0a6727c06e50?variant=42142340481238"
+price_usd = 110.99
+pack_qty = 25
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_e4c0beb9-2f0f-03dd-bf87-ab30c4a78bb9?variant=42142341202134"
+price_usd = 12.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-b4-q-jet-single-use-2-pack?variant=50855205568809"
+price_usd = 8.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-b4-q-jet-single-use-2-pack?variant=50855205601577"
+price_usd = 8.24
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

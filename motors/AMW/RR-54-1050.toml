@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000117"
+simfile_id = "5f4294d20002e90000000474"
+manufacturer_name = "Animal Motor Works"
+common_name = "J400"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 54-1050"
+propellant = "Red Rhino"
+listed_impulse = 1100.0
+listed_average_thrust = 400.0
+listed_burn_time = 2.6
+updated_on = "2019-04-17"

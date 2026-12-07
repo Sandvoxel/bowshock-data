@@ -1,0 +1,28 @@
+id = "tc:5f4294d20002310000000286"
+simfile_id = "5f4294d20002e9000000066c"
+manufacturer_name = "Animal Motor Works"
+common_name = "I297"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "Pro38-5G"
+delay_adjustable = true
+propellant = "Skidmark"
+listed_impulse = 542.75
+listed_average_thrust = 296.72
+listed_burn_time = 1.81
+updated_on = "2026-08-13"
+
+[[offers]]
+vendor = "pro38"
+url = "https://pro38.com/product/543i297-15a/"
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr38-5g-sk?variant=607603294215"
+price_usd = 108.85
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

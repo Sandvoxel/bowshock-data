@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000001c5"
+simfile_id = "5f4294d20002e90000000273"
+manufacturer_name = "AeroTech"
+common_name = "I1299"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-38/480"
+propellant = "Warp 9"
+listed_impulse = 422.95
+listed_average_thrust = 1335.0
+listed_burn_time = 0.316
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_e8fe28fb-9d2a-a3ef-09a2-54705022a87b?variant=42142319116502"
+price_usd = 86.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i1299n-p-warp-9?variant=50855060898089"
+price_usd = 73.14
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i1299n?variant=607686459399"
+price_usd = 86.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

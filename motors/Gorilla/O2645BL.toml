@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000042e"
+simfile_id = "5f4294d20002e9000000085d"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "O2645"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "152/35000"
+propellant = "Black Lightning"
+listed_impulse = 24333.15
+listed_average_thrust = 2645.0
+listed_burn_time = 9.18
+updated_on = "2019-04-17"

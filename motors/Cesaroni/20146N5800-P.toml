@@ -1,0 +1,21 @@
+id = "tc:5f4294d2000231000000031a"
+simfile_id = "5f4294d20002e900000006fa"
+manufacturer_name = "Cesaroni Technology"
+common_name = "N5800"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro98-6GXL"
+propellant = "C-Star"
+listed_impulse = 20145.7
+listed_average_thrust = 5774.1
+listed_burn_time = 3.49
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-6gxl-cs?variant=607626199047"
+price_usd = 1921.48
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

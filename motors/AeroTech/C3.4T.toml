@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000040c"
+simfile_id = "5f4294d20002e90000000800"
+manufacturer_name = "AeroTech"
+common_name = "C3"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-18/20"
+propellant = "Blue Thunder"
+listed_impulse = 8.96
+listed_average_thrust = 3.14
+listed_burn_time = 2.86
+updated_on = "2022-07-20"

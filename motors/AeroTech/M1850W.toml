@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000001cd"
+simfile_id = "65cb418f3d44850002b80b04"
+manufacturer_name = "AeroTech"
+common_name = "M1850"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-75/7680"
+propellant = "White Lightning"
+listed_impulse = 7658.6
+listed_average_thrust = 1909.6
+listed_burn_time = 4.01
+updated_on = "2024-01-23"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_d6aabdf1-83ba-02d9-5359-98bfb8a2e171?variant=42142311514326"
+price_usd = 603.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-m1850w-ps-white-lightning?variant=50855096877353"
+price_usd = 512.04
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/m1850w?variant=607513018375"
+price_usd = 603.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

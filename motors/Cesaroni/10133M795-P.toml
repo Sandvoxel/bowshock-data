@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000001fd"
+simfile_id = "5f4294d20002e900000002ae"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M795"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro98-4G"
+propellant = "Classic"
+listed_impulse = 10133.0
+listed_average_thrust = 794.0
+listed_burn_time = 12.76
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr98-4g-c-lb?variant=607497420807"
+price_usd = 1062.8
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

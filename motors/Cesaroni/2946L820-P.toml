@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003ab"
+simfile_id = "5f4294d20002e90000000745"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L820"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-3G"
+propellant = "Skidmark"
+listed_impulse = 2945.6
+listed_average_thrust = 819.9
+listed_burn_time = 3.59
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-3g-sk?variant=607630032903"
+price_usd = 329.31
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

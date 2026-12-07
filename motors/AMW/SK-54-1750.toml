@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000147"
+simfile_id = "5f4294d20002e9000000026f"
+manufacturer_name = "Animal Motor Works"
+common_name = "K555"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "AMW 54-1750"
+propellant = "Skidmark"
+listed_impulse = 1300.0
+listed_average_thrust = 555.0
+listed_burn_time = 2.36
+updated_on = "2019-04-17"

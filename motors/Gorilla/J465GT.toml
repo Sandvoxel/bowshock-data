@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001f2"
+simfile_id = "5f4294d20002e90000000344"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "J465"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "54/1050"
+propellant = "Green Tornado"
+listed_impulse = 1023.03
+listed_average_thrust = 466.96
+listed_burn_time = 2.24
+updated_on = "2019-04-17"

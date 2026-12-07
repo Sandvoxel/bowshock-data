@@ -1,0 +1,35 @@
+id = "tc:5f4294d20002310000000453"
+simfile_id = "5f4294d20002e9000000086f"
+manufacturer_name = "AeroTech"
+common_name = "K2050"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-54/1706"
+propellant = "Super Thunder"
+listed_impulse = 1384.0
+listed_average_thrust = 1874.0
+listed_burn_time = 0.73
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_7d51b650-21de-1268-13f5-4f9c57b4abc3?variant=42142314168534"
+price_usd = 188.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-k2050st-14a-super-blue-thunder?variant=50855248724265"
+price_usd = 159.59
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/k2050st?variant=607704940551"
+price_usd = 188.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

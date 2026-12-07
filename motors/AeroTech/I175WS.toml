@@ -1,0 +1,36 @@
+id = "tc:5f4294d2000231000000046f"
+simfile_id = "5f4294d20002e900000008bf"
+manufacturer_name = "AeroTech"
+common_name = "I175"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+delay_adjustable = true
+propellant = "Super White Lightning"
+listed_impulse = 333.04
+listed_average_thrust = 176.45
+listed_burn_time = 1.89
+updated_on = "2025-11-21"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_34d773c7-e169-6696-041b-b3bdeef1245a?variant=42142329241814"
+price_usd = 86.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i175-13a-super-white-lightning-38-mm-dms?variant=50855256260905"
+price_usd = 61.74
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i175ws-13a?variant=37337271435431"
+price_usd = 86.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

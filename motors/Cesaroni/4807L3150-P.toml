@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000022c"
+simfile_id = "5f4294d20002e9000000051c"
+manufacturer_name = "Cesaroni Technology"
+common_name = "L3150"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro98-2G"
+propellant = "Vmax"
+listed_impulse = 4807.8
+listed_average_thrust = 3137.4
+listed_burn_time = 1.53
+updated_on = "2021-06-13"

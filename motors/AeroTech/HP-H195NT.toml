@@ -1,0 +1,29 @@
+id = "tc:5f4294d200023100000003f3"
+simfile_id = "5f4294d20002e900000007de"
+manufacturer_name = "AeroTech"
+common_name = "H195"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+delay_adjustable = true
+propellant = "New Blue Thunder"
+listed_impulse = 236.09
+listed_average_thrust = 206.68
+listed_burn_time = 1.14
+updated_on = "2025-08-10"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_41a81dd2-a4ae-f52e-b04d-d024ed13f1d3?variant=42142325244118"
+price_usd = 35.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-h195-14a-new-blue-thunder-29-mm-dms?variant=50855111426345"
+price_usd = 44.64
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

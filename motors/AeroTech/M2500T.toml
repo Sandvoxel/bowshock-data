@@ -1,0 +1,28 @@
+id = "tc:5f4294d200023100000001b8"
+simfile_id = "5f4294d20002e90000000095"
+manufacturer_name = "AeroTech"
+common_name = "M2500"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-98/10240"
+propellant = "Blue Thunder"
+listed_impulse = 9671.0
+listed_average_thrust = 2500.0
+listed_burn_time = 3.85
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_8b286cf9-67c9-cda8-2c15-10c1b91c1026?variant=42142309744854"
+price_usd = 963.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/m2500t?variant=607513739271"
+price_usd = 963.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,22 @@
+id = "tc:5f4294d20002310000000225"
+simfile_id = "5f4294d20002e90000000522"
+manufacturer_name = "Cesaroni Technology"
+common_name = "J240"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "mfr"
+case_info = "Pro54-2G"
+delay_adjustable = true
+propellant = "Red Lightning"
+listed_impulse = 806.0
+listed_average_thrust = 240.8
+listed_burn_time = 3.35
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-2g-r?variant=607490113543"
+price_usd = 126.54
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

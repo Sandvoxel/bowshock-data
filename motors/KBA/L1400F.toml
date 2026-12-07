@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000194"
+simfile_id = "5f4294d20002e90000000503"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "L1400"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "54-2550 (K1400)"
+propellant = ""
+listed_impulse = 2640.0
+listed_average_thrust = 1400.0
+listed_burn_time = 1.88
+updated_on = "2019-04-17"

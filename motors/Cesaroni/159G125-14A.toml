@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002d1"
+simfile_id = "5f4294d20002e900000006a7"
+manufacturer_name = "Cesaroni Technology"
+common_name = "G125"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro29-3G"
+delay_adjustable = true
+propellant = "Red Lightning"
+listed_impulse = 159.6
+listed_average_thrust = 125.3
+listed_burn_time = 1.27
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr29-3g-r?variant=607610896391"
+price_usd = 39.45
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

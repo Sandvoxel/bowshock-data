@@ -1,0 +1,22 @@
+id = "tc:5f4294d200023100000002b6"
+simfile_id = "5f4294d20002e9000000063f"
+manufacturer_name = "Cesaroni Technology"
+common_name = "K675"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro54-6G"
+delay_adjustable = true
+propellant = "Skidmark"
+listed_impulse = 2009.6
+listed_average_thrust = 673.8
+listed_burn_time = 2.98
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr54-6g-sk?variant=607609192455"
+price_usd = 270.79
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

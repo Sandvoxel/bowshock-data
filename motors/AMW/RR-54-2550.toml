@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000018b"
+simfile_id = "5f4294d20002e90000000482"
+manufacturer_name = "Animal Motor Works"
+common_name = "L1100"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "user"
+case_info = "AMW 54-2550"
+propellant = "Red Rhino"
+listed_impulse = 2600.0
+listed_average_thrust = 1100.0
+listed_burn_time = 2.3
+updated_on = "2019-04-17"

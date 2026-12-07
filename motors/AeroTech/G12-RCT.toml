@@ -1,0 +1,22 @@
+id = "tc:5f4294d20002310000000050"
+simfile_id = "5f4294d20002e9000000045e"
+manufacturer_name = "AeroTech"
+common_name = "G12"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-R/C-32/60-100"
+propellant = "Blue Thunder"
+listed_impulse = 87.22
+listed_average_thrust = 10.2
+listed_burn_time = 8.55
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g12-rct-32mm-r-c-2pk?variant=36976993239207"
+price_usd = 53.99
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

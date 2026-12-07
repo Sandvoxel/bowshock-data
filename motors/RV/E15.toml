@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000002e"
+simfile_id = "5f4294d20002e90000000566"
+manufacturer_name = "Rocketvision Flight-Star"
+common_name = "E15"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "SU 24x70"
+propellant = ""
+listed_impulse = 39.76
+listed_average_thrust = 15.06
+listed_burn_time = 2.64
+updated_on = "2019-04-17"

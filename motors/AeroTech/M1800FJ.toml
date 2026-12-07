@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000248"
+simfile_id = "5f4294d20002e9000000052f"
+manufacturer_name = "AeroTech"
+common_name = "M1800"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-98/10240"
+propellant = "Black Max"
+listed_impulse = 8207.7
+listed_average_thrust = 1833.29
+listed_burn_time = 4.5
+updated_on = "2019-04-17"

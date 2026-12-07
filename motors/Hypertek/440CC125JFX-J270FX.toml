@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000fd"
+simfile_id = "5f4294d20002e900000000d7"
+manufacturer_name = "Hypertek"
+common_name = "J270"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 802.2
+listed_average_thrust = 270.0
+listed_burn_time = 2.971111
+updated_on = "2019-04-17"

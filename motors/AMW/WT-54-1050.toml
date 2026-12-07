@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000110"
+simfile_id = "5f4294d20002e9000000010c"
+manufacturer_name = "Animal Motor Works"
+common_name = "J357"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "AMW 54-1050"
+propellant = "White Wolf"
+listed_impulse = 998.43
+listed_average_thrust = 338.72
+listed_burn_time = 2.95
+updated_on = "2019-04-17"

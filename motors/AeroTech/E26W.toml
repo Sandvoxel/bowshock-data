@@ -1,0 +1,107 @@
+id = "tc:60159d7db94d0e00040a8404"
+simfile_id = "60159eecb94d0e00040a8433"
+manufacturer_name = "AeroTech"
+common_name = "E26"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "White Lightning"
+listed_impulse = 27.85
+listed_average_thrust = 23.5
+listed_burn_time = 1.18
+updated_on = "2021-01-30"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_12e8c084-2c05-2d17-0f0a-0d69cc6e925d?variant=42142330454230"
+price_usd = 22.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_222382f5-33bb-fda4-8d8c-5a06f9cdb4e8?variant=42142330519766"
+price_usd = 22.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_7ef6c5ca-3d57-e719-f676-a91a7e0843f6?variant=42142330486998"
+price_usd = 22.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-e26-q-jet-single-use-2-pack?variant=50855285457193"
+price_usd = 14.99
+pack_qty = 2
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-e26-q-jet-single-use-2-pack?variant=50855285489961"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/quest-e26-q-jet-single-use-2-pack?variant=50855285522729"
+price_usd = 14.99
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-e26w?variant=47866975813930"
+price_usd = 22.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-e26w?variant=47866975846698"
+price_usd = 22.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/quest-q-jet-e26w?variant=47866975879466"
+price_usd = 22.49
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e26-10w-q-jet-2-pk?variant=40491297079463"
+price_usd = 22.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e26-4w-q-jet-2-pk?variant=40491245437095"
+price_usd = 22.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/e26-7w-q-jet-2-pk?variant=40491281154215"
+price_usd = 22.49
+pack_qty = 2
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

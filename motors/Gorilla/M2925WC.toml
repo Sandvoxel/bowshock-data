@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000042a"
+simfile_id = "5f4294d20002e90000000858"
+manufacturer_name = "Gorilla Rocket Motors"
+common_name = "M2925"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "cert"
+case_info = "75/7600"
+propellant = "White Cloud"
+listed_impulse = 7897.7
+listed_average_thrust = 2925.0
+listed_burn_time = 2.71
+updated_on = "2019-04-17"

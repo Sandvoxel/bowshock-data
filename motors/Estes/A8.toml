@@ -1,0 +1,70 @@
+id = "tc:5f4294d2000231000000000b"
+simfile_id = "5f4294d20002e90000000897"
+manufacturer_name = "Estes Industries"
+common_name = "A8"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 2.5
+listed_average_thrust = 3.18
+listed_burn_time = 0.73
+updated_on = "2019-10-05"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a8-0-engines?variant=54147812557105"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a8-3-engine-bulk-pack?variant=44470362374449"
+price_usd = 92.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a8-3-engine-flight-pack?variant=51608963186993"
+price_usd = 13.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a8-3-engines?variant=51399740555569"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a8-5-engines?variant=51608230625585"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-a8?variant=47538411503914"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-a8?variant=47538411536682"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-a8?variant=47538411569450"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"

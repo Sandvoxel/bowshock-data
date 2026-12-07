@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000015f"
+simfile_id = "5f4294d20002e90000000105"
+manufacturer_name = "Animal Motor Works"
+common_name = "K950"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "AMW 54-1750"
+propellant = "Super Tiger"
+listed_impulse = 1858.76
+listed_average_thrust = 943.53
+listed_burn_time = 1.97
+updated_on = "2019-04-17"

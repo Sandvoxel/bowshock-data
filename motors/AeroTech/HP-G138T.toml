@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000003b1"
+simfile_id = "5f4294d20002e90000000768"
+manufacturer_name = "AeroTech"
+common_name = "G138"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "user"
+case_info = "RMS-29/40-120"
+propellant = "Blue Thunder"
+listed_impulse = 157.1
+listed_average_thrust = 138.0
+listed_burn_time = 1.14
+updated_on = "2022-07-20"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_41a81dd2-a4ae-f52e-b04d-d024ed13f1d3?variant=42142325244118"
+price_usd = 35.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-g138-14a-blue-thunder-rms-29-40-120?variant=50855171883305"
+price_usd = 30.39
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/g138nt-14a?variant=607635079175"
+price_usd = 35.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

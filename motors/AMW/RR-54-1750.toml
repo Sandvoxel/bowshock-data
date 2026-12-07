@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000151"
+simfile_id = "5f4294d20002e9000000026e"
+manufacturer_name = "Animal Motor Works"
+common_name = "K650"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "mfr"
+case_info = "AMW 54-1750"
+propellant = "Red Rhino"
+listed_impulse = 1840.0
+listed_average_thrust = 650.0
+listed_burn_time = 2.8
+updated_on = "2019-04-17"

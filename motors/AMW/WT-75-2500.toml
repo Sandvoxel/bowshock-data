@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000014e"
+simfile_id = "5f4294d20002e9000000010f"
+manufacturer_name = "Animal Motor Works"
+common_name = "K600"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "OOP"
+data_source = "cert"
+case_info = "AMW 75-2500"
+propellant = "White Wolf"
+listed_impulse = 2499.34
+listed_average_thrust = 614.09
+listed_burn_time = 4.07
+updated_on = "2019-04-17"

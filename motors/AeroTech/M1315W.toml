@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000001a5"
+simfile_id = "5f4294d20002e90000000087"
+manufacturer_name = "AeroTech"
+common_name = "M1315"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-75/6400"
+propellant = "White Lightning"
+listed_impulse = 6713.5
+listed_average_thrust = 1248.0
+listed_burn_time = 5.4
+updated_on = "2023-03-11"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_5bc40c49-1937-9139-062c-fad3941814f3?variant=42142311579862"
+price_usd = 510.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-m1315w-ps-white-lightning?variant=50855095402793"
+price_usd = 433.19
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/m1315w?variant=607512723463"
+price_usd = 510.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

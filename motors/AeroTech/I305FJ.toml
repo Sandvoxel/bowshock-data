@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000001c9"
+simfile_id = "5f4294d20002e90000000280"
+manufacturer_name = "AeroTech"
+common_name = "I305"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-38/600"
+propellant = "Black Max"
+listed_impulse = 452.1
+listed_average_thrust = 313.5
+listed_burn_time = 1.44
+updated_on = "2019-04-17"

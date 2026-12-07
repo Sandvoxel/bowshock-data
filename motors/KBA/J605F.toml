@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000127"
+simfile_id = "5f4294d20002e90000000501"
+manufacturer_name = "Kosdon by AeroTech"
+common_name = "J605"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "38-800"
+propellant = ""
+listed_impulse = 737.0
+listed_average_thrust = 605.0
+listed_burn_time = 1.3
+updated_on = "2019-04-17"

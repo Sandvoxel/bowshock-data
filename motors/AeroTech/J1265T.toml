@@ -1,0 +1,15 @@
+id = "tc:63bb65281d26f30004b4b07b"
+simfile_id = "63bd1a4b292aef00048b8bde"
+manufacturer_name = "AeroTech"
+common_name = "J1265"
+motor_type = "SU"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+delay_adjustable = true
+propellant = "Super Thunder"
+listed_impulse = 1073.3
+listed_average_thrust = 1261.1
+listed_burn_time = 0.85
+updated_on = "2025-08-10"

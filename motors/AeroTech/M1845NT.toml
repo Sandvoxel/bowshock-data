@@ -1,0 +1,28 @@
+id = "tc:5f4294d2000231000000030c"
+simfile_id = "5f4294d20002e900000006d3"
+manufacturer_name = "AeroTech"
+common_name = "M1845"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-98/7680"
+propellant = "Blue Thunder"
+listed_impulse = 8307.0
+listed_average_thrust = 1875.0
+listed_burn_time = 4.43
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_34346c52-e5c0-887d-3097-5b35bdd30dc0?variant=42142310039766"
+price_usd = 719.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/m1845nt?variant=607621152775"
+price_usd = 719.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d2000231000000038b"
+simfile_id = "618811b3df914c0004442462"
+manufacturer_name = "R.A.T.T. Works"
+common_name = "K350"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "mfr"
+case_info = ""
+propellant = "Tribrid: ABS/Alcohol/Nitrous"
+listed_impulse = 1861.0
+listed_average_thrust = 463.0
+listed_burn_time = 3.89
+updated_on = "2019-04-17"

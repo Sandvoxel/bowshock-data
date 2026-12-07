@@ -1,0 +1,72 @@
+id = "tc:5f4294d2000231000000000c"
+simfile_id = "624aff26a49a690004b83002"
+manufacturer_name = "Estes Industries"
+common_name = "A10"
+motor_type = "SU"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = "black powder"
+listed_impulse = 1.88
+listed_average_thrust = 1.78
+listed_burn_time = 1.06
+updated_on = "2024-04-26"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a10-0t-engines?variant=52388039590193"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "estes"
+url = "https://estesrockets.com/products/a10-3t-engines?variant=51671619109169"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "modelrocketguy"
+url = "https://modelrocketguy.com/products/010015-estes-a10-3t-engines-13mm-1?variant=50457188991010"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-a10-3t?variant=47538362876202"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-a10-3t?variant=47538362908970"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "newcentury"
+url = "https://newcenturyrocketry.shop/products/estes-a10-3t?variant=47538362941738"
+price_usd = 12.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/a10-0t?variant=607622496263"
+price_usd = 11.29
+pack_qty = 4
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/a10-3t?variant=607595298823"
+price_usd = 11.29
+pack_qty = 4
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

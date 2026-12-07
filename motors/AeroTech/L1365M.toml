@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000003fc"
+simfile_id = "5f4294d20002e900000007eb"
+manufacturer_name = "AeroTech"
+common_name = "L1365"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "mfr"
+case_info = "RMS-75/5120"
+propellant = "Metalstorm"
+listed_impulse = 4780.0
+listed_average_thrust = 1365.0
+listed_burn_time = 3.5
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-l1365m-ps-metalstorm-sparky?variant=50855092322601"
+price_usd = 358.14
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

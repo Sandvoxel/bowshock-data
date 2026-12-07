@@ -1,0 +1,14 @@
+id = "tc:5f4294d20002310000000169"
+simfile_id = "5f4294d20002e900000000b5"
+manufacturer_name = "Hypertek"
+common_name = "L200"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "cert"
+case_info = ""
+propellant = ""
+listed_impulse = 2639.3
+listed_average_thrust = 200.0
+listed_burn_time = 13.1965
+updated_on = "2019-04-17"

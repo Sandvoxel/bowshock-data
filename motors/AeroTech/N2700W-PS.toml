@@ -1,0 +1,28 @@
+id = "tc:6623cf91f873440002ac6a28"
+simfile_id = "674b7dfd5f568e00027083df"
+manufacturer_name = "AeroTech"
+common_name = "N2700"
+motor_type = "reload"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "regular"
+data_source = "user"
+case_info = "RMS-75/10240"
+propellant = "White Lightning"
+listed_impulse = 10637.0
+listed_average_thrust = 2692.6
+listed_burn_time = 3.8
+updated_on = "2025-04-14"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/aerotech-n2700w-ps-75mm-rms™-rocket-motor-reload-kit-13270p-copy?variant=48154536870102"
+price_usd = 873.99
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-n2700w-p-white-lightning?variant=51471826911529"
+price_usd = 779.99
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

@@ -1,0 +1,14 @@
+id = "tc:5f7696fb9503a10004898857"
+simfile_id = "5f8b060ed5fa3b000447e82a"
+manufacturer_name = "Raketenmodellbau Klima"
+common_name = "C2"
+motor_type = "SU"
+cert_org = "Uncertified"
+availability = "regular"
+data_source = "mfr"
+case_info = ""
+propellant = "composite"
+listed_impulse = 9.8
+listed_average_thrust = 2.0
+listed_burn_time = 5.0
+updated_on = "2020-10-17"

@@ -1,0 +1,14 @@
+id = "tc:5f4294d200023100000000f1"
+simfile_id = "5f4294d20002e9000000046c"
+manufacturer_name = "AeroTech"
+common_name = "J210"
+motor_type = "hybrid"
+cert_org = "Tripoli Rocketry Association, Inc."
+availability = "OOP"
+data_source = "user"
+case_info = "RMS-54/1280"
+propellant = ""
+listed_impulse = 853.84
+listed_average_thrust = 213.46
+listed_burn_time = 4.0
+updated_on = "2022-06-15"

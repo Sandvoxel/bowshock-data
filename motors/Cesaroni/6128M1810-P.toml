@@ -1,0 +1,21 @@
+id = "tc:5f4294d200023100000002a3"
+simfile_id = "5f4294d20002e90000000639"
+manufacturer_name = "Cesaroni Technology"
+common_name = "M1810"
+motor_type = "reload"
+cert_org = "Canadian Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "Pro75-5G"
+propellant = "Red Lightning"
+listed_impulse = 6132.0
+listed_average_thrust = 1811.3
+listed_burn_time = 3.39
+updated_on = "2019-04-17"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/pr75-5g-r?variant=607612665863"
+price_usd = 519.82
+available = false
+fetched = "2026-12-06T18:21:34+00:00"

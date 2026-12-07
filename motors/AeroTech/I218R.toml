@@ -1,0 +1,35 @@
+id = "tc:5f4294d200023100000000bb"
+simfile_id = "5f4294d20002e90000000037"
+manufacturer_name = "AeroTech"
+common_name = "I218"
+motor_type = "reload"
+cert_org = "National Association of Rocketry"
+availability = "regular"
+data_source = "cert"
+case_info = "RMS-38/360"
+propellant = "Redline"
+listed_impulse = 319.63
+listed_average_thrust = 218.0
+listed_burn_time = 1.51
+updated_on = "2026-08-29"
+
+[[offers]]
+vendor = "aerotech"
+url = "https://aerotech-rocketry.com/products/product_d807a883-34da-d432-d7d1-a878154b6519?variant=42142319378646"
+price_usd = 69.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "buyrocketmotors"
+url = "https://www.buyrocketmotors.com/products/aerotech-i218r-14a-redline?variant=50855054836009"
+price_usd = 58.89
+available = false
+fetched = "2026-12-06T18:21:34+00:00"
+
+[[offers]]
+vendor = "wildman"
+url = "https://wildmanrocketry.com/products/i218r?variant=607500894215"
+price_usd = 69.49
+available = true
+fetched = "2026-12-06T18:21:34+00:00"
