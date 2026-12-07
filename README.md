@@ -12,6 +12,7 @@ motors/<maker>/<designation>.toml  the same motor's sidecar: id, ThrustCurve lis
 parts/SOURCE.toml                  generated = when the parts snapshot was built
 parts/<vendor>.jsonl               one vendor's parts, one JSON row per line, sorted by id
 builder/items.toml                 the parts bin's tiles, by category
+sites/<country>/<region>.toml      launch sites of one state or province (`us/ca.toml`, `ca/on.toml`)
 presets/*.json                     the parts bin's built-in presets
 ```
 
@@ -20,6 +21,7 @@ presets/*.json                     the parts bin's built-in presets
 | `motors/` | Every ThrustCurve.org motor with a data file: curve, masses, sizes, listing and the shops' offers | Motor data courtesy of [ThrustCurve.org](https://www.thrustcurve.org/); offers from the parts pipeline |
 | `parts/` | Parts catalogue for Parts mode: vendor products (tubes, nose cones, rings, hardware…) with sizes and prices | Vendor store listings, via the parts catalog pipeline |
 | `builder/items.toml` | Every tile of the parts bin: name, search aliases, default part | Written by hand |
+| `sites/` | Launch sites the Simulate Site picker offers: coordinate, elevation, organiser, sources, waiver | Each organiser's own pages, listed per site |
 | `presets/` | Saved assemblies the parts bin adds in one click (a fin can, a motor mount) | Written by hand, or saved from the app and copied here |
 
 ## Motors
@@ -68,6 +70,31 @@ as `axial`, `radial` or `internal`, in the model's serde form: the one presets a
 by its variant, a left-out optional value is none). Lengths are metres and masses kilograms. Four tiles are placed by the app's
 own code and found by name: `Avionics bay`, `Bulkhead / ring`, `Tube coupler` and `Pod / strap-on`; keep those names. The app
 tests parse the file, so a bad edit fails `cargo test -p bowshock-build`.
+
+## Launch sites
+
+`sites/<country>/<region>.toml` holds the sites of one country's state or province: the folder is the lower-case country code
+(`us`, `ca`) and the file the lower-case region code (`al.toml`); the app knows the names of those codes and rejects others. The
+region comes from the path, not the file. Each site is a `[[site]]` table:
+
+```toml
+[[site]]
+name = "SEARS, Samson (AL)"             # the pick-list name
+organiser = "SouthEast Alabama Rocketry Society (NAR Section 572)"
+latitude = 31.12078                     # degrees, north positive
+longitude = -86.08381                   # degrees, east positive
+altitude = 43                           # metres above sea level
+marks = "the club's Google Maps pin…"   # what the coordinate is (the pad, the range head, a gate)
+sources = ["https://…", "https://…"]    # at least one page the values come from
+checked = "2026-12-06"                  # the day they were last checked against the sources
+waiver_ft = 9800                        # optional: the waiver's ceiling, feet AGL unless waiver_note says otherwise
+waiver_note = "…"                       # optional: days, windows, MSL
+note = "…"                              # optional: anything else a flier should know
+```
+
+The picker lists sites grouped by country then state or province, by name within a group, and searches name, organiser and region.
+The app tests parse every file: names must be unique, the coordinates in range and every site must have a source, so a bad edit
+fails `cargo test -p bowshock-simulate`.
 
 ## Presets
 

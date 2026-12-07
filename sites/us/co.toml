@@ -1,0 +1,14 @@
+[[site]]
+name = "Tripoli Colorado, Hartsel (CO)"
+organiser = "Tripoli Colorado (Prefecture 11)"
+latitude = 39.00925
+longitude = -105.70234
+altitude = 2664
+marks = "the gate on CR 59; the range head is further in"
+sources = [
+  "https://www.tripolicolorado.org/launch-info/directions.html",
+  "https://www.tripolicolorado.org/launch-info/launch-info.html",
+]
+checked = "2026-12-06"
+waiver_ft = 7000
+waiver_note = "7,000 ft AGL, with a window to 14,200 ft"

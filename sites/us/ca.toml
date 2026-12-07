@@ -1,0 +1,29 @@
+[[site]]
+name = "FAR (Mojave, CA)"
+organiser = "Friends of Amateur Rocketry"
+latitude = 35.34723
+longitude = -117.81006
+altitude = 622
+marks = "FAR's published driving coordinate"
+sources = [
+  "https://www.faroutlaunch.org/about-far",
+  "https://friendsofamateurrocketry.org/new-faa-coa/",
+  "https://friendsofamateurrocketry.org/licenses/",
+]
+checked = "2026-12-06"
+waiver_ft = 250000
+waiver_note = "Class 2/3 up to 250,000 ft AGL Sat/Sun, 18,000 ft MSL Mon–Fri"
+
+[[site]]
+name = "ROC Lucerne Dry Lake (CA)"
+organiser = "Rocketry Organization of California"
+latitude = 34.49500
+longitude = -116.95847
+altitude = 868
+marks = "range head"
+sources = [
+  "https://rocstock.org/wp-content/uploads/2025/03/fy23-27-06-event-operations-plan.pdf",
+  "https://rocstock.org/lucerne-dry-lake-launch-site",
+]
+checked = "2026-12-06"
+waiver_ft = 7000

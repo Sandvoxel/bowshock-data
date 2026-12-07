@@ -1,0 +1,14 @@
+[[site]]
+name = "Black Rock Desert (AeroPac, NV)"
+organiser = "AeroPac (Tripoli Prefecture 23)"
+latitude = 40.87068
+longitude = -119.10695
+altitude = 1190
+marks = "AeroPac's published launch site; it moves with playa conditions"
+sources = [
+  "https://www.aeropac.org/launch-site-1",
+  "http://www.rimworld.com/ballslaunch/directions.html",
+]
+checked = "2026-12-06"
+waiver_ft = 60000
+waiver_note = "60,000 ft daily, with windows to 150,000 ft (2016 newsletter, dated)"

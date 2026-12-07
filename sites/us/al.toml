@@ -1,0 +1,14 @@
+[[site]]
+name = "SEARS, Samson (AL)"
+organiser = "SouthEast Alabama Rocketry Society (NAR Section 572)"
+latitude = 31.12078
+longitude = -86.08381
+altitude = 43
+marks = "the club's Google Maps pin on Sod Rd at the sod farm launch field"
+sources = [
+  "https://web.archive.org/web/20250119155400/https://sears572.org/about-the-launch-site/",
+  "https://web.archive.org/web/20191230131503/http://www.sears572.com/",
+]
+checked = "2026-12-06"
+waiver_ft = 9800
+note = "Seasonal (about Sep–May) and a working farm. NOTAMs are filed under 1A4, Samson airport, not the field."

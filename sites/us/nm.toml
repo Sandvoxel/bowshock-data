@@ -1,0 +1,12 @@
+[[site]]
+name = "Spaceport America VLA (NM)"
+organiser = "New Mexico Spaceport Authority"
+latitude = 32.94051
+longitude = -106.92141
+altitude = 1381
+marks = "Vertical Launch Area (IREC 2017–2024)"
+sources = [
+  "https://www.soundingrocket.org/uploads/9/0/6/4/9064598/sa_cup_ims-20240720.pdf",
+  "https://www.spaceportamerica.com/wp-content/uploads/2025/04/02._SA_Master_Plan_2025.04.07_FINAL_Reduced.pdf",
+]
+checked = "2026-12-06"

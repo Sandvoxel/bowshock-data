@@ -1,0 +1,29 @@
+[[site]]
+name = "Spaceport America Cup, Midland (TX)"
+organiser = "ESRA"
+latitude = 31.04981
+longitude = -103.54731
+altitude = 893
+marks = "ESRA's published launch-area coordinate (2025–)"
+sources = [
+  "https://www.soundingrocket.org/spectator.html",
+  "https://static1.squarespace.com/static/687d3841f7d71450d1ba824d/t/69f24bf1e507f0286b9d3071/1777486833593/2026+IREC+IMS+2026+V1.3.pdf",
+]
+checked = "2026-12-06"
+waiver_ft = 100000
+waiver_note = "100,000 ft (2026 schedule)"
+note = "The event's address pin is 2.2 km from the launch area."
+
+[[site]]
+name = "Tripoli North Texas, Seymour (TX)"
+organiser = "Tripoli North Texas"
+latitude = 33.50104
+longitude = -99.33872
+altitude = 417
+marks = "launch field"
+sources = [
+  "https://tnt2.clubexpress.com/content.aspx?club_id=418235&module_id=452162&page_id=22",
+  "https://tripolinorthtexas.org/",
+]
+checked = "2026-12-06"
+waiver_ft = 45000

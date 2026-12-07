@@ -1,0 +1,10 @@
+[[site]]
+name = "Launch Canada, Timmins (ON)"
+organiser = "Launch Canada"
+latitude = 47.98695
+longitude = -81.84855
+altitude = 373
+marks = "launch pad pin from the organiser's visit page"
+sources = ["https://www.launchcanada.org/visit"]
+checked = "2026-12-06"
+note = "The organiser's text coordinates are 0.5 km away."

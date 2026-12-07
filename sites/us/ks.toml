@@ -1,0 +1,14 @@
+[[site]]
+name = "KLOUDBusters, Argonia (KS)"
+organiser = "KLOUDBusters (Tripoli Kansas #34)"
+latitude = 37.16783
+longitude = -97.73975
+altitude = 383
+marks = "launch site"
+sources = [
+  "https://www.stlouisrocketry.com/wp-content/uploads/2026/07/Kloudbuster-range-map.pdf",
+  "https://www.kloudbusters.org/",
+]
+checked = "2026-12-06"
+waiver_ft = 50000
+waiver_note = "50,000 ft AGL; above 20,000 ft needs prior approval"
