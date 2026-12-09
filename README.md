@@ -58,11 +58,16 @@ fetched = "2026-12-06T18:21:34+00:00"
 
 A motor's `listed_impulse`, `listed_average_thrust` and `listed_burn_time` are ThrustCurve's summary of the motor (the manufacturer's
 nominal, or the certification body's figure); the `.eng` curve is one data file of it (one test-stand run or one digitisation, the
-file `simfile_id` names). The two are different measurements and disagree: of the 1071 motors the curve, integrated as the app flies it
-(trapezoids from `t = 0`, zero thrust before the first sample), is within 1 % of the listed impulse for 746, within 3 % for 947 and
+file `simfile_id` names). The two are different measurements and disagree: of the 1071 motors the data file's own integral
+(trapezoids from `t = 0`, zero thrust before the first sample) is within 1 % of the listed impulse for 746, within 3 % for 947 and
 within 10 % for 1045; 124 are more than 3 % off (88 above the listing, 36 below), 26 by more than 10 % and 5 by more than 20 %. 53 of the
 530 `cert` curves are more than 3 % off, 30 of the 201 `mfr` ones and 41 of the 340 `user` ones. Starting the curve from `(0, 0)` agrees
 with the listings better than reading it from its first sample (947 motors within 3 % against 923).
+
+**What the app flies** (`Motor::certified_scale` of `bowshock-motors`): the file's curve scaled to the listed impulse (for a certified
+motor the certifier's measured mean) when the two are within 15 % of each other; the file as it is when they differ by more (one of the two is then a data
+error) and for a motor without a listing (a user's file). So a file that is a trace of an older test (the AeroTech J570W and K550W
+files are Tripoli's 1998 test-stand data, 6 % above today's certification) does not change the motor's impulse, only its curve shape.
 
 `motors/AUDIT.md` lists every motor more than 3 % off with its listed and integrated impulse, burn times, data source, certifying body
 and ThrustCurve ids, the curves that start late, repeat a time or end above zero thrust, and the propellant masses that cannot be right.
