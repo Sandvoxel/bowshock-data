@@ -99,7 +99,7 @@ internal = { Coupler = { thickness = 0.0016, length = 0.1524 } }
 
 [[recovery]]
 name = "Parachute"
-internal = { Parachute = { diameter = 0.4572, cd = 0.8, line_count = 8, line_length = 0.4572, line_material = "braided_nylon_2mm", packed_length = 0.12, deploy = { event = { Altitude = 244.0 }, delay = 0.0 } } }
+internal = { Parachute = { diameter = 0.4572, cd = 0.8, line_count = 8, line_length = 0.4572, line_material = "braided_nylon_2mm", packed_length = 0.12, deploy = { event = "Ejection", delay = 0.0 } } }
 
 [[recovery]]
 name = "Drogue"
