@@ -36,20 +36,12 @@ name = "Transition"
 axial = { Transition = { length = 0.0762, fore_diameter = 0.0762, aft_diameter = 0.054 } }
 
 [[airframe]]
-name = "Tube coupler"
-internal = { Coupler = { thickness = 0.0016, length = 0.1524 } }
-
-[[airframe]]
 name = "Boattail"
 axial = { Transition = { length = 0.05, fore_diameter = 0.0762, aft_diameter = 0.06 } }
 
 [[airframe]]
 name = "Payload bay"
 axial = { BodyTube = { length = 0.25, diameter = 0.0762 } }
-
-[[airframe]]
-name = "Avionics bay"
-axial = { BodyTube = { length = 0.0254, diameter = 0.0762 } }
 
 [[airframe]]
 name = "Pod / strap-on"
@@ -93,8 +85,13 @@ internal = { Bulkhead = { hole = "Auto", disc = { thickness = 0.00635, stepped =
 
 [[internal]]
 name = "Coupler"
+aliases = ["tube coupler"]
 internal = { Coupler = { thickness = 0.0016, length = 0.1524 } }
 
+[[internal]]
+name = "Avionics bay"
+aliases = ["e-bay"]
+axial = { BodyTube = { length = 0.0254, diameter = 0.0762 } }
 # Recovery
 
 [[recovery]]
